@@ -1,6 +1,6 @@
-DAT346^1         D: 3 ED: 3 S: 1 F: 2 SC: 2 SCS: 1 SCF: 1 NSC: 1 Rating: 0.50
-DAT348^1         D: 3 ED: 3 S: 1 F: 2 SC: 2 SCS: 1 SCF: 1 NSC: 1 Rating: 0.50
-SYO997^1         D: 3 ED: 3 S: 1 F: 2 SC: 2 SCS: 1 SCF: 1 NSC: 1 Rating: 0.50
-SYO999^1         D: 3 ED: 3 S: 0 F: 3 SC: 2 SCS: 0 SCF: 2 NSC: 1 Rating: 1.00
-SYP003^1         D: 3 ED: 3 S: 1 F: 2 SC: 2 SCS: 1 SCF: 1 NSC: 1 Rating: 0.50
-SYP007^1         D: 3 ED: 3 S: 1 F: 2 SC: 2 SCS: 1 SCF: 1 NSC: 1 Rating: 0.50
+DAT346^1         D: 2 ED: 2 S: 1 F: 1 SC: 2 SCS: 1 SCF: 1 NSC: 0 Rating: 0.50
+DAT348^1         D: 2 ED: 2 S: 1 F: 1 SC: 2 SCS: 1 SCF: 1 NSC: 0 Rating: 0.50
+SYO997^1         D: 2 ED: 2 S: 1 F: 1 SC: 2 SCS: 1 SCF: 1 NSC: 0 Rating: 0.50
+SYO999^1         D: 2 ED: 2 S: 0 F: 2 SC: 2 SCS: 0 SCF: 2 NSC: 0 Rating: 1.00
+SYP003^1         D: 2 ED: 2 S: 1 F: 1 SC: 2 SCS: 1 SCF: 1 NSC: 0 Rating: 0.50
+SYP007^1         D: 2 ED: 2 S: 1 F: 1 SC: 2 SCS: 1 SCF: 1 NSC: 0 Rating: 0.50
