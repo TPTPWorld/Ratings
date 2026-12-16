@@ -15,18 +15,21 @@
 #----has been tested on every unbiased problem in the SPC.
 #----Pass 1 (unbiased problems): count the problems each system solves. System A subsumes B if B
 #----    solves nothing that A does not. Systems in the SPC with the same solved problems form an
-#----    equality class. The first member of each class that no other class subsumes is a SOTA
-#----    contributor, unless it or a SOTA contributor already chosen is a -SAT- or -FNT- variant of
-#----    the other. If there are fewer than $MinimumDataForRating, more systems (rating
-#----    contributors) are taken in order of the number of problems solved, skipping variants of
-#----    contributors already chosen in the same way. The class hierarchy is written to the
+#----    equality class. In THM, CAX and UNS SPCs a -SAT- variant of a system in the SPC is left
+#----    out of the classes (and is not a contributor), and in CSA and SAT SPCs the system it is a
+#----    variant of is left out. The first member of each class that no other class subsumes is a
+#----    SOTA contributor, unless it or a SOTA contributor already chosen is a -SAT- or -FNT-
+#----    variant of the other. If there are fewer than $MinimumDataForRating, more systems (rating
+#----    contributors) are taken from the systems in the SPC in order of the number of problems
+#----    solved, skipping variants of contributors already chosen in the same way. The class hierarchy is written to the
 #----    system rating file.
 #----Pass 2 (unbiased problems): a problem is difficult if some, but not all, of the contributors
 #----    solve it. Count the difficult problems each system solves, and append the system scores
 #----    to the system rating file.
 #----Pass 3 (all problems): the rating is the fraction of the contributors with data that fail.
-#----    If no SOTA contributor has data, it is the fraction of the systems in the SPC that fail
-#----    (1.00 if none has data).
+#----    If no SOTA contributor has data, it is the fraction of the systems in the SPC (as fixed by
+#----    pass 1) with data that fail
+#----    (no rating, shown as ?, if none has data).
 #--------------------------------------------------------------------------------------------------
 use strict;
 
@@ -323,6 +326,7 @@ sub RateProblems {
     my %IsBiased;
     my %BiasedSet;
     my @InSPC;
+    my @ClassInSPC;
     my %NumberOfProblemsSolved;
     my %NumberOfDIFProblemsSolved;
     my %SolvedVector;
@@ -393,8 +397,9 @@ sub RateProblems {
             }
             $NumberOfProblemsInSPC++;
             $Codes = FindProblem($Data,$ProblemName,$Pass);
+#----The systems in the SPC are fixed by the first pass, so the third pass uses a copy
             ($Counts,$Results) = ProblemResults($Codes,$ProblemName,$Data,\@SystemIndexes,
-\@InSPC,\@IsContributor);
+($Pass == 3 ? [@InSPC] : \@InSPC),\@IsContributor);
 
             $NumberAttemptedByAnySOTAContributor += $$Counts{Attempted};
             $NumberSolvedByAnySOTAContributor += $$Counts{SolvedByAny};
@@ -458,12 +463,13 @@ $NumberOfSOTAContributorFailers);
 ($NumberOfSOTAContributorFailers+$NumberOfSOTAContributorSolvers);
                     printf($RatedHandle "NSC:%2d Rating: %4.2f\n",$NumberOfLuckyBastards,$Rating);
                 } else {
+#----No rating if no system in the SPC has data
                     if ($$Counts{Solvers}+$$Counts{Failers} == 0) {
-                        $Rating = 1.00;
+                        printf($RatedHandle "NSC: 0 Rating: %4s\n","?");
                     } else {
                         $Rating = $$Counts{Failers}/($$Counts{Solvers}+$$Counts{Failers});
+                        printf($RatedHandle "NSC: 0 Rating: %4.2f\n",$Rating);
                     }
-                    printf($RatedHandle "NSC: 0 Rating: %4.2f\n",$Rating);
                 }
             }
         }
@@ -497,9 +503,16 @@ $NumberOfSOTAContributorFailers);
 #----Make a sorted list of systems, sorted by number solved
             @SystemNames = sort({$NumberOfProblemsSolved{$b} <=> $NumberOfProblemsSolved{$a}}
 @SystemNames);
+#----In THM/CAX/UNS SPCs a -SAT- variant is not used if the system it is a variant of is in the
+#----SPC, and in CSA/SAT SPCs the reverse. Those not used are left out of the classes.
+            @ClassInSPC = @InSPC;
+            foreach $SystemName (NotUsedSATVariants($SPCFile,\@SystemNames,\@InSPC,$NameIndex)) {
+                $ClassInSPC[$$NameIndex{$SystemName}] = 0;
+            }
             @NonSubsumedRefs = WorkOutSubsumptions($SystemsRatingFile,\@SystemNames,$Subsumes,
-\@InSPC,$NameIndex);
-#----A system and its -SAT-/-FNT- variants count once, as the one in the highest top class
+\@ClassInSPC,$NameIndex);
+#----Otherwise a system and its -SAT-/-FNT- variants count once, as the one in the highest top
+#----class
             foreach $NonSubsumedRef (@NonSubsumedRefs) {
                 if (! SATVariant(${$NonSubsumedRef}[0],@SOTAContributors)) {
                     push(@SOTAContributors,(${$NonSubsumedRef}[0]));
@@ -507,12 +520,13 @@ $NumberOfSOTAContributorFailers);
                 }
             }
             $NumberOfSOTAContributors = @SOTAContributors;
-#----Work out which other systems will be rating contributors
+#----Work out which other systems in the SPC will be rating contributors
             $LuckyBastardIndex = 0;
             $NumberOfLuckyBastards = 0;
             while ($NumberOfSOTAContributors+$NumberOfLuckyBastards < $MinimumDataForRating &&
 defined($LuckyBastard = $SystemNames[$LuckyBastardIndex++])) {
-                if (! SATVariant($LuckyBastard,@SOTAContributors,@LuckyBastards)) {
+                if ($ClassInSPC[$$NameIndex{$LuckyBastard}] &&
+! SATVariant($LuckyBastard,@SOTAContributors,@LuckyBastards)) {
                     push(@LuckyBastards,($LuckyBastard));
                     $NumberOfLuckyBastards++;
                 }
@@ -543,6 +557,35 @@ sub SATVariant {
 
     $Base = SATVariantBase($SystemName);
     return(scalar(grep(SATVariantBase($_) eq $Base,@OtherSystemNames)));
+}
+#--------------------------------------------------------------------------------------------------
+#----The -SAT- variants, or the systems they are variants of, that are not used in this SPC
+sub NotUsedSATVariants {
+    my ($SPCFile,$SystemNamesRef,$InSPC,$NameIndex) = @_;
+
+    my $SPC;
+    my $PreferSAT;
+    my $SystemName;
+    my $Base;
+    my @NotUsed;
+
+    ($SPC) = ($SPCFile =~ m|([^/]*)$|);
+    if ($SPC =~ /(^|_)(THM|CAX|UNS)(_|$)/) {
+        $PreferSAT = 0;
+    } elsif ($SPC =~ /(^|_)(CSA|SAT)(_|$)/) {
+        $PreferSAT = 1;
+    } else {
+        return();
+    }
+    foreach $SystemName (@$SystemNamesRef) {
+        if ($SystemName =~ /-SAT-/ && $$InSPC[$$NameIndex{$SystemName}]) {
+            ($Base = $SystemName) =~ s/-SAT-/-/;
+            if (exists($$NameIndex{$Base}) && $$InSPC[$$NameIndex{$Base}]) {
+                push(@NotUsed,$PreferSAT ? $Base : $SystemName);
+            }
+        }
+    }
+    return(@NotUsed);
 }
 #--------------------------------------------------------------------------------------------------
 sub SATVariantBase {
