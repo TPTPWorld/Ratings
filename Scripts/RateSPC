@@ -9,7 +9,6 @@
 #----    RateSPC <SPC file> <Results file> <System rating file>     (used for CASC analysis)
 #----
 #----The results file and the biased problem list are read once, however many SPCs are rated.
-#----The output is the same as from the original RateSPC (one process per SPC, run by RateTPTP).
 #----
 #----Algorithm for one SPC. A system's result on a problem is "solved" (marked !), "not tested"
 #----(NTT or IAP, or no result line), or "failed" (anything else). A system is in the SPC if it
@@ -17,9 +16,10 @@
 #----Pass 1 (unbiased problems): count the problems each system solves. System A subsumes B if B
 #----    solves nothing that A does not. Systems in the SPC with the same solved problems form an
 #----    equality class. The first member of each class that no other class subsumes is a SOTA
-#----    contributor, unless it is a -SAT- or -FNT- variant of a SOTA contributor already chosen.
-#----    If there are fewer than $MinimumDataForRating, more systems (rating contributors) are
-#----    taken in order of the number of problems solved. The class hierarchy is written to the
+#----    contributor, unless it or a SOTA contributor already chosen is a -SAT- or -FNT- variant of
+#----    the other. If there are fewer than $MinimumDataForRating, more systems (rating
+#----    contributors) are taken in order of the number of problems solved, skipping variants of
+#----    contributors already chosen in the same way. The class hierarchy is written to the
 #----    system rating file.
 #----Pass 2 (unbiased problems): a problem is difficult if some, but not all, of the contributors
 #----    solve it. Count the difficult problems each system solves, and append the system scores
@@ -96,6 +96,7 @@ sub RateAllSPCs {
     my $SPCPath;
     my $SPC;
     my $RatedHandle;
+    my @Failed;
 
     print "HEY! Are the SPCs up to date? They need to be!\n";
 
@@ -110,31 +111,35 @@ sub RateAllSPCs {
         print("Rating $SPC\n");
         open($RatedHandle,">","$RatedSPCsDirectory/$SPC") ||
 die("ERROR: Cannot open $RatedSPCsDirectory/$SPC\n");
-#----An error in one SPC is reported, and the others are still rated
+#----An error in one SPC is reported, and the others are still rated. Exits non-zero at the end.
         if (!eval {
             RateProblems($SPCPath,"$SystemsInSPCsDirectory/$SPC",$ResultsData,$Biased,
 $RatedHandle);
             1;
         }) {
             print STDERR $@;
+            push(@Failed,$SPC);
         }
         close($RatedHandle);
+    }
+    if (@Failed) {
+        print STDERR "ERROR: Rating failed for ".scalar(@Failed)." SPCs: @Failed\n";
+        exit(1);
     }
 }
 #--------------------------------------------------------------------------------------------------
 #----Read the results file once. Returns the system names, and for each line that starts like a
-#----problem name, its text and its result lines (up to the next blank line) packed as 16-bit
-#----codes: system index * 4 + result.
+#----problem name, its result lines (up to the next blank line) packed as 16-bit codes: system
+#----index * 4 + result. The problem name is the first word of the line, without any .p
 sub LoadResults {
     my ($ResultsFile) = @_;
 
     my $Handle;
     my $Line;
-    my $LineNumber;
     my @SystemNames;
     my %NameIndex;
     my @IndexName;
-    my @Candidates;
+    my %ProblemCandidate;
     my @Open;
     my $Candidate;
     my $SystemName;
@@ -144,10 +149,8 @@ sub LoadResults {
     my $Code;
 
     open($Handle,"<",$ResultsFile) || die("ERROR: Cannot open $ResultsFile\n");
-    $LineNumber = 0;
     @Open = ();
     while (defined($Line = <$Handle>)) {
-        $LineNumber++;
         chomp($Line);
         if (!$DoingCASC && index($Line,"ATP system name") >= 0) {
             ($SystemName,$SystemVersion) = ($Line =~ /ATP system name    : *([^ ]*) *([^ ]*)/);
@@ -156,9 +159,6 @@ sub LoadResults {
         }
 #----A blank line ends the result lines of any open problem
         if ($Line =~ /^ *$/) {
-            foreach $Candidate (@Open) {
-                $$Candidate{End} = $LineNumber;
-            }
             @Open = ();
             next;
         }
@@ -182,18 +182,19 @@ sub LoadResults {
                 $$Candidate{Codes} .= $Code;
             }
         }
-#----Every problem name starts like this, so these are all the lines the search can stop at
-        if ($Line =~ /^[A-Z]{3}[0-9]{3}/) {
-            $Candidate = {Line => $Line, Start => $LineNumber, End => -1, Codes => ""};
-            push(@Candidates,$Candidate);
+#----A problem line. Lines that follow it are its results, even if they look like a problem line
+        if ($Line =~ /^([A-Z]{3}[0-9]{3}\S*)/) {
+            $Name = $1;
+            $Name =~ s/\.p$//;
+            $Candidate = {Codes => ""};
             push(@Open,$Candidate);
+#----If a problem occurs more than once, the first is used
+            if (!exists($ProblemCandidate{$Name})) {
+                $ProblemCandidate{$Name} = $Candidate;
+            }
         }
     }
     close($Handle);
-#----Result lines that run to the end of the file
-    foreach $Candidate (@Open) {
-        $$Candidate{End} = $LineNumber + 1;
-    }
 
     if ($DoingCASC) {
         @SystemNames = CASCSystemNames($ResultsFile);
@@ -210,7 +211,7 @@ sub LoadResults {
         SystemNames => \@SystemNames,
         NameIndex => \%NameIndex,
         IndexName => \@IndexName,
-        Candidates => \@Candidates});
+        ProblemCandidate => \%ProblemCandidate});
 }
 #--------------------------------------------------------------------------------------------------
 #----For CASC results there are no system headers, so look through the whole file
@@ -240,30 +241,14 @@ sub BiasedProblems {
     return(\@BiasedProblemNames);
 }
 #--------------------------------------------------------------------------------------------------
-#----Find the next problem in the results, from where the last search stopped. Like reading the
-#----file forward, the search stops at the first line that starts with the problem name, and the
-#----next search starts after that problem's result lines.
+#----Find a problem in the results, by its exact name
 sub FindProblem {
-    my ($Data,$ProblemName,$PositionRef,$Pass) = @_;
+    my ($Data,$ProblemName,$Pass) = @_;
 
-    my $Candidates = $$Data{Candidates};
-    my $Index;
-    my $Next;
-
-    $Index = $$PositionRef;
-    while ($Index < @$Candidates && index($$Candidates[$Index]{Line},$ProblemName) != 0) {
-        $Index++;
-    }
-    if ($Index >= @$Candidates) {
-        $$PositionRef = $Index;
+    if (!exists($$Data{ProblemCandidate}{$ProblemName})) {
         die("ERROR: Pass $Pass: Cannot find $ProblemName in $$Data{File}\n");
     }
-    $Next = $Index + 1;
-    while ($Next < @$Candidates && $$Candidates[$Next]{Start} <= $$Candidates[$Index]{End}) {
-        $Next++;
-    }
-    $$PositionRef = $Next;
-    return($$Candidates[$Index]{Codes});
+    return($$Data{ProblemCandidate}{$ProblemName}{Codes});
 }
 #--------------------------------------------------------------------------------------------------
 #----Collect the results for one problem. Updates InSPC, and returns the counts and each
@@ -336,6 +321,7 @@ sub RateProblems {
     my @SystemIndexes;
     my @ProblemNames;
     my %IsBiased;
+    my %BiasedSet;
     my @InSPC;
     my %NumberOfProblemsSolved;
     my %NumberOfDIFProblemsSolved;
@@ -346,7 +332,6 @@ sub RateProblems {
     my $ProblemName;
     my $SystemName;
     my $Pass;
-    my $Position;
     my $Codes;
     my $Counts;
     my $Results;
@@ -382,22 +367,20 @@ sub RateProblems {
     }
     @IsContributor = (0) x @{$$Data{IndexName}};
 
+    %BiasedSet = map { ($_ => 1) } @$BiasedProblemNames;
 #----Read the SPC
     open($SPCHandle,"<",$SPCFile) || die("ERROR: Cannot open $SPCFile\n");
     while (defined($SPCLine = <$SPCHandle>)) {
         chomp($SPCLine);
         ($ProblemName) = ($SPCLine =~ /^([^ ]*)/);
         push(@ProblemNames,$ProblemName);
-#----Biased if the name occurs in any biased problem name
-        $IsBiased{$ProblemName} = grep(index($_,$ProblemName) >= 0,@$BiasedProblemNames)
-            if !exists($IsBiased{$ProblemName});
+        $IsBiased{$ProblemName} = exists($BiasedSet{$ProblemName}) ? 1 : 0;
     }
     close($SPCHandle);
 
 #----Three passes. First works out which systems are in the SPC, and the subsumptions. Second
 #----works out the system scores. Third does problem ratings.
     for $Pass ((1,2,3)) {
-        $Position = 0;
         $NumberOfProblemsInSPC = 0;
         $NumberAttemptedByAnySOTAContributor = 0;
         $NumberSolvedByAnySOTAContributor = 0;
@@ -409,7 +392,7 @@ sub RateProblems {
                 next;
             }
             $NumberOfProblemsInSPC++;
-            $Codes = FindProblem($Data,$ProblemName,\$Position,$Pass);
+            $Codes = FindProblem($Data,$ProblemName,$Pass);
             ($Counts,$Results) = ProblemResults($Codes,$ProblemName,$Data,\@SystemIndexes,
 \@InSPC,\@IsContributor);
 
@@ -516,6 +499,7 @@ $NumberOfSOTAContributorFailers);
 @SystemNames);
             @NonSubsumedRefs = WorkOutSubsumptions($SystemsRatingFile,\@SystemNames,$Subsumes,
 \@InSPC,$NameIndex);
+#----A system and its -SAT-/-FNT- variants count once, as the one in the highest top class
             foreach $NonSubsumedRef (@NonSubsumedRefs) {
                 if (! SATVariant(${$NonSubsumedRef}[0],@SOTAContributors)) {
                     push(@SOTAContributors,(${$NonSubsumedRef}[0]));
@@ -528,8 +512,7 @@ $NumberOfSOTAContributorFailers);
             $NumberOfLuckyBastards = 0;
             while ($NumberOfSOTAContributors+$NumberOfLuckyBastards < $MinimumDataForRating &&
 defined($LuckyBastard = $SystemNames[$LuckyBastardIndex++])) {
-                if (! ListMember($LuckyBastard,@SOTAContributors) &&
-! SATVariant($LuckyBastard,@SOTAContributors)) {
+                if (! SATVariant($LuckyBastard,@SOTAContributors,@LuckyBastards)) {
                     push(@LuckyBastards,($LuckyBastard));
                     $NumberOfLuckyBastards++;
                 }
@@ -551,16 +534,23 @@ $NumberSolvedByEverySOTAContributor,\%NumberOfProblemsSolved,\%NumberOfDIFProble
     }
 }
 #--------------------------------------------------------------------------------------------------
+#----True if the system, or a -SAT-/-FNT- variant of it, or the system it is a variant of, is
+#----in the list
 sub SATVariant {
     my ($SystemName,@OtherSystemNames) = @_;
 
-    if ($SystemName =~ /-SAT-/ || $SystemName =~ /-FNT-/) {
-        $SystemName =~ s/-SAT-/-/;
-        $SystemName =~ s/-FNT-/-/;
-        return(grep(/$SystemName/,@OtherSystemNames));
-    } else {
-        return(0);
-    }
+    my $Base;
+
+    $Base = SATVariantBase($SystemName);
+    return(scalar(grep(SATVariantBase($_) eq $Base,@OtherSystemNames)));
+}
+#--------------------------------------------------------------------------------------------------
+sub SATVariantBase {
+    my ($SystemName) = @_;
+
+    $SystemName =~ s/-SAT-/-/;
+    $SystemName =~ s/-FNT-/-/;
+    return($SystemName);
 }
 #--------------------------------------------------------------------------------------------------
 sub WorkOutSubsumptions {
@@ -710,10 +700,10 @@ Ratio($NumberSolvedByEverySOTAContributor,$NumberOfProblemsInSPC),
 Ratio($NumberSolvedByEverySOTAContributor,$NumberSolvedByAnySOTAContributor),
 $NumberOfDifficultProblems);
 
-#----Sort by number of difficult solved, and within that number solved
+#----Sort by number of difficult solved, then number solved, then name
     @SortedSystems = sort({
 ($$NumberOfDIFProblemsSolvedRef{$b} <=> $$NumberOfDIFProblemsSolvedRef{$a}) ||
-($$NumberOfProblemsSolvedRef{$b} <=> $$NumberOfProblemsSolvedRef{$a})}
+($$NumberOfProblemsSolvedRef{$b} <=> $$NumberOfProblemsSolvedRef{$a}) || ($a cmp $b)}
 keys(%$NumberOfProblemsSolvedRef));
 
 #----Systems in the SPC, then systems not in the SPC
@@ -758,10 +748,10 @@ sub Ratio {
     return($Denominator == 0 ? 0 : $Numerator/$Denominator);
 }
 #--------------------------------------------------------------------------------------------------
-#----True if the name occurs in any member of the list
+#----True if the name is a member of the list
 sub ListMember {
     my ($SearchElement,@List) = @_;
 
-    return(scalar(grep(index($_,$SearchElement) >= 0,@List)));
+    return(scalar(grep($_ eq $SearchElement,@List)));
 }
 #--------------------------------------------------------------------------------------------------
