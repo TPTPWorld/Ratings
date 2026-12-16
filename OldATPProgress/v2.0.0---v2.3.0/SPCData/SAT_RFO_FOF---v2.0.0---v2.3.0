@@ -1,0 +1,9 @@
+MGT019+2 0.01 0.40
+MGT031+1 0.08 0.60
+MGT033+1 timeout 245.20
+MGT033+2 timeout timeout
+MGT034+1 timeout timeout
+MGT037+2 timeout timeout
+MGT038+1 0.02 0.50
+MGT040+1 0.00 0.50
+MGT040+2 0.01 0.50

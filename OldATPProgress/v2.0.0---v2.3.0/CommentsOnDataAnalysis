@@ -1,0 +1,328 @@
+----------------------------------------------------------------------------
+SAT_EPR_CNF---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/SAT_EPR_CNF---v2.0.0---v2.3.0 -none
+total number of problems with data: 17
+
+OLD DATA:
+maximal run-time         : 1 sec
+number of problems solved: 14
+regression: f(x) = 4.362306e-03 * exp(8.800000e-02 * x)
+
+NEW DATA:
+maximal run-time         : 9 sec
+number of problems solved: 16 (plus 2, minus 0, based on "uncensored" data)
+regression: f(x) = 1.091756e-13 * exp(2.001000e+00 * x)
+
+hardware improvement factor (geometric mean): 0.854751
+
+problems solved by old system in      9 s *    0.85 =      8 s :   85
+problems solved by old system in      9 s *    0.00 =      0 s :   16
+problems solved by new system in      1 s /    0.85 =      1 s :   15
+problems solved by new system in      1 s /    6.25 =      0 s :   14
+
+*** Insufficient data for meaningful regression comparison
+----------------------------------------------------------------------------
+SAT_EPR_FOF---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/SAT_EPR_FOF---v2.0.0---v2.3.0 -none
+total number of problems with data: 13
+
+OLD DATA:
+maximal run-time         : 1 sec
+number of problems solved: 11
+regression: f(x) = 1.000000e-02 * exp(0.000000e+00 * x)
+
+NEW DATA:
+maximal run-time         : 1 sec
+number of problems solved: 11 (plus 0, minus 0, based on "uncensored" data)
+regression: f(x) = 1.752603e-01 * exp(1.240000e-01 * x)
+
+hardware improvement factor (geometric mean): 1.000000
+
+problems solved by old system in      1 s *    1.00 =      1 s : 2147483647
+problems solved by old system in      1 s *    0.01 =      0 s :   11
+problems solved by new system in      1 s /    1.00 =      1 s :   15
+problems solved by new system in      1 s /    1.46 =      1 s :   11
+
+*** Insufficient data for meaningful regression comparison
+----------------------------------------------------------------------------
+SAT_RFO_CNF---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/SAT_RFO_CNF---v2.0.0---v2.3.0 -none
+total number of problems with data: 65
+
+OLD DATA:
+maximal run-time         : 4 sec
+number of problems solved: 44
+regression: f(x) = 7.342718e-07 * exp(3.510000e-01 * x)
+
+NEW DATA:
+maximal run-time         : 59 sec
+number of problems solved: 53 (plus 10, minus 1, based on "uncensored" data)
+regression: f(x) = 3.303580e-09 * exp(4.460000e-01 * x)
+
+hardware improvement factor (geometric mean): 0.856838
+
+problems solved by old system in     59 s *    0.86 =     51 s :   52
+problems solved by old system in     59 s *    1.49 =     88 s :   53
+problems solved by new system in      4 s /    0.86 =      5 s :   48
+problems solved by new system in      4 s /    3.63 =      1 s :   44
+
+*** Insufficient data for meaningful regression comparison
+----------------------------------------------------------------------------
+SAT_RFO_FOF---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/SAT_RFO_FOF---v2.0.0---v2.3.0 -none
+total number of problems with data: 9
+
+OLD DATA:
+maximal run-time         : 1 sec
+number of problems solved: 5
+regression: f(x) = 1.946446e-04 * exp(1.202000e+00 * x)
+
+NEW DATA:
+maximal run-time         : 246 sec
+number of problems solved: 6 (plus 1, minus 0, based on "uncensored" data)
+regression: f(x) = 1.470725e-03 * exp(2.001000e+00 * x)
+
+hardware improvement factor (geometric mean): 1.000000
+
+problems solved by old system in    246 s *    1.00 =    246 s :   12
+problems solved by old system in    246 s *    0.00 =      0 s :    6
+problems solved by new system in      1 s /    1.00 =      1 s :    4
+problems solved by new system in      1 s /    0.03 =     33 s :    5
+
+*** Insufficient data for meaningful regression comparison
+----------------------------------------------------------------------------
+THM_RFO_EQU_FOF---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/THM_RFO_EQU_FOF---v2.0.0---v2.3.0 -none
+total number of problems with data: 21
+
+OLD DATA:
+maximal run-time         : 1 sec
+number of problems solved: 7
+regression: f(x) = 5.434737e-03 * exp(3.750000e-01 * x)
+
+NEW DATA:
+maximal run-time         : 267 sec
+number of problems solved: 15 (plus 8, minus 0, based on "uncensored" data)
+regression: f(x) = 9.017053e-01 * exp(3.850000e-01 * x)
+
+hardware improvement factor (geometric mean): 0.510943
+
+problems solved by old system in    267 s *    0.51 =    136 s :   28
+problems solved by old system in    267 s *    0.01 =      2 s :   15
+problems solved by new system in      1 s /    0.51 =      2 s :    3
+problems solved by new system in      1 s /    0.07 =     13 s :    7
+
+*** Insufficient data for meaningful regression comparison
+----------------------------------------------------------------------------
+THM_RFO_NEQ_FOF---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/THM_RFO_NEQ_FOF---v2.0.0---v2.3.0 -none
+total number of problems with data: 15
+
+OLD DATA:
+maximal run-time         : 1 sec
+number of problems solved: 15
+regression: f(x) = 1.311536e-03 * exp(2.740000e-01 * x)
+
+NEW DATA:
+maximal run-time         : 2 sec
+number of problems solved: 15 (plus 0, minus 0, based on "uncensored" data)
+regression: f(x) = 1.000000e+00 * exp(0.000000e+00 * x)
+
+hardware improvement factor (geometric mean): 1.000000
+
+problems solved by old system in      2 s *    1.00 =      2 s :   27
+problems solved by old system in      2 s *    0.04 =      0 s :   15
+problems solved by new system in      1 s /    1.00 =      1 s : 2147483647
+problems solved by new system in      1 s /    1.00 =      1 s :   15
+
+*** Insufficient data for meaningful regression comparison
+----------------------------------------------------------------------------
+THM_EPR_CNF---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/THM_EPR_CNF---v2.0.0---v2.3.0 -rmnew:1 -none
+total number of problems with data: 304
+
+OLD DATA:
+maximal run-time         : 11 sec
+number of problems solved: 301
+regression: f(x) = 1.818386e-77 * exp(5.950000e-01 * x)
+
+NEW DATA:
+maximal run-time         : 10 sec
+number of problems solved: 303 (plus 3, minus 0, based on "uncensored" data)
+regression: f(x) = 4.495837e-116 * exp(8.840000e-01 * x)
+
+hardware improvement factor (geometric mean): 1.017326
+
+problems solved by old system in     10 s *    1.02 =     10 s :  301
+problems solved by old system in     10 s *    3.60 =     36 s :  303
+problems solved by new system in     11 s /    1.02 =     11 s :  304
+problems solved by new system in     11 s /    6.76 =      2 s :  301
+
+***No progress
+----------------------------------------------------------------------------
+THM_EPR_FOF---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/THM_EPR_FOF---v2.0.0---v2.3.0 -none
+total number of problems with data: 157
+
+OLD DATA:
+maximal run-time         : 4 sec
+number of problems solved: 145
+regression: f(x) = 5.610261e-40 * exp(6.320000e-01 * x)
+
+NEW DATA:
+maximal run-time         : 27 sec
+number of problems solved: 150 (plus 5, minus 0, based on "uncensored" data)
+regression: f(x) = 2.303607e-91 * exp(1.413000e+00 * x)
+
+hardware improvement factor (geometric mean): 0.988962
+
+problems solved by old system in     27 s *    0.99 =     27 s :  149
+problems solved by old system in     27 s *    3.08 =     83 s :  150
+problems solved by new system in      4 s /    0.99 =      4 s :  149
+problems solved by new system in      4 s /  181.65 =      0 s :  145
+
+***No progress
+----------------------------------------------------------------------------
+THM_RFO_NEQ_CNF_HRN---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/THM_RFO_NEQ_CNF_HRN---v2.0.0---v2.3.0 -rmnew:1 -none
+total number of problems with data: 327
+
+OLD DATA:
+maximal run-time         : 364 sec
+number of problems solved: 265
+regression: f(x) = 2.377169e-06 * exp(7.100000e-02 * x)
+
+NEW DATA:
+maximal run-time         : 238 sec
+number of problems solved: 281 (plus 27, minus 10, based on "uncensored" data)
+regression: f(x) = 4.088378e-07 * exp(7.100000e-02 * x)
+
+hardware improvement factor (geometric mean): 1.640066
+
+problems solved by old system in    238 s *    1.64 =    390 s :  267
+problems solved by old system in    238 s *    4.61 =   1098 s :  281
+problems solved by new system in    364 s /    1.64 =    222 s :  284
+problems solved by new system in    364 s /    6.00 =     61 s :  265
+----------------------------------------------------------------------------
+THM_RFO_NEQ_CNF_NHN---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/THM_RFO_NEQ_CNF_NHN---v2.0.0---v2.3.0 -none
+total number of problems with data: 131
+
+OLD DATA:
+maximal run-time         : 81 sec
+number of problems solved: 105
+regression: f(x) = 3.455602e-17 * exp(4.020000e-01 * x)
+
+NEW DATA:
+maximal run-time         : 59 sec
+number of problems solved: 113 (plus 8, minus 0, based on "uncensored" data)
+regression: f(x) = 1.737149e-11 * exp(2.560000e-01 * x)
+
+hardware improvement factor (geometric mean): 1.072046
+
+problems solved by old system in     59 s *    1.07 =     63 s :  105
+problems solved by old system in     59 s *   31.33 =   1848 s :  113
+problems solved by new system in     81 s /    1.07 =     76 s :  114
+problems solved by new system in     81 s /    9.88 =      8 s :  105
+----------------------------------------------------------------------------
+THM_RFO_SEQ_CNF_HRN---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/THM_RFO_SEQ_CNF_HRN---v2.0.0---v2.3.0 -rmold:1 -none
+total number of problems with data: 213
+
+OLD DATA:
+maximal run-time         : 434 sec
+number of problems solved: 176
+regression: f(x) = 1.307110e-16 * exp(2.420000e-01 * x)
+
+NEW DATA:
+maximal run-time         : 272 sec
+number of problems solved: 195 (plus 19, minus 1, based on "uncensored" data)
+regression: f(x) = 6.685597e-11 * exp(1.490000e-01 * x)
+
+hardware improvement factor (geometric mean): 1.196869
+
+problems solved by old system in    272 s *    1.20 =    326 s :  176
+problems solved by old system in    272 s *  150.00 =  40801 s :  195
+problems solved by new system in    434 s /    1.20 =    363 s :  197
+problems solved by new system in    434 s /   26.51 =     16 s :  176
+----------------------------------------------------------------------------
+THM_RFO_SEQ_CNF_NHN---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/THM_RFO_SEQ_CNF_NHN---v2.0.0---v2.3.0 -none
+total number of problems with data: 314
+
+OLD DATA:
+maximal run-time         : 831 sec
+number of problems solved: 181
+regression: f(x) = 1.913265e-09 * exp(1.480000e-01 * x)
+
+NEW DATA:
+maximal run-time         : 508 sec
+number of problems solved: 219 (plus 39, minus 1, based on "uncensored" data)
+regression: f(x) = 3.343586e-12 * exp(1.490000e-01 * x)
+
+hardware improvement factor (geometric mean): 2.230046
+
+problems solved by old system in    508 s *    2.23 =   1133 s :  184
+problems solved by old system in    508 s *  449.02 = 228101 s :  219
+problems solved by new system in    831 s /    2.23 =    373 s :  218
+problems solved by new system in    831 s /  481.84 =      2 s :  181
+----------------------------------------------------------------------------
+THM_RFO_PEQ_CNF_NUE---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/THM_RFO_PEQ_CNF_NUE---v2.0.0---v2.3.0 -none
+total number of problems with data: 112
+
+OLD DATA:
+maximal run-time         : 875 sec
+number of problems solved: 69
+regression: f(x) = 1.105393e-05 * exp(2.650000e-01 * x)
+
+NEW DATA:
+maximal run-time         : 163 sec
+number of problems solved: 93 (plus 26, minus 2, based on "uncensored" data)
+regression: f(x) = 1.756392e-14 * exp(3.950000e-01 * x)
+
+hardware improvement factor (geometric mean): 3.810213
+
+problems solved by old system in    163 s *    3.81 =    621 s :   68
+problems solved by old system in    163 s * 3423.86 = 558090 s :   93
+problems solved by new system in    875 s /    3.81 =    230 s :   94
+problems solved by new system in    875 s / 72558.87 =      0 s :   69
+----------------------------------------------------------------------------
+THM_RFO_PEQ_CNF_UEQ---v2.0.0---v2.3.0
+
+> atpprogress -g SPCData/THM_RFO_PEQ_CNF_UEQ---v2.0.0---v2.3.0 -none
+total number of problems with data: 358
+
+OLD DATA:
+maximal run-time         : 329 sec
+number of problems solved: 309
+regression: f(x) = 7.969250e-11 * exp(9.300000e-02 * x)
+
+NEW DATA:
+maximal run-time         : 183 sec
+number of problems solved: 334 (plus 25, minus 0, based on "uncensored" data)
+regression: f(x) = 8.917069e-24 * exp(1.750000e-01 * x)
+
+hardware improvement factor (geometric mean): 1.590096
+
+problems solved by old system in    183 s *    1.59 =    291 s :  312
+problems solved by old system in    183 s *   13.46 =   2463 s :  334
+problems solved by new system in    329 s /    1.59 =    207 s :  334
+problems solved by new system in    329 s /  120.92 =      3 s :  309
+----------------------------------------------------------------------------
+
+
+
