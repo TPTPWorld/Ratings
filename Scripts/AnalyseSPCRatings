@@ -1,0 +1,255 @@
+#!/usr/bin/perl -w
+
+use strict "vars";
+#-----------------------------------------------------------------------------
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+my $SPCsDirectory = "$TPTPDirectory/SPCs";
+my $Maketptp1TParametersForSPC = "$SPCsDirectory/Maketptp1TParametersForSPC";
+my $RatingsDirectory = "$TPTPDirectory/Ratings";
+my $SPCListsDirectory  = "$SPCsDirectory/SPCLists";
+my $tptp1T = "$TPTPDirectory/TPTP/Scripts/tptp1T";
+
+my @Releases = (
+    "v2.3.0",
+    "v2.2.1",
+    "v2.2.0",
+    "v2.1.0",
+    "v2.0.0",
+    );
+
+my %MonthsSincev2 = (
+    "v2.3.0" => 29,
+    "v2.2.1" => 23,
+    "v2.2.0" => 20,
+    "v2.1.0" => 6,
+    "v2.0.0" => 0,
+    );
+#-----------------------------------------------------------------------------
+my $SPC;
+my @RatingsLines;
+my $NumberOfProblemsListed;
+my $NumberOfProblemsUnibiased;
+my $NumberAlwaysEasy;
+my $NumberDifficult;
+my $NumberAlwaysUnsolved;
+my $NumberPartial;
+my %TotalForReleases;
+
+if (@ARGV != 1) {
+    die("Usage: AnalyseSPCRatings <SPC>\n");
+    }
+
+$SPC = `basename $ARGV[0]`;
+chomp($SPC);
+
+($NumberOfProblemsListed,$NumberOfProblemsUnibiased,@RatingsLines) = 
+ExtractRatings($SPC);
+
+($NumberPartial,$NumberAlwaysEasy,$NumberAlwaysUnsolved,$NumberDifficult,
+%TotalForReleases) = ExtractCountsAndTotals(@RatingsLines);
+
+#----Quick check all is going to plan
+if ($NumberOfProblemsUnibiased != $NumberPartial+$NumberAlwaysEasy+
+$NumberAlwaysUnsolved+$NumberDifficult) {
+    die("ERROR: Counts do not add up\n");
+    }
+
+ReportAnalysis($SPC,$NumberOfProblemsListed,$NumberOfProblemsUnibiased,
+$NumberPartial,$NumberAlwaysEasy,$NumberAlwaysUnsolved,$NumberDifficult,
+%TotalForReleases);
+#-----------------------------------------------------------------------------
+sub ReportAnalysis {
+my ($SPC,$NumberOfProblemsListed,$NumberOfProblemsUnibiased,$NumberPartial,
+$NumberAlwaysEasy,$NumberAlwaysUnsolved,$NumberDifficult,
+%TotalForReleases) = @_;
+
+my $Release;
+my $AverageForRelease;
+
+printf("%s\n",$SPC);
+printf("%d problems, %d unbiased, %d unrated, %d easy, %d unsolved, %d difficult\n",$NumberOfProblemsListed,$NumberOfProblemsUnibiased,$NumberPartial,
+$NumberAlwaysEasy,$NumberAlwaysUnsolved,$NumberDifficult);
+
+printf("Release Avg Month (Average over the %d unbiased difficult problems)\n",
+$NumberDifficult);
+foreach $Release (@Releases) {
+    $AverageForRelease = $NumberDifficult > 0 ? 
+$TotalForReleases{$Release}/$NumberDifficult : 0;
+    printf("%s %4.2f %2d\n",$Release,$AverageForRelease,
+$MonthsSincev2{$Release});
+    }
+}
+#-----------------------------------------------------------------------------
+sub ExtractCountsAndTotals {
+my (@RatingsLines) = @_;
+
+my $Release;
+my $RatingLine;
+my @LineRatings;
+my $Rating;
+my $NumberThere;
+my $Average;
+my $NumberAlwaysEasy = 0;
+my $NumberDifficult = 0;
+my $NumberAlwaysUnsolved = 0;
+my $NumberPartial = 0;
+my %TotalForReleases;
+
+foreach $Release (@Releases) {
+    $TotalForReleases{$Release} = 0;
+    }
+
+foreach $RatingLine (@RatingsLines) {
+    ($NumberThere,$Average,@LineRatings) = AnalyseRatingLine($RatingLine);
+    if ($NumberThere == @Releases) {
+        if ($Average == 0) {
+            $NumberAlwaysEasy++;
+            }
+        if ($Average == 1) {
+            $NumberAlwaysUnsolved++;
+            }
+        if ($Average > 0 && $Average < 1) {
+            $NumberDifficult++;
+            foreach $Release (@Releases) {
+                $TotalForReleases{$Release} += shift(@LineRatings);
+                }
+            }
+        }
+    else {
+        $NumberPartial++;
+        }
+    }
+
+return($NumberPartial,$NumberAlwaysEasy,$NumberAlwaysUnsolved,$NumberDifficult,
+%TotalForReleases);
+}
+#-----------------------------------------------------------------------------
+sub AnalyseRatingLine {
+my ($RatingLine) = @_;
+
+my $NumberThere = 0;
+my $NumberUnknown = 0;
+my $Total = 0;
+my $Average;
+my @LineRatings;
+my $Rating;
+
+#----Delete leading and trailing blanks
+$RatingLine =~ s/^ *//;
+$RatingLine =~ s/ *$//;
+
+@LineRatings = split(/\s+/,$RatingLine);
+if (@LineRatings < @Releases) {
+    die("ERROR: Not enough ratings in $RatingLine\n");
+    }
+
+foreach $Rating (@LineRatings) {
+    if ($Rating eq "?") {
+        $NumberUnknown++;
+        }
+    else {
+        $NumberThere++;
+        $Total += $Rating;
+        }
+    }
+
+$Average = $NumberThere > 0 ? $Total/$NumberThere : 0;
+
+return($NumberThere,$Average,@LineRatings);
+}
+#-----------------------------------------------------------------------------
+sub ExtractRatings {
+my ($SPC) = @_;
+
+my @OriginalFileLines;
+my $NumberOfProblemsListed = 0;
+my $NumberOfProblemsUnibiased = 0;
+my @tptp1TParametersForSPCOutput;
+my $tptp1TParametersForSPC;
+my $Form;
+my $SPCHandle = "SPCHandle";
+my $ProblemInSPC;
+my $ProblemFile;
+my $RatingLine;
+my @RatingsLines;
+
+#----Count number of original lines
+open($SPCHandle,"<$SPCListsDirectory/$SPC") ||
+die("ERROR: Cannot read SPC file $SPCListsDirectory/$SPC\n");
+@OriginalFileLines = <$SPCHandle>;
+close($SPCHandle);
+$NumberOfProblemsListed = @OriginalFileLines;
+
+#----Extract unbiased SPC, as a subset of what was given
+@tptp1TParametersForSPCOutput = `$Maketptp1TParametersForSPC $SPC`;
+$tptp1TParametersForSPC = $tptp1TParametersForSPCOutput[1];
+chomp($tptp1TParametersForSPC);
+($Form) = ($tptp1TParametersForSPC =~ /([A-Z]{3}) /);
+open($SPCHandle,"$tptp1T $Form -f $SPCListsDirectory/$SPC Unbiased |") ||
+die("ERROR: Cannot make unbiased SPC from $SPC\n");
+
+while (defined($ProblemInSPC = <$SPCHandle>)) {
+    $NumberOfProblemsUnibiased++;
+    chomp($ProblemInSPC);
+    $ProblemInSPC =~ s/ .*//;
+    $ProblemFile = "$ProblemInSPC.p";
+    $ProblemFile =~ s#^(...)#$TPTPDirectory/TPTP/Problems/$1/$1#;
+    if (defined($RatingLine = `grep "% Rating" $ProblemFile`)) {
+        chomp($RatingLine);
+        $RatingLine =~ s/.*: *//;
+        $RatingLine = FillRatingLine($RatingLine,@Releases);
+#DEBUG print("$ProblemInSPC $RatingLine\n");
+        push(@RatingsLines,($RatingLine));
+        }
+    else {
+        die("ERROR: No rating line in $ProblemFile\n");
+        }
+    }
+close($SPCHandle);
+
+return($NumberOfProblemsListed,$NumberOfProblemsUnibiased,@RatingsLines);
+}
+#-----------------------------------------------------------------------------
+sub FillRatingLine {
+my ($RatingLine,@Releases) = @_;
+
+my $NewRatingLine;
+my $NextRatingOnLine;
+my $NextRatingRelease;
+
+($NextRatingOnLine,$NextRatingRelease) = 
+($RatingLine =~ /[ ,]*([^ ]+) (v\d+\.\d+\.\d+)/);
+while (defined($NextRatingOnLine)) {
+#DEBUG print("NextRatingOnLine = $NextRatingOnLine, NextRatingRelease = $NextRatingRelease, looking for $Releases[0]\n");
+    if ($NextRatingOnLine eq "?") {
+        $NextRatingOnLine = "   ?";
+        }
+    while (@Releases && $NextRatingRelease ne $Releases[0]) {
+        $NewRatingLine .= "$NextRatingOnLine ";
+        shift(@Releases);
+        }
+    if (! @Releases) {
+        die("ERROR: Could not find a release in $RatingLine\n");
+        }
+    else {
+        $NewRatingLine .= "$NextRatingOnLine ";
+        }
+    shift(@Releases);
+    $RatingLine =~ s/.*\Q$NextRatingRelease\E//;
+    ($NextRatingOnLine,$NextRatingRelease) = 
+($RatingLine =~ /[ ,]*([^ ]+) (v\d+\.\d+\.\d+)/);
+    }
+
+#----If any unclaimed releases, set to ?
+while ($NextRatingRelease = shift(@Releases)) {
+    $NewRatingLine .= "   ? ";
+    }
+
+return($NewRatingLine);
+}
+#-----------------------------------------------------------------------------

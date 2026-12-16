@@ -1,0 +1,1309 @@
+ALG211+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+BOO109+1         D:68 ED:52 S: 7 F:45 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+COM003+1         D:69 ED:52 S:29 F:23 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+COM003+2         D:69 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+COM003+3         D:69 ED:52 S:35 F:17 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+COM007+1         D:69 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+COM008+1         D:69 ED:52 S:18 F:34 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR025+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR025+2         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR025+3         D:68 ED:52 S:41 F:11 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR026+1         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR026+2         D:68 ED:52 S:39 F:13 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR026+3         D:68 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR027+1         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR027+2         D:68 ED:52 S:31 F:21 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR027+3         D:68 ED:52 S:20 F:32 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR028+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR028+2         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR028+3         D:68 ED:52 S:41 F:11 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR029+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR029+2         D:68 ED:52 S:38 F:14 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR029+3         D:68 ED:52 S:27 F:25 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR030+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR030+2         D:68 ED:52 S:38 F:14 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR030+3         D:68 ED:52 S:22 F:30 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+CSR031+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR031+2         D:68 ED:52 S:40 F:12 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR031+3         D:68 ED:52 S:32 F:20 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR032+1         D:68 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR032+2         D:68 ED:52 S:42 F:10 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR032+3         D:68 ED:52 S:32 F:20 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR033+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR033+2         D:68 ED:52 S:32 F:20 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR033+3         D:68 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR034+1         D:68 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR034+2         D:68 ED:52 S:34 F:18 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR034+3         D:68 ED:52 S:34 F:18 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR035+1         D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR035+2         D:68 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR035+3         D:68 ED:52 S:38 F:14 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR036+1         D:69 ED:52 S:40 F:12 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR036+2         D:68 ED:52 S:22 F:30 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR036+3         D:68 ED:52 S: 9 F:43 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR037+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR037+2         D:68 ED:52 S:40 F:12 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR037+3         D:68 ED:52 S:37 F:15 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR038+1         D:68 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR038+2         D:68 ED:52 S:31 F:21 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR038+3         D:68 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR039+1         D:68 ED:52 S:41 F:11 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR039+2         D:68 ED:52 S:23 F:29 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR039+3         D:68 ED:52 S: 9 F:43 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR040+1         D:68 ED:52 S:43 F: 9 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR040+2         D:68 ED:52 S:33 F:19 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR040+3         D:68 ED:52 S:18 F:34 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR041+1         D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR041+2         D:68 ED:52 S:42 F:10 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR041+3         D:68 ED:52 S:33 F:19 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR042+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR042+2         D:68 ED:52 S:42 F:10 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR042+3         D:68 ED:52 S:32 F:20 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR043+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR043+2         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR043+3         D:68 ED:52 S:41 F:11 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR044+1         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR044+2         D:68 ED:52 S:29 F:23 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR044+3         D:68 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR045+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR045+2         D:68 ED:52 S:37 F:15 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR045+3         D:68 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR046+1         D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR046+2         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR046+3         D:68 ED:52 S:41 F:11 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR047+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR047+2         D:68 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR047+3         D:68 ED:52 S:38 F:14 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR048+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR048+2         D:68 ED:52 S:42 F:10 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR048+3         D:68 ED:52 S:35 F:17 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR049+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR049+2         D:68 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR049+3         D:68 ED:52 S: 9 F:43 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR050+1         D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR050+2         D:68 ED:52 S:32 F:20 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR050+3         D:68 ED:52 S:25 F:27 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR051+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR051+2         D:68 ED:52 S:46 F: 6 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR051+3         D:68 ED:52 S:39 F:13 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR052+1         D:68 ED:52 S:47 F: 5 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR052+2         D:68 ED:52 S:35 F:17 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR052+3         D:68 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR053+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR053+2         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR053+3         D:68 ED:52 S:41 F:11 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR054+1         D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR054+2         D:68 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR054+3         D:68 ED:52 S:38 F:14 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR055+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR055+2         D:68 ED:52 S:41 F:11 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR055+3         D:68 ED:52 S:32 F:20 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR056+1         D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR056+2         D:68 ED:52 S:39 F:13 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR056+3         D:68 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR057+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR057+2         D:68 ED:52 S:38 F:14 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR057+3         D:68 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR058+1         D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR058+2         D:68 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR058+3         D:68 ED:52 S:37 F:15 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR059+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR059+2         D:68 ED:52 S:42 F:10 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR059+3         D:68 ED:52 S:36 F:16 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR060+1         D:68 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR060+2         D:68 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR060+3         D:68 ED:52 S:13 F:39 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+CSR061+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR061+2         D:68 ED:52 S:24 F:28 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR061+3         D:68 ED:52 S:11 F:41 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR062+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR062+2         D:68 ED:52 S:34 F:18 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR062+3         D:68 ED:52 S:21 F:31 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+CSR063+1         D:68 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR063+2         D:68 ED:52 S:32 F:20 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR063+3         D:68 ED:52 S:30 F:22 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR064+1         D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR064+2         D:68 ED:52 S:39 F:13 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR064+3         D:68 ED:52 S:27 F:25 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR065+1         D:68 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR065+2         D:68 ED:52 S:39 F:13 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR065+3         D:68 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR066+1         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR066+2         D:68 ED:52 S:31 F:21 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR066+3         D:68 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR067+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR067+2         D:68 ED:52 S:43 F: 9 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR067+3         D:68 ED:52 S:32 F:20 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR068+1         D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR068+2         D:68 ED:52 S:42 F:10 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR068+3         D:68 ED:52 S:37 F:15 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR069+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR069+2         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR069+3         D:68 ED:52 S:41 F:11 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR070+1         D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR070+2         D:68 ED:52 S:33 F:19 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR070+3         D:68 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR071+1         D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR071+2         D:68 ED:52 S:41 F:11 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR071+3         D:68 ED:52 S:30 F:22 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR072+1         D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR072+2         D:68 ED:52 S:45 F: 7 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR072+3         D:68 ED:52 S:41 F:11 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR073+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR073+2         D:68 ED:52 S:33 F:19 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR073+3         D:68 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR074+1         D:69 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+CSR074+2         D:68 ED:52 S:38 F:14 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+CSR074+3         D:68 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR112+1         D:67 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+1         D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+2         D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+3         D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+4         D:67 ED:52 S:21 F:31 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+5         D:67 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+6         D:67 ED:52 S:33 F:19 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+7         D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+8         D:67 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+9         D:67 ED:52 S:21 F:31 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+10        D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+11        D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+12        D:67 ED:52 S:21 F:31 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+13        D:67 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+14        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+15        D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+16        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+17        D:67 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+18        D:67 ED:52 S:31 F:21 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+19        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+20        D:67 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+21        D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+22        D:67 ED:52 S:21 F:31 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+23        D:67 ED:52 S:24 F:28 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+24        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+25        D:67 ED:52 S:24 F:28 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+26        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+27        D:67 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+28        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR113+29        D:67 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+30        D:67 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR113+31        D:67 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR114+1         D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+2         D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+3         D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+4         D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+5         D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+6         D:67 ED:52 S:36 F:16 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+7         D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+8         D:67 ED:52 S:21 F:31 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR114+9         D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+10        D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+11        D:67 ED:52 S:20 F:32 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+12        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+13        D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+14        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+15        D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+16        D:67 ED:52 S:30 F:22 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+17        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+18        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+19        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+20        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+21        D:67 ED:52 S:27 F:25 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+22        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+23        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+24        D:67 ED:52 S:21 F:31 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR114+25        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+26        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+27        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+28        D:67 ED:52 S:21 F:31 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR114+29        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR114+30        D:67 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR115+1         D:67 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR115+2         D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+3         D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+4         D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+5         D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+6         D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+7         D:67 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR115+8         D:67 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR115+9         D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+10        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+11        D:67 ED:52 S:20 F:32 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+12        D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+13        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+14        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+15        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+16        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+17        D:67 ED:52 S:27 F:25 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+18        D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+19        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+20        D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+21        D:67 ED:52 S:33 F:19 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+22        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+23        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+24        D:67 ED:52 S:30 F:22 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+25        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+26        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+27        D:67 ED:52 S:20 F:32 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+28        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+29        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+30        D:67 ED:52 S:30 F:22 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+31        D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+32        D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+33        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+34        D:67 ED:52 S:18 F:34 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+35        D:67 ED:52 S:18 F:34 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+36        D:67 ED:52 S:29 F:23 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+37        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+38        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+39        D:67 ED:52 S:30 F:22 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+40        D:67 ED:52 S:29 F:23 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+41        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+42        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+43        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+44        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+45        D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+46        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+47        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+48        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+49        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+50        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+51        D:67 ED:52 S:33 F:19 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+52        D:67 ED:52 S:32 F:20 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+53        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+54        D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+55        D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+56        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+57        D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+58        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+59        D:67 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR115+60        D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+61        D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+62        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+63        D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+64        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+65        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+66        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+67        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+68        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+69        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+70        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+71        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+72        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+73        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+74        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+75        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+76        D:67 ED:52 S:29 F:23 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+77        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+78        D:67 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+79        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+80        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+81        D:67 ED:52 S:30 F:22 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+82        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+83        D:67 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR115+84        D:67 ED:52 S:20 F:32 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+85        D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+86        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+87        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+88        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+89        D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+90        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+91        D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+92        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+93        D:67 ED:52 S:20 F:32 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+94        D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+95        D:67 ED:52 S:22 F:30 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR115+96        D:67 ED:52 S:26 F:26 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+97        D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+98        D:67 ED:52 S:25 F:27 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+99        D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR115+100       D:67 ED:52 S:27 F:25 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+1         D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+2         D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+3         D:67 ED:52 S:17 F:35 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+4         D:67 ED:52 S:20 F:32 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+5         D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+6         D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+7         D:67 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+8         D:67 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+9         D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+10        D:67 ED:52 S:17 F:35 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+11        D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+12        D:67 ED:52 S:20 F:32 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+13        D:67 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+14        D:67 ED:52 S:17 F:35 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+15        D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+16        D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+17        D:67 ED:52 S:17 F:35 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+18        D:67 ED:52 S:18 F:34 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+19        D:67 ED:52 S:20 F:32 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+20        D:67 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+21        D:67 ED:52 S:20 F:32 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+22        D:67 ED:52 S:20 F:32 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+23        D:67 ED:52 S:20 F:32 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+24        D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+25        D:67 ED:52 S:17 F:35 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+26        D:67 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+27        D:67 ED:52 S:17 F:35 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+28        D:67 ED:52 S:18 F:34 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+29        D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+30        D:67 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+31        D:67 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+32        D:67 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+33        D:67 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+34        D:67 ED:52 S:20 F:32 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+35        D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+36        D:67 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+37        D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+38        D:67 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+39        D:67 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+40        D:67 ED:52 S:21 F:31 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+41        D:67 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+42        D:67 ED:52 S:20 F:32 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+43        D:67 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+44        D:67 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+CSR116+45        D:67 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+46        D:67 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+CSR116+47        D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+GEO167+1         D:69 ED:52 S: 4 F:48 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+GEO168+1         D:69 ED:52 S: 5 F:47 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+GEO169+1         D:70 ED:52 S:27 F:25 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO170+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO170+2         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO170+3         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO171+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO171+2         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO171+3         D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO172+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO172+2         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO172+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO173+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO173+2         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO173+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO174+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO174+2         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO174+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO175+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO175+2         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO175+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO176+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO176+2         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO176+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO177+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO177+2         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO177+3         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO178+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO178+2         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO178+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO179+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO179+2         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO179+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO180+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO180+2         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO180+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO181+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO181+2         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO181+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO182+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO182+2         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO182+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO183+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO183+2         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO183+3         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO184+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO184+2         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO184+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO185+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO185+2         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO185+3         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO186+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO186+2         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO186+3         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO187+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO187+2         D:69 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO187+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO188+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO188+2         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO188+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO189+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO189+2         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO189+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO190+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO190+2         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO190+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO191+1         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO191+2         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO191+3         D:67 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO192+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO192+2         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO192+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO193+1         D:69 ED:52 S:40 F:12 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO193+2         D:69 ED:52 S:39 F:13 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO193+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO194+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO194+2         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO194+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO195+1         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO195+2         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO195+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO196+1         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO196+2         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO196+3         D:67 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO197+1         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO197+2         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO197+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO198+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO198+2         D:69 ED:52 S:39 F:13 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO198+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO199+1         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO199+2         D:69 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO199+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO200+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO200+2         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO200+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO201+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO201+2         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO201+3         D:67 ED:52 S:36 F:16 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO202+1         D:69 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO202+2         D:69 ED:52 S:37 F:15 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO202+3         D:67 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO203+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO203+2         D:69 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO203+3         D:67 ED:52 S:37 F:15 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO204+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO204+2         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO204+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO205+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO205+2         D:69 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO205+3         D:67 ED:52 S:32 F:20 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO206+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO206+2         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO206+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO207+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO207+2         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO207+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO208+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO208+2         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO208+3         D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO209+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO209+2         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO209+3         D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO210+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO210+2         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO210+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO211+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO211+2         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO212+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO212+2         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+GEO213+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO213+2         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO214+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO214+2         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO215+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO215+2         D:69 ED:52 S:37 F:15 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO216+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO216+2         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO216+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO217+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO217+2         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO217+3         D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO218+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO218+2         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO218+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO219+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO219+2         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO219+3         D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO220+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO220+2         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO220+3         D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO221+1         D:69 ED:52 S:39 F:13 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO221+2         D:69 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO221+3         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO222+1         D:69 ED:52 S:37 F:15 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO222+2         D:69 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO222+3         D:67 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO223+1         D:69 ED:52 S:37 F:15 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO223+2         D:69 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO223+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO224+3         D:67 ED:52 S:40 F:12 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO225+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO225+2         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO225+3         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO226+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO226+2         D:69 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO226+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO227+1         D:60 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO227+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO228+1         D:60 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO229+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO230+1         D:60 ED:52 S:30 F:22 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO231+1         D:60 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO231+3         D:67 ED:52 S:37 F:15 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO232+1         D:60 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO232+3         D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO233+1         D:60 ED:52 S:43 F: 9 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO233+3         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO234+1         D:60 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO234+3         D:67 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO235+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO235+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO236+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO236+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO237+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO237+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO238+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO238+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO239+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO239+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO240+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO240+3         D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO241+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO241+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO242+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO242+3         D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO243+1         D:60 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO243+3         D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO244+1         D:60 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO244+3         D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO245+1         D:60 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO245+3         D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO246+1         D:60 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO246+3         D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO247+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO247+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO248+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO248+3         D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO249+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO249+3         D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO250+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO250+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO251+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO251+3         D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO252+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO252+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO253+1         D:60 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO253+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO254+1         D:60 ED:52 S:30 F:22 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO255+1         D:60 ED:52 S:41 F:11 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO255+3         D:67 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO256+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO256+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO257+1         D:60 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO257+3         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO258+1         D:60 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO258+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO259+1         D:60 ED:52 S:31 F:21 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+GEO260+1         D:55 ED:52 S:32 F:20 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+GEO261+1         D:60 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO261+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO262+1         D:60 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO262+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO263+1         D:60 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO263+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO264+1         D:60 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO264+3         D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO265+3         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GEO266+3         D:67 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO267+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO268+3         D:67 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GEO269+3         D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GRA014+1         D:70 ED:52 S:38 F:14 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+GRP001+6         D:69 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+GRP012+5         D:69 ED:52 S:32 F:20 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+KRS130+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS131+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS132+1         D:69 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS134+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS135+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS136+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS137+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS139+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS141+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS146+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS147+1         D:69 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS148+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS149+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS150+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS151+1         D:69 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS152+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS153+1         D:69 ED:52 S:36 F:16 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS154+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS155+1         D:69 ED:52 S:37 F:15 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS156+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS157+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS158+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS159+1         D:69 ED:52 S:31 F:21 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS160+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS161+1         D:69 ED:52 S:36 F:16 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS164+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS165+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS166+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS168+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS169+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS170+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS171+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS178+1         D:65 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS179+1         D:65 ED:52 S:39 F:13 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+KRS180+1         D:65 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS181+1         D:65 ED:52 S:38 F:14 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+KRS186+1         D:65 ED:52 S:25 F:27 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS187+1         D:65 ED:52 S:32 F:20 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS188+1         D:65 ED:52 S:25 F:27 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS189+1         D:65 ED:52 S:25 F:27 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS190+1         D:65 ED:52 S:31 F:21 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS191+1         D:65 ED:52 S:32 F:20 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS192+1         D:65 ED:52 S:25 F:27 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS193+1         D:65 ED:52 S:33 F:19 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS194+1         D:65 ED:52 S:32 F:20 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS195+1         D:65 ED:52 S:34 F:18 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS196+1         D:65 ED:52 S:32 F:20 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS200+1         D:65 ED:52 S:37 F:15 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+KRS201+1         D:65 ED:52 S:34 F:18 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS202+1         D:65 ED:52 S:31 F:21 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS203+1         D:65 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS215+1         D:65 ED:52 S:30 F:22 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+KRS216+1         D:65 ED:52 S:24 F:28 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS217+1         D:65 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS233+1         D:65 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS234+1         D:65 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS235+1         D:65 ED:52 S:23 F:29 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS251+1         D:65 ED:52 S:16 F:36 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS254+1         D:65 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS255+1         D:65 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS256+1         D:65 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+KRS257+1         D:65 ED:52 S:35 F:17 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+KRS258+1         D:65 ED:52 S:32 F:20 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS259+1         D:65 ED:52 S:32 F:20 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS260+1         D:65 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS261+1         D:65 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS262+1         D:65 ED:52 S:31 F:21 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS263+1         D:65 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS264+1         D:65 ED:52 S:14 F:38 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS265+1         D:65 ED:52 S:35 F:17 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS266+1         D:65 ED:52 S:35 F:17 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+KRS267+1         D:65 ED:52 S:33 F:19 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+KRS268+1         D:65 ED:52 S:31 F:21 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LAT258+1         D:69 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL028+1         D:52 ED:52 S: 4 F:48 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL028+2         D:52 ED:52 S: 4 F:48 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL061+1         D:52 ED:52 S: 6 F:46 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL061+2         D:52 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL062+1         D:52 ED:52 S: 6 F:46 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL062+2         D:52 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL063+1         D:52 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL063+2         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL073+1         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL109+1         D:52 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL109+2         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL365+1         D:52 ED:52 S:21 F:31 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL365+2         D:52 ED:52 S: 7 F:45 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL368+1         D:52 ED:52 S:16 F:36 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL368+2         D:52 ED:52 S: 8 F:44 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL369+1         D:52 ED:52 S:10 F:42 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL369+2         D:52 ED:52 S: 4 F:48 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL370+1         D:52 ED:52 S:14 F:38 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL370+2         D:52 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL371+1         D:52 ED:52 S:13 F:39 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL371+2         D:52 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL372+1         D:52 ED:52 S:12 F:40 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL372+2         D:52 ED:52 S: 4 F:48 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL373+1         D:52 ED:52 S: 9 F:43 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL373+2         D:52 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL374+1         D:52 ED:52 S: 7 F:45 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL374+2         D:52 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL375+1         D:52 ED:52 S: 6 F:46 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL375+2         D:52 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL376+1         D:52 ED:52 S: 7 F:45 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL376+2         D:52 ED:52 S: 3 F:49 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL377+1         D:52 ED:52 S: 6 F:46 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL377+2         D:52 ED:52 S: 3 F:49 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL382+1         D:52 ED:52 S:15 F:37 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL382+2         D:52 ED:52 S: 6 F:46 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL383+1         D:52 ED:52 S:11 F:41 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL383+2         D:52 ED:52 S: 3 F:49 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL384+1         D:52 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL384+2         D:52 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL390+1         D:52 ED:52 S: 8 F:44 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL390+2         D:52 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL391+1         D:52 ED:52 S: 7 F:45 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL391+2         D:52 ED:52 S: 3 F:49 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL392+1         D:52 ED:52 S:10 F:42 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL392+2         D:52 ED:52 S: 4 F:48 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL393+1         D:52 ED:52 S: 6 F:46 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL393+2         D:52 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL394+1         D:52 ED:52 S: 6 F:46 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL394+2         D:52 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL395+1         D:52 ED:52 S: 6 F:46 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL395+2         D:52 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL403+1         D:52 ED:52 S: 9 F:43 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL403+2         D:52 ED:52 S: 7 F:45 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL414+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL419+1         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL419+2         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL420+1         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL420+2         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL421+1         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL421+2         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL422+1         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL422+2         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL636+1.001     D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL636+1.005     D:67 ED:52 S:23 F:29 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL636+1.010     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL636+1.015     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL636+1.020     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL638+1.001     D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL638+1.005     D:67 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL638+1.010     D:67 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL638+1.015     D:67 ED:52 S: 3 F:49 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL638+1.020     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL640+1.001     D:67 ED:52 S:26 F:26 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL640+1.005     D:67 ED:52 S:17 F:35 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL640+1.010     D:67 ED:52 S:14 F:38 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL640+1.015     D:67 ED:52 S:13 F:39 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL640+1.020     D:67 ED:52 S:10 F:42 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL642+1.001     D:67 ED:52 S:21 F:31 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL642+1.005     D:67 ED:52 S:16 F:36 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL642+1.010     D:67 ED:52 S:15 F:37 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL642+1.015     D:67 ED:52 S:14 F:38 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL642+1.020     D:67 ED:52 S:10 F:42 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL644+1.001     D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL644+1.005     D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL644+1.010     D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL644+1.015     D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL644+1.020     D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL646+1.001     D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL646+1.005     D:67 ED:52 S:19 F:33 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL646+1.010     D:67 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL646+1.015     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL646+1.020     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL648+1.001     D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL648+1.005     D:67 ED:52 S:18 F:34 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL648+1.010     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL648+1.015     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL648+1.020     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL650+1.001     D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL650+1.005     D:67 ED:52 S:17 F:35 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL650+1.010     D:67 ED:52 S: 7 F:45 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL650+1.015     D:67 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL650+1.020     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL652+1.001     D:67 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL652+1.005     D:67 ED:52 S: 8 F:44 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL652+1.010     D:67 ED:52 S: 6 F:46 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL652+1.015     D:67 ED:52 S: 4 F:48 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL652+1.020     D:67 ED:52 S: 6 F:46 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL654+1.001     D:67 ED:52 S:34 F:18 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL654+1.005     D:67 ED:52 S: 5 F:47 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL654+1.010     D:67 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL654+1.015     D:67 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL654+1.020     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL656+1.001     D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL656+1.005     D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL656+1.010     D:67 ED:52 S:19 F:33 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL656+1.015     D:67 ED:52 S: 8 F:44 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL656+1.020     D:67 ED:52 S: 4 F:48 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL658+1.001     D:67 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL658+1.005     D:67 ED:52 S:11 F:41 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL658+1.010     D:67 ED:52 S: 7 F:45 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL658+1.015     D:67 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL658+1.020     D:67 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL660+1.001     D:67 ED:52 S:13 F:39 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL660+1.005     D:67 ED:52 S:10 F:42 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL660+1.010     D:67 ED:52 S: 7 F:45 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL660+1.015     D:67 ED:52 S: 6 F:46 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL660+1.020     D:67 ED:52 S: 7 F:45 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL662+1.001     D:68 ED:52 S:49 F: 3 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL662+1.005     D:67 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL662+1.010     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL662+1.015     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL662+1.020     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL664+1.001     D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL664+1.005     D:67 ED:52 S:22 F:30 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL664+1.010     D:67 ED:52 S: 4 F:48 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL664+1.015     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL664+1.020     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL666+1.001     D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL666+1.005     D:67 ED:52 S:18 F:34 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL666+1.010     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL666+1.015     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL666+1.020     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL668+1.001     D:67 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL668+1.005     D:67 ED:52 S:12 F:40 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL668+1.010     D:67 ED:52 S:10 F:42 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL668+1.015     D:67 ED:52 S: 9 F:43 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL668+1.020     D:67 ED:52 S: 4 F:48 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL670+1.001     D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL670+1.005     D:67 ED:52 S: 4 F:48 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL670+1.010     D:67 ED:52 S: 2 F:50 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL670+1.015     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL670+1.020     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL672+1.001     D:67 ED:52 S:37 F:15 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL672+1.005     D:67 ED:52 S:19 F:33 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL672+1.010     D:67 ED:52 S: 9 F:43 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL672+1.015     D:67 ED:52 S: 4 F:48 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL672+1.020     D:67 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL674+1.001     D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL674+1.005     D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL674+1.010     D:67 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL674+1.015     D:67 ED:52 S:29 F:23 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL674+1.020     D:67 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL676+1.001     D:67 ED:52 S:11 F:41 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL676+1.005     D:67 ED:52 S: 7 F:45 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL676+1.010     D:67 ED:52 S: 8 F:44 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+LCL676+1.015     D:67 ED:52 S: 7 F:45 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL676+1.020     D:67 ED:52 S: 6 F:46 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL678+1.001     D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL678+1.005     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL678+1.010     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL678+1.015     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL678+1.020     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL680+1.001     D:68 ED:52 S:49 F: 3 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL680+1.005     D:67 ED:52 S: 2 F:50 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL680+1.010     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL680+1.015     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL680+1.020     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL682+1.001     D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL682+1.005     D:67 ED:52 S:14 F:38 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL682+1.010     D:67 ED:52 S: 3 F:49 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL682+1.015     D:67 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL682+1.020     D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL684+1.001     D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL684+1.005     D:67 ED:52 S:12 F:40 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL684+1.010     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL684+1.015     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL684+1.020     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL686+1.001     D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL686+1.005     D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL686+1.010     D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL686+1.015     D:67 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL686+1.020     D:67 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+LCL688+1.001     D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+LCL688+1.005     D:67 ED:52 S: 3 F:49 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL688+1.010     D:67 ED:52 S: 2 F:50 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL688+1.015     D:67 ED:52 S: 2 F:50 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL688+1.020     D:67 ED:52 S: 2 F:50 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL876+1         D:67 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+LCL978+1         D:52 ED:52 S: 3 F:49 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL979+1         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL980+1         D:52 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+LCL981+1         D:52 ED:52 S: 5 F:47 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL982+1         D:52 ED:52 S:35 F:17 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+LCL983+1         D:52 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+MED001+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MED002+1         D:69 ED:52 S:36 F:16 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MED003+1         D:69 ED:52 S:37 F:15 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MED005+1         D:69 ED:52 S:30 F:22 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+MED006+1         D:69 ED:52 S:33 F:19 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MED007+1         D:69 ED:52 S:24 F:28 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+MED008+1         D:69 ED:52 S:30 F:22 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MED009+1         D:69 ED:52 S:21 F:31 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MED010+1         D:69 ED:52 S:30 F:22 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+MGT001+1         D:69 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT002+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT003+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT004+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT006+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT007+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT008+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT009+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT010+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT015+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT016+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT017+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT018+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT022+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT022+2         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT028+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT030+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT032+2         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT036+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT036+2         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT036+3         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT041+2         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT067+1         D:64 ED:52 S:33 F:19 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+MGT111+1         D:52 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT113+1         D:52 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT116+1         D:52 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MGT117+1         D:52 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MSC011+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MSC012+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+MSC019+1         D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+NLP001+1         D:70 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+NLP079+1         D:69 ED:52 S:30 F:22 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+NLP080+1         D:69 ED:52 S:30 F:22 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+NLP081+1         D:69 ED:52 S:29 F:23 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+NLP094+1         D:69 ED:52 S:30 F:22 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+NLP117+1         D:70 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+NLP122+1         D:70 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+NLP260+1         D:67 ED:52 S:14 F:38 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NLP261+1         D:67 ED:52 S:14 F:38 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NLP262+1         D:67 ED:52 S:11 F:41 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NUN054+1         D:58 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NUN055+1         D:58 ED:52 S: 6 F:46 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+NUN056+1         D:58 ED:52 S: 3 F:49 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+NUN057+1         D:58 ED:52 S: 1 F:51 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+NUN058+1         D:59 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+NUN059+1         D:55 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+NUN060+1         D:59 ED:52 S:28 F:24 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NUN061+1         D:59 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+NUN062+1         D:55 ED:52 S:31 F:21 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NUN065+1         D:59 ED:52 S:17 F:35 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NUN066+1         D:59 ED:52 S:18 F:34 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NUN067+1         D:59 ED:52 S:41 F:11 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+NUN068+1         D:59 ED:52 S:17 F:35 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NUN069+1         D:59 ED:52 S:39 F:13 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+NUN070+1         D:59 ED:52 S:31 F:21 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NUN071+1         D:59 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+NUN072+1         D:59 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+NUN073+1         D:59 ED:52 S:40 F:12 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+NUN074+1         D:59 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+NUN075+1         D:59 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+NUN076+1         D:59 ED:52 S:26 F:26 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NUN077+1         D:59 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+NUN078+1         D:59 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+NUN080+1         D:59 ED:52 S:33 F:19 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+NUN081+1         D:59 ED:52 S:29 F:23 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+NUN082+1         D:59 ED:52 S:11 F:41 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+NUN083+1         D:55 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+NUN084+1         D:59 ED:52 S: 2 F:50 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+NUN085+1         D:59 ED:52 S:13 F:39 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+NUN086+1         D:59 ED:52 S:11 F:41 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+NUN087+1         D:59 ED:52 S:28 F:24 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+NUN088+1         D:59 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+NUN089+1         D:59 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+PHI014+1         D:58 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+PRD001+1         D:62 ED:52 S:11 F:41 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+PUZ005+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+PUZ031+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+PUZ031+2         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+PUZ031+3         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+PUZ047+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+PUZ060+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+PUZ061+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+PUZ128+1         D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET009+3         D:69 ED:52 S:37 F:15 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET027+3         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET043+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET044+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET045+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SET046+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET047+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET062+3         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET573+3         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET574+3         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET575+3         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET576+3         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET588+3         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET589+3         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET590+3         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SET625+3         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET627+3         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET631+3         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET786+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET788+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET899+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET913+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SET915+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SEU158+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SEU158+3         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SEU163+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SEU163+3         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SEU167+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SEU167+3         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SEU261+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SEU263+1         D:69 ED:52 S:39 F:13 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SEU264+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SEU275+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SEV515+1         D:58 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB001+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SWB001+4         D:68 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB002+2         D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB002+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SWB002+4         D:68 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB003+2         D:67 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB003+3         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SWB003+4         D:67 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB004+2         D:67 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB005+2         D:68 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB009+2         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB009+3         D:67 ED:52 S:32 F:20 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SWB012+2         D:67 ED:52 S:35 F:17 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SWB012+3         D:67 ED:52 S:22 F:30 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+SWB014+2         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB014+3         D:67 ED:52 S:23 F:29 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+SWB016+2         D:67 ED:52 S:36 F:16 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SWB020+2         D:67 ED:52 S:27 F:25 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SWB022+2         D:67 ED:52 S:37 F:15 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SWB024+2         D:67 ED:52 S:38 F:14 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB025+2         D:67 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB029+2         D:67 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWB029+3         D:67 ED:52 S:24 F:28 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+SWB032+2         D:67 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWV011+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SWV014+1         D:69 ED:52 S:24 F:28 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+SWV437+1         D:67 ED:52 S:36 F:16 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SWV438+1         D:67 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN036+1         D:69 ED:52 S:35 F:17 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN036+2         D:69 ED:52 S:34 F:18 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN048+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN049+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN050+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN051+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN052+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN053+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN054+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN055+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN056+1         D:70 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN057+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN058+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN059+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN060+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN061+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN062+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN063+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN064+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN065+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN066+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN067+1         D:69 ED:52 S:33 F:19 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN068+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN069+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN070+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN073+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN079+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN081+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN082+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN084+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN315+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN317+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN318+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN319+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN321+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN323+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN325+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN326+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN327+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN328+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN331+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN332+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN333+1         D:70 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN334+1         D:69 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN336+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN338+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN339+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN340+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN341+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN343+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN345+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN346+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN347+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN349+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN350+1         D:69 ED:52 S:43 F: 9 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN351+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN352+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN353+1         D:69 ED:52 S:25 F:27 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+SYN354+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN355+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN356+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN357+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN358+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN359+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN360+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN361+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN362+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN363+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN364+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN365+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN366+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN367+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN368+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN369+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN370+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN371+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN372+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN373+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN374+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN375+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN376+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN377+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN378+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN379+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN380+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN381+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN382+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN383+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN384+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN385+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN386+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN394+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN395+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN396+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN397+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN398+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN399+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN401+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN402+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN403+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN404+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN405+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN406+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN407+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN408+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN409+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN410+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN411+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN412+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN413+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN436+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN439+1         D:70 ED:52 S:16 F:36 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN440+1         D:70 ED:52 S:18 F:34 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN442+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN443+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN444+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN445+1         D:70 ED:52 S:26 F:26 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN447+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN448+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN450+1         D:70 ED:52 S:22 F:30 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN451+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN452+1         D:70 ED:52 S:18 F:34 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN454+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN455+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN457+1         D:70 ED:52 S:17 F:35 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN458+1         D:70 ED:52 S:22 F:30 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN459+1         D:70 ED:52 S:22 F:30 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN460+1         D:70 ED:52 S:17 F:35 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN461+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN462+1         D:70 ED:52 S:23 F:29 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN465+1         D:70 ED:52 S:18 F:34 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN466+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN467+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN468+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN469+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN470+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN471+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN472+1         D:70 ED:52 S:18 F:34 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN473+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN474+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN475+1         D:70 ED:52 S:23 F:29 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN476+1         D:70 ED:52 S:18 F:34 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN477+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN478+1         D:70 ED:52 S:22 F:30 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN479+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN480+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN481+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN482+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN483+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN484+1         D:70 ED:52 S:22 F:30 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN485+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN486+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN487+1         D:70 ED:52 S:18 F:34 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN488+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN489+1         D:70 ED:52 S:17 F:35 SC: 5 SCS: 3 SCF: 2 NSC: 0 Rating: 0.40
+SYN498+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN499+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN500+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN501+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN502+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN503+1         D:70 ED:52 S:19 F:33 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN504+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN505+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN506+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN507+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN508+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN509+1         D:70 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN510+1         D:70 ED:52 S:22 F:30 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN511+1         D:70 ED:52 S:22 F:30 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN512+1         D:70 ED:52 S:21 F:31 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN548+1         D:69 ED:52 S:28 F:24 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN549+1         D:69 ED:52 S:34 F:18 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN550+1         D:69 ED:52 S:33 F:19 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN721+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN722+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN723+1         D:69 ED:52 S:24 F:28 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN724+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN726+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN727+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN728+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN729+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN730+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN731+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN732+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN733+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN917+1         D:69 ED:52 S:30 F:22 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN918+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN919+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN920+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN921+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN922+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN923+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN924+1         D:70 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN925+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN926+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN927+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN928+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN929+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN930+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN931+1         D:70 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN934+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN935+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN936+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN937+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN938+1         D:69 ED:52 S:25 F:27 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN939+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN940+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN941+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN942+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN943+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN944+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN945+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN946+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN947+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN948+1         D:69 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN949+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN950+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN951+1         D:70 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN952+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN953+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN954+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN955+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN956+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN957+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN958+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN959+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN960+1         D:70 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN961+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN962+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN963+1         D:70 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN964+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN965+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN966+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN967+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN968+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN969+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN970+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN971+1         D:69 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN972+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN974+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN975+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN976+1         D:70 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN979+1         D:70 ED:52 S:48 F: 4 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN980+1         D:69 ED:52 S:44 F: 8 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN981+1         D:70 ED:52 S:47 F: 5 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYN986+1.000     D:67 ED:52 S:46 F: 6 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN986+1.001     D:67 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN986+1.002     D:67 ED:52 S:41 F:11 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN986+1.003     D:67 ED:52 S:40 F:12 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYN986+1.004     D:67 ED:52 S: 4 F:48 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+SYN986+1.005     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+SYN986+1.006     D:67 ED:52 S: 0 F:52 SC: 5 SCS: 0 SCF: 5 NSC: 0 Rating: 1.00
+SYO525+1.015     D:68 ED:52 S:17 F:35 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+SYO525+1.018     D:68 ED:52 S:11 F:41 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+SYO525+1.021     D:68 ED:52 S: 6 F:46 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+SYO525+1.024     D:68 ED:52 S: 6 F:46 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+SYO525+1.027     D:68 ED:52 S: 5 F:47 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+SYO525+1.030     D:68 ED:52 S: 5 F:47 SC: 5 SCS: 1 SCF: 4 NSC: 0 Rating: 0.80
+SYO578+1         D:65 ED:52 S:47 F: 5 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYO580+1         D:65 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYO604+1         D:58 ED:52 S:20 F:32 SC: 5 SCS: 4 SCF: 1 NSC: 0 Rating: 0.20
+SYO605+1         D:58 ED:52 S:19 F:33 SC: 5 SCS: 2 SCF: 3 NSC: 0 Rating: 0.60
+SYO606+1         D:58 ED:52 S:23 F:29 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+SYO607+1         D:58 ED:52 S:39 F:13 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+TOP021+1         D:69 ED:52 S:45 F: 7 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00
+TOP022+1         D:69 ED:52 S:42 F:10 SC: 5 SCS: 5 SCF: 0 NSC: 0 Rating: 0.00

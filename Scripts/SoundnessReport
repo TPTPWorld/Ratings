@@ -1,0 +1,117 @@
+#!/usr/bin/perl -w
+
+use strict "vars";
+#-----------------------------------------------------------------------------
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+my $RatingsDirectory = "$TPTPDirectory/Ratings";
+my $SPCsDirectory = "$TPTPDirectory/SPCs";
+my $SPCListsDirectory  = "$SPCsDirectory/SPCLists";
+my $RatedSPCsDirectory = "$RatingsDirectory/RatedSPCs";
+my $SystemsInSPCsDirectory = "$RatingsDirectory/SystemsInSPCs";
+
+my $DefaultQuietFlag = "-q0";
+#-----------------------------------------------------------------------------
+my $QuietFlag;
+my $QuietLevel;
+
+#----Quiet flag may be first argument
+if (defined($QuietFlag = $ARGV[0]) && ($QuietFlag =~ /^-q\d/)) {
+    shift(@ARGV);
+} else {
+    $QuietFlag = $DefaultQuietFlag;
+}
+
+#----Check there were enough parameters
+if (@ARGV < 1) {
+    die("ERROR: Usage is CompletenessReport [-qN] <system---version>\n");
+}
+
+#----Extract the quietness level
+($QuietLevel) = ($QuietFlag =~ /-q(\d)/);
+
+DoReport($QuietLevel,@ARGV);
+#-----------------------------------------------------------------------------
+sub DoReport {
+    my ($QuietLevel,@Systems) = @_;
+
+    my $SPC;
+
+    foreach $SPC (<$SPCListsDirectory/*>) {
+        ($SPC) = ($SPC =~ /.*\/(.*)/);
+        ReportOnSPC($QuietLevel,$SPC,\@Systems);
+    }
+}
+#-----------------------------------------------------------------------------
+sub ReportOnSPC {
+    my ($QuietLevel,$SPC,$SystemsRef) = @_;
+
+    my $ResultsFileHandle = "ResultsFileHandle";
+    my @ResultsLines;
+    my $System;
+    my $SystemName;
+    my $SystemVersion;
+    my $RequestedSystemVersion;
+    my @AllSystemLines;
+    my $SystemLine;
+    my $ProblemsSolved;
+    my $SPCSize;
+    my $Line;
+
+#----Get system data
+    if (!open($ResultsFileHandle,"<$SystemsInSPCsDirectory/$SPC")) {
+        print("ERROR: Cannot open $SystemsInSPCsDirectory/$SPC\n");
+        return;
+    }
+
+    @ResultsLines = <$ResultsFileHandle>;
+    close($ResultsFileHandle);
+
+    ($Line) = grep(/Unbiased SPC size/,@ResultsLines);
+    ($SPCSize) = ($Line =~ /Unbiased SPC size *([0-9]*)/);
+    foreach $System (@$SystemsRef) {
+        ($SystemName,$RequestedSystemVersion) = ($System =~ /(.*)---(.*)/);
+        ($SystemLine) = grep(/^$SystemName---.*solved/,@ResultsLines);
+        if (defined($SystemLine)) {
+            chomp($SystemLine);
+            ($SystemVersion,$ProblemsSolved) = ($SystemLine =~ 
+/\Q$SystemName\E---([^ ]*) .*solved *([0-9]*)/);
+            if (!defined($SystemVersion) || !defined($ProblemsSolved)) {
+                print("ERROR: Cannot extract data for $System from $SystemsInSPCsDirectory/$SPC\n");
+            } else {
+                printf("%-20s by %s---%s",$SPC,$SystemName,$SystemVersion);
+                if ($SystemVersion eq $RequestedSystemVersion) {
+                    printf("\n");
+                } else {
+                    printf(" (Note, not version %s)\n",
+$RequestedSystemVersion);
+                }
+                print("    No evidence of unsoundness\n");
+                $Line = sprintf(
+"%-20s : %4.2f right  %4.2f not wrong",$System,
+$SPCSize > 0 ? $ProblemsSolved/$SPCSize : 0,
+$SPCSize > 0 ? ($SPCSize-$ProblemsSolved)/$SPCSize : 1);
+                push(@AllSystemLines,($Line));
+            }
+        } else {
+            printf("$System is unrated for $SPC\n");
+        }
+    }
+
+    if ($QuietLevel <= 0) {
+        if (@AllSystemLines) {
+            printf("%-20s by SOTA contributors\n",$SPC);
+            printf("    %-20s : %4d\n","Unbiased SPC size",$SPCSize);
+            foreach $SystemLine (@AllSystemLines) {
+                print("    $SystemLine\n");
+            }
+        }
+        print("\n");
+    }
+    
+}
+#-----------------------------------------------------------------------------

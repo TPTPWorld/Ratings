@@ -1,0 +1,182 @@
+#!/usr/bin/perl -w
+
+use strict "vars";
+#-----------------------------------------------------------------------------
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+my $RatingsDirectory = "$TPTPDirectory/Ratings";
+my $SPCsDirectory = "$TPTPDirectory/SPCs";
+my $SPCListsDirectory  = "$SPCsDirectory/SPCLists";
+my $RatedSPCsDirectory = "$RatingsDirectory/RatedSPCs";
+my $SystemsInSPCsDirectory = "$RatingsDirectory/SystemsInSPCs";
+
+my $DefaultQuietFlag = "-q0";
+#-----------------------------------------------------------------------------
+    my $QuietFlag;
+    my $QuietLevel;
+
+#----Quiet flag may be first argument
+    if (defined($QuietFlag = $ARGV[0]) && ($QuietFlag =~ /^-q\d/)) {
+        shift(@ARGV);
+    } else {
+        $QuietFlag = $DefaultQuietFlag;
+    }
+
+#----Check there were enough parameters
+    if (@ARGV < 1) {
+        die("ERROR: Usage is CompletenessReport [-qN] <SPCs> <Systems>\n");
+    }
+
+#----Extract the quietness level
+    ($QuietLevel) = ($QuietFlag =~ /-q(\d)/);
+
+    DoReport($QuietLevel,@ARGV);
+#-----------------------------------------------------------------------------
+sub DoReport {
+    my ($QuietLevel,@SPCsAndSystems) = @_;
+
+    my @SPCs;
+    my $SPC;
+
+#----Take the SPCs of the front of the list
+    while (defined($SPCsAndSystems[0]) && $SPCsAndSystems[0] !~ /.*---.*/) {
+        $SPC = shift(@SPCsAndSystems);
+        $SPC =~ s/.*\///;
+        if (! -f "$SPCListsDirectory/$SPC") {
+            die("ERROR: $SPC is not an SPC known for CompletenessReport\n");
+        }
+        push(@SPCs,($SPC));
+    }
+#----If none then take list from directory
+    if (scalar(@SPCs) == 0) {
+        @SPCs = <$SPCListsDirectory/*>;
+        foreach $SPC (@SPCs) {
+            ($SPC) = ($SPC =~ /.*\/(.*)/);
+        }
+    }
+
+    foreach $SPC (@SPCs) {
+        ReportOnSPC($QuietLevel,$SPC,@SPCsAndSystems);
+    }
+
+}
+#-----------------------------------------------------------------------------
+sub ReportOnSPC {
+    my ($QuietLevel,$SPC,@Systems) = @_;
+
+    my $ResultsFileHandle = "ResultsFileHandle";
+    my @ResultsLines;
+    my $System;
+    my $SystemName;
+    my $SystemVersion;
+    my $RequestedSystemVersion;
+    my @AllSystemLines;
+    my $SystemLine;
+    my @OtherSystemLines;
+    my $SOTAContributorIndicator;
+    my $SSR;
+    my $Line;
+    my $Index;
+
+#----Get system data
+    if (!open($ResultsFileHandle,"<$SystemsInSPCsDirectory/$SPC")) {
+        print("ERROR: Cannot open $SystemsInSPCsDirectory/$SPC\n");
+        return;
+    }
+    @ResultsLines = <$ResultsFileHandle>;
+    close($ResultsFileHandle);
+
+#----If no systems specified, then do all systems
+    if (scalar(@Systems) == 0) {
+        @Systems = grep(/^.+---[^ ]+ .*solved /,@ResultsLines);
+        foreach $System (@Systems) {
+            chomp($System);
+            $System =~ s/ .*//;
+        }
+    }
+
+    foreach $System (@Systems) {
+        ($SystemName,$RequestedSystemVersion) = ($System =~ /(.*)---(.*)/);
+#DEBUG print("===$SystemName===\n");
+#DEBUG print("---@ResultsLines---\n");
+        ($SystemLine) = grep(/^$SystemName---.*solved/,@ResultsLines);
+        if (defined($SystemLine)) {
+            chomp($SystemLine);
+            ($SystemVersion,$SOTAContributorIndicator,$SSR) = ($SystemLine =~ 
+/\Q$SystemName\E---([^ ]*) *(.) solved .* ([0-9\.]*) SSR/);
+            if (!defined($SystemVersion) || 
+!defined($SOTAContributorIndicator) || !defined($SSR)) {
+                print("ERROR: Cannot extract data for $System from $SystemsInSPCsDirectory/$SPC\n");
+            } else {
+                printf("%-20s by %s---%s",$SPC,$SystemName,$SystemVersion);
+                if ($SystemVersion eq $RequestedSystemVersion) {
+                    printf("\n");
+                } else {
+                    printf(" (Note, not version %s)\n",
+$RequestedSystemVersion);
+                }
+                @OtherSystemLines = grep(/---.* solved /,@ResultsLines);
+                printf("    Rating %4.2f%26s",$SSR,"");
+                if ($QuietLevel <= 0) {
+                    printf(" (Top 5: ");
+                    $Index = 0;
+                    while ($Index < 5 && defined($OtherSystemLines[$Index])) {
+                       ($SSR) = ($OtherSystemLines[$Index] =~ 
+/.* ([0-9\.]*) SSR/);
+                       print("$SSR ");
+                           $Index++;
+                    }
+                    printf(")");
+                }
+                print("\n");
+                SWITCHSOTAContributorIndicator: {
+                    if ($SOTAContributorIndicator eq "C" || $SOTAContributorIndicator eq "R") {
+                        printf("%-41s","    SOTA contributor");
+                        last SWITCHSOTAContributorIndicator;
+                    }
+                    if ($SOTAContributorIndicator eq "c") {
+                        printf("%-41s","    SOTA contributor (unused)");
+                        last SWITCHSOTAContributorIndicator;
+                    }
+                    if ($SOTAContributorIndicator eq "r") {
+                        printf("%-41s","    Rating contributor");
+                        last SWITCHSOTAContributorIndicator;
+                    }
+                    printf("%-41s","    Not a SOTA contributor");
+                }
+                if ($QuietLevel <= 0) {
+                    @OtherSystemLines = grep(/[CR] solved/,@OtherSystemLines);
+                    printf(" (There are %d SOTA contributors)",scalar(@OtherSystemLines));
+                }
+                print("\n");
+                push(@AllSystemLines,($SystemLine));
+            }
+        } else {
+            printf("$System is unrated for $SPC\n");
+        }
+    }
+
+    if ($QuietLevel <= 0) {
+        if (@AllSystemLines) {
+            printf("%-20s by SOTA contributors\n",$SPC);
+#----Get SPC data and SOTA system data
+            ($Line) = grep(/Unbiased SPC size/,@ResultsLines);
+            print("    $Line");
+            ($Line) = grep(/SOTA contributors   attempted/,@ResultsLines);
+            print("    $Line");
+            ($Line) = grep(/SOTA contributors      solved/,@ResultsLines);
+            print("    $Line");
+            ($Line) = grep(/SOTA contributors all  solved/,@ResultsLines);
+            print("    $Line");
+            foreach $SystemLine (@AllSystemLines) {
+                print("    $SystemLine\n");
+            }
+        }
+        print("\n");
+    }
+}
+#-----------------------------------------------------------------------------

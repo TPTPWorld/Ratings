@@ -1,0 +1,204 @@
+#!/usr/bin/perl -w
+
+use strict "vars";
+#-----------------------------------------------------------------------------
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+my $RatingsDirectory = "$TPTPDirectory/Ratings";
+my $SystemsInSPCsDirectory = "$RatingsDirectory/SystemsInSPCs";
+my $SystemsDirectory = "$TPTPDirectory/Systems";
+my $GetSystemInfoCommand = "$SystemsDirectory/GetSystemInfo";
+#-----------------------------------------------------------------------------
+DoMain();
+#-----------------------------------------------------------------------------
+sub DoMain {
+
+    my $QuietFlag;
+    my $Intention;
+    my $SPC;
+    my $SystemsInSPCFileHandle = "SystemsInSPCFileHandle";
+    my @SystemNames;
+    my $SystemLine;
+    my $SystemName;
+    my $TopFlag;
+    my $SOTAValue;
+    my $SSRValue;
+    my $MissingData;
+    my @RecommendedSystems;
+    my @SubsumedAcceptableSystems;
+    my @AcceptableMissingDataSystems;
+    my @SolvedOnlyEasyProblems;
+    my @SubsumedSolvedOnlyEasyProblems;
+
+#----Redirect STDERR to STDOUT
+    close(STDERR);
+    open(STDERR,">&STDOUT") || die("Cannot redirect STDERR to STDOUT\n");
+#----Flush output
+    $| = 1;
+
+#----Quiet flag might be first argument
+    if (defined($QuietFlag = $ARGV[0]) && ($QuietFlag =~ /^-q/)) {
+        shift(@ARGV);
+    } else {
+        $QuietFlag = "-q0"
+    }
+
+#----SPC is the argument
+    if (defined($SPC = $ARGV[0])) {
+        shift(@ARGV);
+    } else {
+        die("Usage: RecommendSystemForSPC [-qN] <SPC> [optional intention THM/UNS/CSA/SAT]\n");
+    }
+
+#----Intention might be next
+    if (scalar(@ARGV) > 0) {
+        $Intention = $ARGV[0];
+        shift(@ARGV);
+    } else {
+        $Intention = "NULL";
+    }
+
+#----Update the SPC according to intention
+    if ($Intention ne "NULL") {
+#DEBUG printf("Base SPC is $SPC, intention is $Intention\n");
+        substr($SPC,4,3,$Intention);
+#DEBUG printf("New SPC is $SPC\n");
+    }
+
+#----Check the SPC file exists
+    open($SystemsInSPCFileHandle,"<$SystemsInSPCsDirectory/$SPC") ||
+die("ERROR: Cannot open $SystemsInSPCsDirectory/$SPC for reading\n");
+
+#----Slurp in the file
+    @SystemNames = <$SystemsInSPCFileHandle>;
+    close($SystemsInSPCFileHandle);
+#DEBUG print("Look in these lines ...\n@SystemNames\n");
+
+#----Delete upto and including "SOTA contributors all"
+    while (@SystemNames && shift(@SystemNames) !~ /^SOTA contributors all/) {
+    }
+    if (! @SystemNames) {
+        die("ERROR: Cannot find system information in $SystemsInSPCsDirectory/$SPC\n");
+    }
+
+#----Look through lines for systems with data
+    $MissingData = 0;
+    while (defined($SystemLine = shift(@SystemNames))) {
+#----Check if into those missing data
+        if ($SystemLine =~ /---- Systems not in SPC/) {
+            $MissingData = 1;
+        }
+#----Check if a recommended system
+        if ($SystemLine =~ /---.* solved/) {
+            ($SystemName,$TopFlag,$SOTAValue,$SSRValue) = 
+($SystemLine =~ /^ *([^ ]*) *([ RrCc]) solved.* SPC +([\d\.]*).*= +([\d\.]*) SSR/);
+#DEBUG print("$SystemName,$TopFlag,$SOTAValue,$SSRValue\n");
+            if ($SSRValue > 0) {
+                if (!$MissingData) {
+                    if ($TopFlag eq "C" || $TopFlag eq "R") {
+                        push(@RecommendedSystems,("$SystemName===$SSRValue"));
+                    } else {
+                        push(@SubsumedAcceptableSystems,
+("$SystemName===$SSRValue"));
+                    }
+                } else {
+                    push(@AcceptableMissingDataSystems,
+("$SystemName===$SSRValue"));
+                }
+            } else {
+                if ($TopFlag eq "C" || $TopFlag eq "R") {
+                    push(@SolvedOnlyEasyProblems,("$SystemName===$SOTAValue"));
+                } else {
+                    push(@SubsumedSolvedOnlyEasyProblems,
+("$SystemName===$SOTAValue"));
+                }
+            }
+        }
+    }
+
+    if (scalar(@RecommendedSystems) > 0) {
+        if ($QuietFlag eq "-q0") {
+            ReportSystems("recommended",@RecommendedSystems);
+            ReportSystems("subsumed",@SubsumedAcceptableSystems);
+        } else {
+            if ($QuietFlag eq "-q1") {
+                ReportSystems("",@RecommendedSystems);
+                ReportSystems("",@SubsumedAcceptableSystems);
+            }  else {
+                ReportSystems("",@RecommendedSystems);
+            }
+        }
+    } elsif (scalar(@AcceptableMissingDataSystems) > 0) {
+        if ($QuietFlag eq "-q0") {
+            ReportSystems("recommended (missing data)",
+@AcceptableMissingDataSystems);
+        } else {
+            ReportSystems("",@AcceptableMissingDataSystems);
+        }
+    } elsif (scalar(@SolvedOnlyEasyProblems) > 0) {
+        if ($QuietFlag eq "-q0") {
+            ReportSystems("recommended (solved only easy)",
+@SolvedOnlyEasyProblems);
+            ReportSystems("subsumed (solved only easy)",
+@SubsumedSolvedOnlyEasyProblems);
+        } else {
+            ReportSystems("",@SolvedOnlyEasyProblems);
+            ReportSystems("",@SubsumedSolvedOnlyEasyProblems);
+        }
+    } else {
+        if ($QuietFlag eq "-q0") {
+            print("Cannot recommend system\n");
+        }
+    }
+}
+#-----------------------------------------------------------------------------
+sub ReportSystems {
+    my ($SystemType,@NameSSRPairs) = @_;
+
+    my $NameSSRPair;
+    my $SystemFullName;
+    my $SystemName;
+    my $SystemVersion;
+    my @SystemInfoFullNames;
+    my $SystemInfoFullName;
+    my $SystemInfoName;
+    my $SystemInfoVersion;
+    my $Score;
+    my @SystemsInfo;
+
+    @SystemsInfo = `$GetSystemInfoCommand Status`;
+    foreach $NameSSRPair (@NameSSRPairs) {
+        chomp($NameSSRPair);
+#DEBUG print("Consider $NameSSRPair\n");
+        ($SystemFullName,$Score) = ($NameSSRPair =~ /(.*)===(.*)/);
+        ($SystemName,$SystemVersion) = ($SystemFullName =~ /(.*)---(.*)/);
+#----Exclude SNARK by request
+        if ($SystemName !~ /SNARK/ && grep(/^$SystemName---.*READY/,
+@SystemsInfo)) {
+            @SystemInfoFullNames = grep(/^$SystemName---.*READY/,@SystemsInfo);
+            foreach $SystemInfoFullName (@SystemInfoFullNames) {
+                ($SystemInfoName,$SystemInfoVersion) = 
+($SystemInfoFullName =~ /(.*)---([^ ]*).*/);
+                $SystemInfoFullName = "$SystemInfoName---$SystemInfoVersion";
+#DEBUG print("Found $SystemInfoName,$SystemInfoVersion\n");
+                if ($SystemInfoName eq $SystemName && 
+($SystemInfoVersion cmp $SystemVersion) >= 0) {
+#DEBUG print("Use it!\n");
+                    if ($SystemType eq "") {
+                        printf("%s\n",$SystemInfoFullName);
+                    } else {
+                        printf("%-20s %-12s %4.2f\n",$SystemInfoFullName,
+$SystemType,$Score);
+                    }
+                } else {
+#DEBUG printf("Had to omit $NameSSRPair\n");
+                }
+            }
+        }
+    }
+}
+#-----------------------------------------------------------------------------

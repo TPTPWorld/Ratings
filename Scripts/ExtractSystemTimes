@@ -1,0 +1,84 @@
+#!/usr/bin/perl -w
+
+#-----------------------------------------------------------------------------
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+if (@ARGV != 4) {
+    die "Usage ExtractSystemTimes <Data file> <System name> <Version> <Time limit>\n"; 
+    }
+
+my ($ATPResultsFile,$RequiredSystemName,$RequiredSystemVersion,
+$TimeLimit) = @ARGV;
+
+my $ATPResultsHandle = "ATPResultsHandle";
+my $SystemName;
+my $SystemVersion;
+my $SystemResult;
+my %Systems;
+my $ATPResultsLine;
+my $ProblemName;
+
+printf("#%-16s %-10s\n","$RequiredSystemName $RequiredSystemVersion","Result");
+
+#----Open the results file and the times file
+open($ATPResultsHandle,$ATPResultsFile) || die "Cannot open $ATPResultsFile\n";
+
+#----Problem line in the results file
+while (defined($ATPResultsLine = <$ATPResultsHandle>)) {
+    chomp($ATPResultsLine);
+    if ($ATPResultsLine =~ /^[A-Z]{3}[0-9]{3}[+-][1-9][0-9]*/) {
+#----Extract problem name
+        ($ProblemName) = ($ATPResultsLine =~ /^([^ ]*)/);
+#DEBUG print "Problem is $ProblemName\n";
+
+#----Find system line for this problem
+        undef($SystemResult);
+        while (!defined($SystemResult) && 
+($ATPResultsLine = <$ATPResultsHandle>) && 
+($ATPResultsLine !~ /^ *$/)) {
+            chomp($ATPResultsLine);
+            ($SystemName,$SystemVersion,$SystemResult) =
+($ATPResultsLine =~ /^ *([^ ]*) *([^ ]*) *: *(.*)/);
+#DEBUG print "$SystemName,$SystemVersion,$SystemResult\n";
+#----See if this is the required one. If not, clear the result
+            if (!defined($SystemResult) || 
+($SystemName ne $RequiredSystemName) ||
+($SystemVersion ne $RequiredSystemVersion)) {
+                undef($SystemResult);
+                }
+            }
+
+#----Select solvers, failers, and not_tested
+        SWITCHSystemResult: {
+#----No line for this system
+            if (!defined($SystemResult) || $SystemResult =~ /missing_data/) {
+                $SystemResult = "no_data";
+                last SWITCHSystemResult;
+                }
+#----not_tested, and thus not in the SPC (and not real data)
+            if ($SystemResult =~ /not_tested/) {
+                $SystemResult = "not_tested";
+                last SWITCHSystemResult;
+                }
+#----Proof or Model found
+            if ($SystemResult =~ /^!/) {
+                ($SystemResult) = ($SystemResult =~ /! [^ ]* *([^ ]*)/);
+                last SWITCHSystemResult;
+                }
+#----Otherwise a failer
+            $SystemResult = $TimeLimit;
+            }
+
+#----Output the result
+        printf("%-16s %-10s\n",$ProblemName,$SystemResult);
+
+        }
+    }
+
+#----Close the files
+close($ATPResultsHandle);
+#-----------------------------------------------------------------------------

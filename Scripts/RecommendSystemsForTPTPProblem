@@ -1,0 +1,64 @@
+#!/usr/bin/perl -w
+
+use strict "vars";
+#-----------------------------------------------------------------------------
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+my $RatingsDirectory = "$TPTPDirectory/Ratings";
+my $RecommendSystemsForSPC = "$RatingsDirectory/Scripts/RecommendSystemsForSPC";
+my $SPCsDirectory = "$TPTPDirectory/SPCs";
+my $SPCForTPTPProblem = "$SPCsDirectory/SPCForTPTPProblem";
+#-----------------------------------------------------------------------------
+
+    my $QuietFlag;
+    my $TPTPProblem;
+    my $SPC;
+    my $Intention;
+
+#----Redirect STDERR to STDOUT
+    close(STDERR);
+    open(STDERR,">&STDOUT") || die("Cannot redirect STDERR to STDOUT\n");
+#----Flush output
+    $| = 1;
+
+#----Quiet flag might be first argument
+    if (defined($QuietFlag = $ARGV[0]) && ($QuietFlag =~ /^-q/)) {
+        shift(@ARGV);
+    } else {
+        $QuietFlag = "-q0";
+    }
+
+#----TPTP Problem is the argument
+    if (! defined($TPTPProblem = $ARGV[0])) {
+        die("Usage: RecommendSystemForSPC <TPTP Problem> [optional intention THM/UNS/CSA/SAT]\n");
+    }
+    shift(@ARGV);
+
+#----Intention might be next
+    if (scalar(@ARGV) > 0) {
+        $Intention = $ARGV[0];
+        shift(@ARGV);
+    } else {
+        $Intention = "NULL";
+    }
+
+    $TPTPProblem = `basename $TPTPProblem .p`;
+    chomp($TPTPProblem);
+
+    $SPC = `$SPCForTPTPProblem $TPTPProblem`;
+    chomp($SPC);
+
+    if ($SPC !~ /ERROR/) {
+        if ($QuietFlag eq "-q0") {
+            print("This is a $SPC TPTP problem.\n");
+        }
+        system("$RecommendSystemsForSPC $QuietFlag $SPC $Intention");
+    } else {
+        print("$SPC\n");
+    }
+
+#-----------------------------------------------------------------------------

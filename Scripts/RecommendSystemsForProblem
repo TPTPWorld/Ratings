@@ -1,0 +1,114 @@
+#!/usr/bin/perl -w
+
+use strict "vars";
+#-----------------------------------------------------------------------------
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+my $RatingsDirectory = "$TPTPDirectory/Ratings";
+my $RecommendSystemsForSPC = "$RatingsDirectory/Scripts/RecommendSystemsForSPC";
+my $SPCsDirectory = "$TPTPDirectory/SPCs";
+my $SPCForProblem = "$SPCsDirectory/SPCForProblem";
+
+my %NotKnownConverses = (
+    "CNF_UNS_EPR"         => "CNF_SAT_EPR",
+    "CNF_UNS_RFO_NEQ_HRN" => "CNF_SAT_RFO_NEQ",
+    "CNF_UNS_RFO_NEQ_NHN" => "CNF_SAT_RFO_NEQ",
+    "CNF_UNS_RFO_SEQ_HRN" => "CNF_SAT_RFO_EQU_NUE",
+    "CNF_UNS_RFO_SEQ_NHN" => "CNF_SAT_RFO_EQU_NUE",
+    "CNF_UNS_RFO_PEQ_NUE" => "CNF_SAT_RFO_EQU_NUE",
+    "CNF_UNS_RFO_PEQ_UEQ" => "CNF_SAT_RFO_PEQ_UEQ",
+    "CNF_UNS_PRP"         => "CNF_SAT_PRP",
+    "FOF_UNS_RFO_NEQ"     => "FOF_SAT_RFO_NEQ",
+    "FOF_UNS_RFO_SEQ"     => "FOF_SAT_RFO_SEQ",
+    "FOF_UNS_RFO_PEQ"     => "FOF_SAT_RFO_PEQ",
+    "FOF_UNS_EPR"         => "FOF_SAT_EPR",
+    "FOF_UNS_PRP"         => "FOF_SAT_PRP",
+    "FOF_THM_RFO_NEQ"     => "FOF_CSA_RFO_NEQ",
+    "FOF_THM_RFO_SEQ"     => "FOF_CSA_RFO_SEQ",
+    "FOF_THM_RFO_PEQ"     => "FOF_CSA_RFO_PEQ",
+    "FOF_THM_EPR"         => "FOF_CSA_EPR",
+    "FOF_THM_PRP"         => "FOF_CSA_PRP",
+    "TFF_UNS_EQU_ARI"     => "TFF_SAT_EQU_ARI",
+    "TFF_UNS_EQU_NAR"     => "TFF_SAT_EQU_NAR",
+    "TFF_UNS_NEQ_ARI"     => "TFF_SAT_NEQ_ARI",
+    "TFF_UNS_NEQ_NAR"     => "TFF_SAT_NEQ_NAR",
+    "TFF_THM_EQU_ARI"     => "TFF_CSA_EQU_ARI",
+    "TFF_THM_EQU_NAR"     => "TFF_CSA_EQU_NAR",
+    "TFF_THM_NEQ_ARI"     => "TFF_CSA_NEQ_ARI",
+    "TFF_THM_NEQ_NAR"     => "TFF_CSA_NEQ_NAR",
+    "THF_UNS_EQU"         => "THF_SAT_EQU",
+    "THF_UNS_NEQ"         => "THF_SAT_NEQ",
+    "THF_THM_EQU"         => "THF_CSA_EQU",
+    "THF_THM_NEQ"         => "THF_CSA_NEQ",
+);
+
+#-----------------------------------------------------------------------------
+    my $QuietFlag;
+    my $ProblemFile;
+    my $SPC;
+    my @Recommendations;
+    my $Recommendation;
+    my $Intention;
+
+#----Redirect STDERR to STDOUT
+    close(STDERR);
+    open(STDERR,">&STDOUT") || die("Cannot redirect STDERR to STDOUT\n");
+#----Flush output
+    $| = 1;
+
+#----Quiet flag may be first argument
+    if (defined($QuietFlag = $ARGV[0]) && ($QuietFlag =~ /^-q/)) {
+        shift(@ARGV);
+    } else {
+        $QuietFlag = "-q0"
+    }
+
+#----TPTP Problem is the next argument
+    if (defined($ProblemFile = $ARGV[0]) && (-f $ProblemFile)) {
+        shift(@ARGV);
+    } else {
+        die(
+"Usage: RecommendSystemForProblem [-qN] <Problem file> [optional intention THM/US/CSA/SAT]\n");
+    }
+
+#----Intention might be next
+    if (scalar(@ARGV) > 0) {
+        $Intention = $ARGV[0];
+        shift(@ARGV);
+    } else {
+        $Intention = "NULL";
+    }
+
+#DEBUG print("Look for SPC\n");
+    $SPC = `$SPCForProblem $ProblemFile`;
+    chomp($SPC);
+#DEBUG print("SPC is $SPC\n");
+
+#----If the SPC has been found then recommend
+    if ($SPC !~ /ERROR/) {
+        if ($QuietFlag eq "-q0") {
+            print("This is a $SPC report to be modified with the intention $Intention\n");
+        }
+        @Recommendations = `$RecommendSystemsForSPC $QuietFlag $SPC $Intention`;
+        foreach $Recommendation (@Recommendations) {
+            chomp($Recommendation);
+            print("$Recommendation\n");
+        }
+#----Try prove the other way for unknown cases
+        if (!grep(/ERROR/,@Recommendations) && exists($NotKnownConverses{$SPC})) {
+            if ($QuietFlag eq "-q0") {
+                print("This is a $NotKnownConverses{$SPC} report.\n");
+            } else {
+                print("\n");
+            }
+            system("$RecommendSystemsForSPC $QuietFlag $NotKnownConverses{$SPC} $Intention");
+        }
+    } else {
+        die("$SPC\n");
+    }
+
+#-----------------------------------------------------------------------------

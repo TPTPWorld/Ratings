@@ -1,0 +1,31 @@
+#!/usr/bin/perl -w
+
+use strict "vars";
+#-----------------------------------------------------------------------------
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+my $RatingsDirectory = "$TPTPDirectory/Ratings";
+my $SPCsDirectory = "$TPTPDirectory/SPCs";
+my $SPCListsDirectory  = "$SPCsDirectory/SPCLists";
+my $RatedSPCsDirectory = "$RatingsDirectory/RatedSPCs";
+my $SystemsInSPCsDirectory = "$RatingsDirectory/SystemsInSPCs";
+#-----------------------------------------------------------------------------
+    my $SPC;
+    my $SPCPath;
+
+    print "HEY! Are the SPCs up to date? They need to be!\n";
+
+    system("rm -f $RatedSPCsDirectory/*");
+    system("rm -f $SystemsInSPCsDirectory/*");
+
+    foreach $SPCPath (<$SPCListsDirectory/*>) {
+        $SPC = `basename $SPCPath`;
+        chomp($SPC);
+        print("Rating $SPC\n");
+        system("RateSPC $SPC > $RatedSPCsDirectory/$SPC");
+    }
+#-----------------------------------------------------------------------------

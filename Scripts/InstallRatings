@@ -1,0 +1,233 @@
+#!/usr/bin/perl -w
+
+#----Puts rating values into a new ATPResults file, based on ratings created
+#----in the RatedSPCs directory
+
+use strict "vars";
+#-----------------------------------------------------------------------------
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+my $MinimumDataForRating = 3;
+
+#--- Rating - directory :
+my $RatingDirectory = "$TPTPDirectory/Ratings";
+my $ProblemRatingDirectory = "$RatingDirectory/RatedSPCs";
+
+my $ResultsDirectory = "$TPTPDirectory/Results";
+my $ResultsFile = "$ResultsDirectory/ATPResults";
+my $NewResultsFile = "$ResultsFile.new";
+#-----------------------------------------------------------------------------
+#----Declare all variables
+my $NumberOfProblems;
+my $OldRating;
+my @ProblemRatings;
+my @SortedProblemRatings;
+my $ResultsFileLine;
+my $NewResultsFileHandle = "NewResultsFile";
+my $ResultsFileHandle = "ResultsFile";
+my $ProblemRating;
+my $ProblemName;
+my $EligibleData;
+my $Rating;
+my $ProblemNameInResults;
+my $ProblemStatus;
+my $Rest;
+
+#----Make a list of all the lines with ratings, from the rated SPC files
+@ProblemRatings = `cat $ProblemRatingDirectory/*`;
+
+#----Sort properly by problem name, then type, then version
+@SortedProblemRatings = sort(ByNameAndVersion @ProblemRatings);
+
+#----Open new results file
+open($NewResultsFileHandle,">$NewResultsFile") || 
+die("ERROR: Cannot open $NewResultsFile for writing\n");
+#----Open ATPResults file
+open($ResultsFileHandle,$ResultsFile) ||
+die("ERROR: Cannot open $ResultsFile for reading\n");
+$ResultsFileLine = <$ResultsFileHandle>;
+
+#----Look for each of the problem names obtained above
+FOREACH:
+foreach $ProblemRating (@SortedProblemRatings) {
+#DEBUG print("Checking line $ProblemRating");
+    ($ProblemName,$EligibleData,$Rating) = ($ProblemRating =~ 
+/^([^ ]*) .* ED: *(\d*) .*Rating: *([^\s]*).*$/);
+    printf("\n%-20s %7s ... ",$ProblemName,$Rating);
+#DEBUG printf("%s ED: %2d Rating: %s ... ",$ProblemName,$EligibleData,$Rating);
+
+#----Look through the results file for a problem name line. 
+    while (defined($ResultsFileLine) && 
+$ResultsFileLine !~ /^[A-Z]{3}[0-9]{3}/) {
+        printf($NewResultsFileHandle "%s",$ResultsFileLine);
+        $ResultsFileLine = <$ResultsFileHandle>;
+    }
+#DEBUG print("In ATPResults the problem line is\n$ResultsFileLine\n");
+#----Split up the results file line into parts
+    ($ProblemNameInResults,$ProblemStatus,$OldRating,$Rest) = 
+($ResultsFileLine =~ /([^ ]*)  *(\([A-Za-z]*\))  *Rtng *([^ ]*) (.*)/);
+#DEBUG printf("\nFrom ATPResults %s %s %s\n",$ProblemNameInResults,$ProblemStatus,$OldRating);
+
+#----Check if the result file name is after the one we are searching for,
+#----which means it's missing from the results file
+    if ($ProblemNameInResults gt $ProblemName)
+        {
+        die "ERROR: $ProblemName is missing in results\n";
+        }
+#----If it's not past it then check if it's before, which means it is
+#----data from problems now removed or renamed
+    else {
+        if ($ProblemNameInResults lt $ProblemName) 
+            {
+            print("BONUS: $ProblemNameInResults");
+#----Just print this one
+            printf($NewResultsFileHandle "%s",$ResultsFileLine);
+            $ResultsFileLine=<$ResultsFileHandle>;
+#----Redo looking for this one
+            redo FOREACH;
+            }
+
+#----Got the line, update it
+        else {
+#----Output first part of new line
+            printf($NewResultsFileHandle "%-22s %s Rtng ",$ProblemName,
+$ProblemStatus);
+#----If the #eligible data < MIN
+#----then no rating allowed
+            if ($EligibleData < $MinimumDataForRating) {
+                printf("too little data, rating is ?");
+                printf($NewResultsFileHandle "%4s","?");
+                }
+            else {
+                if ($OldRating eq $Rating) {
+                    printf("leaving old rating    %-4s",$OldRating);
+                    }
+                else {
+                    printf("installing new rating %4.2f on %-4s",$Rating,
+$OldRating);
+                    }
+                printf($NewResultsFileHandle "%4.2f",$Rating);
+                }
+#----Output rest of line
+            printf($NewResultsFileHandle " %s\n",$Rest);
+#----Move onto next line
+            $ResultsFileLine = <$ResultsFileHandle>;
+            }
+        }
+    }
+
+#----Echo until EOF
+do {
+    printf($NewResultsFileHandle "%s",$ResultsFileLine);
+    } until !defined($ResultsFileLine = <$ResultsFileHandle>);
+
+#----Close files
+close($ResultsFileHandle);
+close($NewResultsFileHandle);
+
+printf("\n");
+#-----------------------------------------------------------------------------
+sub ByNameAndVersion {
+
+    my ($ProblemNameA,$ProblemNameB) = ($a,$b);
+    my $NameA;
+    my $NameB;
+    my $SignA;
+    my $SignB;
+    my $VersionA;
+    my $VersionB;
+    my $Head;
+    my $Tail;
+    my $Result;
+
+#DEBUG printf("Compare ==%s==%s==\n",$ProblemNameA,$ProblemNameB);
+    ($NameA,$SignA,$VersionA) =
+($ProblemNameA =~ /([A-Z]{3}[0-9]{3})([+-\^=_])([^ ]*)/);
+    ($NameB,$SignB,$VersionB) =
+($ProblemNameB =~ /([A-Z]{3}[0-9]{3})([+-\^=_])([^ ]*)/);
+
+    if (($Result = ($NameA cmp $NameB)) != 0) {
+#DEBUG printf("%s cmp %s is %d\n",$NameA,$NameB,$Result);
+        return($Result);
+    } else {
+#DEBUG printf("%s cmp %s is %d\n",$NameA,$NameB,$Result);
+        if (($Result = ($SignA cmp $SignB)) != 0) {
+            return($Result);
+        } else {
+#----Replace extra .s by 0
+            if ($VersionA =~ /(\d+)\.(\d+\.\d+)/) {
+                $Head = $1;
+                $Tail = $2;
+                $Tail =~ s/\./0/g;
+                $VersionA = "$Head.$Tail";
+            }
+            if ($VersionB =~ /(\d+)\.(\d+\.\d+)/) {
+                $Head = $1;
+                $Tail = $2;
+                $Tail =~ s/\./0/g;
+                $VersionB = "$Head.$Tail";
+            }
+#DEBUG printf("Compare Versions ==%s==%s==\n",$VersionA,$VersionB);
+            return($VersionA <=> $VersionB);
+        }
+    }
+}
+#-----------------------------------------------------------------------------
+sub OldByNameAndVersion {
+
+    my $AbstractProblem1;
+    my $Version1;
+    my $SubVersion1;
+    my $AbstractProblem2;
+    my $Version2;
+    my $SubVersion2;
+    my $Form1;
+    my $Form2;
+
+    ($AbstractProblem1,$Form1,$Version1,$SubVersion1) = 
+($a =~ /(......)([-+^=_])([0-9]*)([^ ]*)/);
+    if (defined($SubVersion1) && length($SubVersion1) > 0) {
+        if ($SubVersion1 !~ /^\./) {
+            die("$a is an illformed problem name\n");
+        }
+        $SubVersion1 = substr($SubVersion1,1);
+    } else {
+        $SubVersion1 = 0;
+    }
+    ($AbstractProblem2,$Form2,$Version2,$SubVersion2) = 
+($b =~ /(......)([-+^=_])([0-9]*)([^ ]*)/);
+    if (defined($SubVersion2) && length($SubVersion2) > 0) {
+        if ($SubVersion2 !~ /^\./) {
+            die("$a is an illformed problem name\n");
+        }
+        $SubVersion2 = substr($SubVersion2,1);
+    } else {
+        $SubVersion2 = 0;
+    }
+
+    if ($AbstractProblem1 lt $AbstractProblem2) {
+        return(-1);
+    } elsif ($AbstractProblem1 eq $AbstractProblem2) {
+        if (
+$Form1 eq "+" && $Form2 eq "-" || 
+$Form1 eq "+" && $Form2 eq "^" ||
+$Form1 eq "-" && $Form2 eq "^") {
+            return(-1);
+        } elsif ($Form1 eq $Form2) {
+            if ($Version1 != $Version2) {
+                return($Version1 <=> $Version2);
+            } else {
+                return($SubVersion1 <=> $SubVersion2);
+            }
+        } else {
+            return(1);
+        }
+    } else {
+            return(1);
+    }
+}
+#-----------------------------------------------------------------------------

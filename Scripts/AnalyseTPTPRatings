@@ -1,0 +1,22 @@
+#!/usr/bin/perl -w
+
+#-----------------------------------------------------------------------------
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+$RatingsDirectory = "$TPTPDirectory/Ratings";
+$SPCsDirectory = "$TPTPDirectory/SPCs";
+$SPCListsDirectory  = "$SPCsDirectory/SPCLists";
+$AnalysedDirectory = "$RatingsDirectory/AnalysedSPCRatings";
+
+system("rm -f $AnalysedDirectory/*");
+
+foreach $SPCPath (<$SPCListsDirectory/*>) {
+    ($SPC) = ($SPCPath =~ m|.*/(.*)|);
+    print("Analysing ratings for $SPC\n");
+    system("AnalyseSPCRatings $SPC > $AnalysedDirectory/$SPC");
+    }
+#-----------------------------------------------------------------------------

@@ -1,0 +1,767 @@
+#!/usr/bin/perl -w
+#--------------------------------------------------------------------------------------------------
+#----Rate the problems in SPCs, using the ATP system results.
+#----Usage:
+#----    RateSPC                    Rate every SPC in SPCs/SPCLists, writing Ratings/RatedSPCs/<SPC>
+#----                               and Ratings/SystemsInSPCs/<SPC> (what RateTPTP did)
+#----    RateSPC <SPC>              Rate one SPC in the standard place, ratings to stdout
+#----    RateSPC <SPC file> <System rating file>
+#----    RateSPC <SPC file> <Results file> <System rating file>     (used for CASC analysis)
+#----
+#----The results file and the biased problem list are read once, however many SPCs are rated.
+#----The output is the same as from the original RateSPC (one process per SPC, run by RateTPTP).
+#----
+#----Algorithm for one SPC. A system's result on a problem is "solved" (marked !), "not tested"
+#----(NTT or IAP, or no result line), or "failed" (anything else). A system is in the SPC if it
+#----has been tested on every unbiased problem in the SPC.
+#----Pass 1 (unbiased problems): count the problems each system solves. System A subsumes B if B
+#----    solves nothing that A does not. Systems in the SPC with the same solved problems form an
+#----    equality class. The first member of each class that no other class subsumes is a SOTA
+#----    contributor, unless it is a -SAT- or -FNT- variant of a SOTA contributor already chosen.
+#----    If there are fewer than $MinimumDataForRating, more systems (rating contributors) are
+#----    taken in order of the number of problems solved. The class hierarchy is written to the
+#----    system rating file.
+#----Pass 2 (unbiased problems): a problem is difficult if some, but not all, of the contributors
+#----    solve it. Count the difficult problems each system solves, and append the system scores
+#----    to the system rating file.
+#----Pass 3 (all problems): the rating is the fraction of the contributors with data that fail.
+#----    If no SOTA contributor has data, it is the fraction of the systems in the SPC that fail
+#----    (1.00 if none has data).
+#--------------------------------------------------------------------------------------------------
+use strict;
+
+my $TPTPDirectory = "/home/tptp";
+
+if (exists($ENV{TPTP_HOME})) {
+    $TPTPDirectory = $ENV{TPTP_HOME};
+}
+
+my $SPCsDirectory = "$TPTPDirectory/SPCs";
+my $RatingsDirectory = "$TPTPDirectory/Ratings";
+my $SPCListsDirectory  = "$SPCsDirectory/SPCLists";
+my $RatedSPCsDirectory = "$RatingsDirectory/RatedSPCs";
+my $SystemsInSPCsDirectory = "$RatingsDirectory/SystemsInSPCs";
+my $ATPResultsFile = "$TPTPDirectory/Results/ATPResults";
+
+#----This code used for doing CASC evaluation also. Set this to 1 then.
+my $DoingCASC = 0;
+
+my $MinimumDataForRating = 3;
+
+#----Result codes, stored two bits per result line
+use constant UNKNOWN => 0;
+use constant SOLVED => 1;
+use constant FAILED => 2;
+use constant NOT_TESTED => 3;
+#--------------------------------------------------------------------------------------------------
+DoMain();
+#--------------------------------------------------------------------------------------------------
+sub DoMain {
+
+    my $SPCFile;
+    my $SystemsInSPCsFile;
+    my $ResultsData;
+    my $Biased;
+
+    if (@ARGV == 0) {
+        RateAllSPCs();
+        return;
+    }
+    if (@ARGV == 1) {
+        $SPCFile = "$SPCListsDirectory/$ARGV[0]";
+        $SystemsInSPCsFile = "$SystemsInSPCsDirectory/$ARGV[0]";
+    } elsif (@ARGV == 2) {
+        ($SPCFile,$SystemsInSPCsFile) = @ARGV;
+    } elsif (@ARGV == 3) {
+        ($SPCFile,$ATPResultsFile,$SystemsInSPCsFile) = @ARGV;
+    } else {
+        die("
+ERROR: Usage - RateSPC
+               RateSPC <SPC in standard place>
+               RateSPC <SPC file> <System rating file>
+               RateSPC <SPC file> <Results file> <System rating file>
+");
+    }
+
+    $ResultsData = LoadResults($ATPResultsFile);
+    $Biased = BiasedProblems();
+    RateProblems($SPCFile,$SystemsInSPCsFile,$ResultsData,$Biased,\*STDOUT);
+}
+#--------------------------------------------------------------------------------------------------
+#----Rate every SPC, as RateTPTP did with one RateSPC process for each
+sub RateAllSPCs {
+
+    my $ResultsData;
+    my $Biased;
+    my $SPCPath;
+    my $SPC;
+    my $RatedHandle;
+
+    print "HEY! Are the SPCs up to date? They need to be!\n";
+
+    system("rm -f $RatedSPCsDirectory/*");
+    system("rm -f $SystemsInSPCsDirectory/*");
+
+    $ResultsData = LoadResults($ATPResultsFile);
+    $Biased = BiasedProblems();
+
+    foreach $SPCPath (<$SPCListsDirectory/*>) {
+        ($SPC) = ($SPCPath =~ m|([^/]*)$|);
+        print("Rating $SPC\n");
+        open($RatedHandle,">","$RatedSPCsDirectory/$SPC") ||
+die("ERROR: Cannot open $RatedSPCsDirectory/$SPC\n");
+#----An error in one SPC is reported, and the others are still rated
+        if (!eval {
+            RateProblems($SPCPath,"$SystemsInSPCsDirectory/$SPC",$ResultsData,$Biased,
+$RatedHandle);
+            1;
+        }) {
+            print STDERR $@;
+        }
+        close($RatedHandle);
+    }
+}
+#--------------------------------------------------------------------------------------------------
+#----Read the results file once. Returns the system names, and for each line that starts like a
+#----problem name, its text and its result lines (up to the next blank line) packed as 16-bit
+#----codes: system index * 4 + result.
+sub LoadResults {
+    my ($ResultsFile) = @_;
+
+    my $Handle;
+    my $Line;
+    my $LineNumber;
+    my @SystemNames;
+    my %NameIndex;
+    my @IndexName;
+    my @Candidates;
+    my @Open;
+    my $Candidate;
+    my $SystemName;
+    my $SystemVersion;
+    my $SystemResult;
+    my $Name;
+    my $Code;
+
+    open($Handle,"<",$ResultsFile) || die("ERROR: Cannot open $ResultsFile\n");
+    $LineNumber = 0;
+    @Open = ();
+    while (defined($Line = <$Handle>)) {
+        $LineNumber++;
+        chomp($Line);
+        if (!$DoingCASC && index($Line,"ATP system name") >= 0) {
+            ($SystemName,$SystemVersion) = ($Line =~ /ATP system name    : *([^ ]*) *([^ ]*)/);
+            push(@SystemNames,
+(defined($SystemName) ? $SystemName : "")."---".(defined($SystemVersion) ? $SystemVersion : ""));
+        }
+#----A blank line ends the result lines of any open problem
+        if ($Line =~ /^ *$/) {
+            foreach $Candidate (@Open) {
+                $$Candidate{End} = $LineNumber;
+            }
+            @Open = ();
+            next;
+        }
+        if (@Open) {
+            ($SystemName,$SystemVersion,$SystemResult) = ($Line =~ /^ *([^ ]*) *([^ ]*) *: *([^ ]*)/);
+            $Name = (defined($SystemName) ? $SystemName : "")."---".
+(defined($SystemVersion) ? $SystemVersion : "");
+            if (!exists($NameIndex{$Name})) {
+                $NameIndex{$Name} = @IndexName;
+                push(@IndexName,$Name);
+            }
+            if (defined($SystemResult) && ($SystemResult =~ /^NTT/ || $SystemResult =~ /^IAP/)) {
+                $Code = NOT_TESTED;
+            } elsif (defined($SystemResult) && $SystemResult =~ /^!/) {
+                $Code = SOLVED;
+            } else {
+                $Code = FAILED;
+            }
+            $Code = pack("n",$NameIndex{$Name} * 4 + $Code);
+            foreach $Candidate (@Open) {
+                $$Candidate{Codes} .= $Code;
+            }
+        }
+#----Every problem name starts like this, so these are all the lines the search can stop at
+        if ($Line =~ /^[A-Z]{3}[0-9]{3}/) {
+            $Candidate = {Line => $Line, Start => $LineNumber, End => -1, Codes => ""};
+            push(@Candidates,$Candidate);
+            push(@Open,$Candidate);
+        }
+    }
+    close($Handle);
+#----Result lines that run to the end of the file
+    foreach $Candidate (@Open) {
+        $$Candidate{End} = $LineNumber + 1;
+    }
+
+    if ($DoingCASC) {
+        @SystemNames = CASCSystemNames($ResultsFile);
+    }
+    foreach $Name (@SystemNames) {
+        if (!exists($NameIndex{$Name})) {
+            $NameIndex{$Name} = @IndexName;
+            push(@IndexName,$Name);
+        }
+    }
+
+    return({
+        File => $ResultsFile,
+        SystemNames => \@SystemNames,
+        NameIndex => \%NameIndex,
+        IndexName => \@IndexName,
+        Candidates => \@Candidates});
+}
+#--------------------------------------------------------------------------------------------------
+#----For CASC results there are no system headers, so look through the whole file
+sub CASCSystemNames {
+    my ($ResultsFile) = @_;
+
+    my $SystemNameLine;
+    my $SystemName;
+    my $SystemVersion;
+    my @Systems;
+
+    @Systems = ();
+    foreach $SystemNameLine (`grep "^   [A-Z].* : " $ResultsFile | cut -f1 -d':' | sort -u`) {
+        chomp($SystemNameLine);
+        ($SystemName,$SystemVersion) = ($SystemNameLine =~ / *([^ ]*) *([^ ]*)/);
+        push(@Systems,"$SystemName---$SystemVersion");
+    }
+    return(@Systems);
+}
+#--------------------------------------------------------------------------------------------------
+sub BiasedProblems {
+
+    my @BiasedProblemNames;
+
+    @BiasedProblemNames = `grep -l "Version.*Biased" $TPTPDirectory/TPTP/Problems/*/*.p | sed -e "s#.*/##" -e "s/\.p//"`;
+    chomp(@BiasedProblemNames);
+    return(\@BiasedProblemNames);
+}
+#--------------------------------------------------------------------------------------------------
+#----Find the next problem in the results, from where the last search stopped. Like reading the
+#----file forward, the search stops at the first line that starts with the problem name, and the
+#----next search starts after that problem's result lines.
+sub FindProblem {
+    my ($Data,$ProblemName,$PositionRef,$Pass) = @_;
+
+    my $Candidates = $$Data{Candidates};
+    my $Index;
+    my $Next;
+
+    $Index = $$PositionRef;
+    while ($Index < @$Candidates && index($$Candidates[$Index]{Line},$ProblemName) != 0) {
+        $Index++;
+    }
+    if ($Index >= @$Candidates) {
+        $$PositionRef = $Index;
+        die("ERROR: Pass $Pass: Cannot find $ProblemName in $$Data{File}\n");
+    }
+    $Next = $Index + 1;
+    while ($Next < @$Candidates && $$Candidates[$Next]{Start} <= $$Candidates[$Index]{End}) {
+        $Next++;
+    }
+    $$PositionRef = $Next;
+    return($$Candidates[$Index]{Codes});
+}
+#--------------------------------------------------------------------------------------------------
+#----Collect the results for one problem. Updates InSPC, and returns the counts and each
+#----system's result.
+sub ProblemResults {
+    my ($Codes,$ProblemName,$Data,$SystemIndexes,$InSPC,$IsContributor) = @_;
+
+    my $IndexName = $$Data{IndexName};
+    my @Results;
+    my $Code;
+    my $Index;
+    my $Result;
+    my %Counts;
+
+    @Results = (UNKNOWN) x @$IndexName;
+    %Counts = (ItemsOfData => 0, Solvers => 0, Failers => 0, Attempted => 0, SolvedByAny => 0,
+SolvedByEvery => 1);
+    foreach $Code (unpack("n*",$Codes)) {
+        $Index = $Code >> 2;
+        $Result = $Code & 3;
+#----Check that this system exists
+        if (!defined($$InSPC[$Index])) {
+            die("ERROR: $$IndexName[$Index] missing in SPC of $ProblemName\n");
+        }
+#----Not tested, and thus not in the SPC (and not real data)
+        if ($Result == NOT_TESTED) {
+            $$InSPC[$Index] = 0;
+            $Results[$Index] = NOT_TESTED;
+            next;
+        }
+        $Results[$Index] = $Result;
+        $Counts{ItemsOfData}++;
+#----Counts of systems in the SPC are only correct in the 2nd pass
+        if ($Result == SOLVED) {
+            if ($$InSPC[$Index]) {
+                $Counts{Solvers}++;
+            }
+            if ($$IsContributor[$Index]) {
+                $Counts{Attempted} = 1;
+                $Counts{SolvedByAny} = 1;
+            }
+        } else {
+            if ($$InSPC[$Index]) {
+                $Counts{Failers}++;
+            }
+            if ($$IsContributor[$Index]) {
+                $Counts{Attempted} = 1;
+                $Counts{SolvedByEvery} = 0;
+            }
+        }
+    }
+#----Any unknown have not been tested
+    foreach $Index (@$SystemIndexes) {
+        if ($Results[$Index] == UNKNOWN) {
+            $$InSPC[$Index] = 0;
+            $Results[$Index] = NOT_TESTED;
+        }
+    }
+#----Solved by every contributor only counts if some contributor attempted it
+    $Counts{SolvedByEvery} *= $Counts{Attempted};
+
+    return(\%Counts,\@Results);
+}
+#--------------------------------------------------------------------------------------------------
+sub RateProblems {
+    my ($SPCFile,$SystemsRatingFile,$Data,$BiasedProblemNames,$RatedHandle) = @_;
+
+    my $NameIndex = $$Data{NameIndex};
+    my @SystemNames = @{$$Data{SystemNames}};
+    my @SystemIndexes;
+    my @ProblemNames;
+    my %IsBiased;
+    my @InSPC;
+    my %NumberOfProblemsSolved;
+    my %NumberOfDIFProblemsSolved;
+    my %SolvedVector;
+    my %Subsumes;
+    my $SPCHandle;
+    my $SPCLine;
+    my $ProblemName;
+    my $SystemName;
+    my $Pass;
+    my $Position;
+    my $Codes;
+    my $Counts;
+    my $Results;
+    my $Index;
+    my $NumberUnbiased;
+    my $NumberOfProblemsInSPC;
+    my $NumberAttemptedByAnySOTAContributor;
+    my $NumberSolvedByAnySOTAContributor;
+    my $NumberSolvedByEverySOTAContributor;
+    my @NonSubsumedRefs;
+    my $NonSubsumedRef;
+    my @NonSubsumedSystems;
+    my @SOTAContributors;
+    my @LuckyBastards;
+    my $LuckyBastard;
+    my $LuckyBastardIndex;
+    my $NumberOfLuckyBastards;
+    my $NumberOfSOTAContributors;
+    my @IsContributor;
+    my @SOTAContributorIndexes;
+    my @LuckyBastardIndexes;
+    my $NumberOfSOTAContributorSolvers;
+    my $NumberOfSOTAContributorFailers;
+    my $Rating;
+
+#----Every system starts in the SPC. A system that is missing data for a problem leaves it.
+#----Systems that are not in the results header have no entry, and are reported as missing.
+    @SystemIndexes = map { $$NameIndex{$_} } @SystemNames;
+    foreach $SystemName (@SystemNames) {
+        $InSPC[$$NameIndex{$SystemName}] = 1;
+        $NumberOfProblemsSolved{$SystemName} = 0;
+        $NumberOfDIFProblemsSolved{$SystemName} = 0;
+    }
+    @IsContributor = (0) x @{$$Data{IndexName}};
+
+#----Read the SPC
+    open($SPCHandle,"<",$SPCFile) || die("ERROR: Cannot open $SPCFile\n");
+    while (defined($SPCLine = <$SPCHandle>)) {
+        chomp($SPCLine);
+        ($ProblemName) = ($SPCLine =~ /^([^ ]*)/);
+        push(@ProblemNames,$ProblemName);
+#----Biased if the name occurs in any biased problem name
+        $IsBiased{$ProblemName} = grep(index($_,$ProblemName) >= 0,@$BiasedProblemNames)
+            if !exists($IsBiased{$ProblemName});
+    }
+    close($SPCHandle);
+
+#----Three passes. First works out which systems are in the SPC, and the subsumptions. Second
+#----works out the system scores. Third does problem ratings.
+    for $Pass ((1,2,3)) {
+        $Position = 0;
+        $NumberOfProblemsInSPC = 0;
+        $NumberAttemptedByAnySOTAContributor = 0;
+        $NumberSolvedByAnySOTAContributor = 0;
+        $NumberSolvedByEverySOTAContributor = 0;
+        $NumberUnbiased = 0;
+        foreach $ProblemName (@ProblemNames) {
+#----For first two passes, use unbiased versions of SPC, except for CASC
+            if (!$DoingCASC && ($Pass == 1 || $Pass == 2) && $IsBiased{$ProblemName}) {
+                next;
+            }
+            $NumberOfProblemsInSPC++;
+            $Codes = FindProblem($Data,$ProblemName,\$Position,$Pass);
+            ($Counts,$Results) = ProblemResults($Codes,$ProblemName,$Data,\@SystemIndexes,
+\@InSPC,\@IsContributor);
+
+            $NumberAttemptedByAnySOTAContributor += $$Counts{Attempted};
+            $NumberSolvedByAnySOTAContributor += $$Counts{SolvedByAny};
+            $NumberSolvedByEverySOTAContributor += $$Counts{SolvedByEvery};
+
+#----On the first pass count problems solved, and record who solved what for the subsumptions
+            if ($Pass == 1) {
+                foreach $SystemName (@SystemNames) {
+                    $Index = $$NameIndex{$SystemName};
+                    if ($$Results[$Index] == SOLVED) {
+                        $NumberOfProblemsSolved{$SystemName}++;
+                        if (!exists($SolvedVector{$SystemName})) {
+                            $SolvedVector{$SystemName} = "";
+                        }
+                        vec($SolvedVector{$SystemName},$NumberUnbiased,1) = 1;
+                    }
+                }
+                $NumberUnbiased++;
+            }
+
+#----On the second pass count difficult problems solved
+            if ($Pass == 2) {
+                if (!$$Counts{SolvedByEvery} && $$Counts{SolvedByAny}) {
+                    foreach $SystemName (@SystemNames) {
+                        if ($$Results[$$NameIndex{$SystemName}] == SOLVED) {
+                            $NumberOfDIFProblemsSolved{$SystemName}++;
+                        }
+                    }
+                }
+            }
+
+#----On the third pass compute the problem rating. Needs to consider each system individually,
+#----rather than the equality classes (that could be computed after the first pass), due to
+#----different systems missing data for valid reasons.
+            if ($Pass == 3) {
+                $NumberOfSOTAContributorSolvers = 0;
+                $NumberOfSOTAContributorFailers = 0;
+                foreach $Index (@SOTAContributorIndexes) {
+                    if ($$Results[$Index] == SOLVED) {
+                        $NumberOfSOTAContributorSolvers++;
+                    }
+                    if ($$Results[$Index] == FAILED) {
+                        $NumberOfSOTAContributorFailers++;
+                    }
+                }
+                printf($RatedHandle "%-16s D:%2d ED:%2d S:%2d F:%2d SC:%2d SCS:%2d SCF:%2d ",
+$ProblemName,$$Counts{ItemsOfData},$$Counts{Solvers}+$$Counts{Failers},$$Counts{Solvers},
+$$Counts{Failers},$NumberOfSOTAContributors,$NumberOfSOTAContributorSolvers,
+$NumberOfSOTAContributorFailers);
+#----If any SOTA contributor has data, add the other rating contributors and rate
+                if ($NumberOfSOTAContributorFailers+$NumberOfSOTAContributorSolvers > 0) {
+                    foreach $Index (@LuckyBastardIndexes) {
+                        if ($$Results[$Index] == SOLVED) {
+                            $NumberOfSOTAContributorSolvers++;
+                        }
+                        if ($$Results[$Index] == FAILED) {
+                            $NumberOfSOTAContributorFailers++;
+                        }
+                    }
+                    $Rating = $NumberOfSOTAContributorFailers/
+($NumberOfSOTAContributorFailers+$NumberOfSOTAContributorSolvers);
+                    printf($RatedHandle "NSC:%2d Rating: %4.2f\n",$NumberOfLuckyBastards,$Rating);
+                } else {
+                    if ($$Counts{Solvers}+$$Counts{Failers} == 0) {
+                        $Rating = 1.00;
+                    } else {
+                        $Rating = $$Counts{Failers}/($$Counts{Solvers}+$$Counts{Failers});
+                    }
+                    printf($RatedHandle "NSC: 0 Rating: %4.2f\n",$Rating);
+                }
+            }
+        }
+
+#----Work out the subsumptions, which also tells the maximal number of systems available for
+#----rating
+        if ($Pass == 1) {
+#----Make the solved vectors the same length, because string & stops at the shorter one
+            foreach $SystemName (keys(%SolvedVector)) {
+                $SolvedVector{$SystemName} .=
+"\0" x (int(($NumberUnbiased + 7) / 8) - length($SolvedVector{$SystemName}));
+            }
+#----A subsumes B if B solved nothing that A did not
+            my $Subsumes = sub {
+                my ($Subsuming,$Subsumed) = @_;
+                my $Key = "$Subsuming>>$Subsumed";
+                if (!exists($Subsumes{$Key})) {
+                    if ($Subsuming eq $Subsumed) {
+                        $Subsumes{$Key} = 0;
+                    } elsif (!exists($SolvedVector{$Subsumed})) {
+                        $Subsumes{$Key} = 1;
+                    } elsif (!exists($SolvedVector{$Subsuming})) {
+                        $Subsumes{$Key} = 0;
+                    } else {
+                        $Subsumes{$Key} = (($SolvedVector{$Subsumed} &
+~ $SolvedVector{$Subsuming}) =~ /[^\0]/) ? 0 : 1;
+                    }
+                }
+                return($Subsumes{$Key});
+            };
+#----Make a sorted list of systems, sorted by number solved
+            @SystemNames = sort({$NumberOfProblemsSolved{$b} <=> $NumberOfProblemsSolved{$a}}
+@SystemNames);
+            @NonSubsumedRefs = WorkOutSubsumptions($SystemsRatingFile,\@SystemNames,$Subsumes,
+\@InSPC,$NameIndex);
+            foreach $NonSubsumedRef (@NonSubsumedRefs) {
+                if (! SATVariant(${$NonSubsumedRef}[0],@SOTAContributors)) {
+                    push(@SOTAContributors,(${$NonSubsumedRef}[0]));
+                    push(@NonSubsumedSystems,@$NonSubsumedRef);
+                }
+            }
+            $NumberOfSOTAContributors = @SOTAContributors;
+#----Work out which other systems will be rating contributors
+            $LuckyBastardIndex = 0;
+            $NumberOfLuckyBastards = 0;
+            while ($NumberOfSOTAContributors+$NumberOfLuckyBastards < $MinimumDataForRating &&
+defined($LuckyBastard = $SystemNames[$LuckyBastardIndex++])) {
+                if (! ListMember($LuckyBastard,@SOTAContributors) &&
+! SATVariant($LuckyBastard,@SOTAContributors)) {
+                    push(@LuckyBastards,($LuckyBastard));
+                    $NumberOfLuckyBastards++;
+                }
+            }
+#----Which systems' results count as contributors' results
+            foreach $SystemName (@{$$Data{IndexName}}) {
+                $IsContributor[$$NameIndex{$SystemName}] =
+(ListMember($SystemName,@SOTAContributors) || ListMember($SystemName,@LuckyBastards)) ? 1 : 0;
+            }
+            @SOTAContributorIndexes = map { $$NameIndex{$_} } @SOTAContributors;
+            @LuckyBastardIndexes = map { $$NameIndex{$_} } @LuckyBastards;
+        }
+        if ($Pass == 2) {
+            ReportProblemsSolvedByEachSystem($SystemsRatingFile,$NumberOfProblemsInSPC,
+$NumberAttemptedByAnySOTAContributor,$NumberSolvedByAnySOTAContributor,
+$NumberSolvedByEverySOTAContributor,\%NumberOfProblemsSolved,\%NumberOfDIFProblemsSolved,
+\@InSPC,$NameIndex,\@SOTAContributors,\@NonSubsumedSystems,\@LuckyBastards);
+        }
+    }
+}
+#--------------------------------------------------------------------------------------------------
+sub SATVariant {
+    my ($SystemName,@OtherSystemNames) = @_;
+
+    if ($SystemName =~ /-SAT-/ || $SystemName =~ /-FNT-/) {
+        $SystemName =~ s/-SAT-/-/;
+        $SystemName =~ s/-FNT-/-/;
+        return(grep(/$SystemName/,@OtherSystemNames));
+    } else {
+        return(0);
+    }
+}
+#--------------------------------------------------------------------------------------------------
+sub WorkOutSubsumptions {
+    my ($SystemsRatingFile,$SystemNamesRef,$Subsumes,$InSPC,$NameIndex) = @_;
+
+    my $SystemName;
+    my $ClassRef;
+    my $SubsumingClassRef;
+    my $SubsumedClassRef;
+    my @NonSubsumedRefs;
+    my $PlacedInClass;
+    my @EqualityClasses;
+    my @SubsumedClassRefs;
+    my @SubsumingClassRefs;
+    my @DirectlySubsumedClasses;
+    my $SystemsInSPCsHandle;
+    my $TopClassesDone;
+
+    open($SystemsInSPCsHandle,">",$SystemsRatingFile) ||
+die("ERROR: Cannot open $SystemsRatingFile\n");
+
+#----Place each system in the SPC in an equality class: with the first class whose first member
+#----subsumes it and is subsumed by it, or else in a new class
+    @EqualityClasses = ();
+    foreach $SystemName (@$SystemNamesRef) {
+        if ($$InSPC[$$NameIndex{$SystemName}]) {
+            $PlacedInClass = 0;
+            FINDCLASS:
+            foreach $ClassRef (@EqualityClasses) {
+                if (&$Subsumes($$ClassRef[0],$SystemName) &&
+&$Subsumes($SystemName,$$ClassRef[0])) {
+                    push(@$ClassRef,$SystemName);
+                    $PlacedInClass = 1;
+                    last FINDCLASS;
+                }
+            }
+            if (!$PlacedInClass) {
+                push(@EqualityClasses,[$SystemName]);
+            }
+        }
+    }
+
+#----Print out equality classes in order, top classes first
+    $TopClassesDone = 0;
+    printf($SystemsInSPCsHandle "---- Top classes for unbiased problems ----\n");
+    while (@EqualityClasses) {
+#----Split into classes that are subsumed by another class and classes that are not
+        @SubsumedClassRefs = ();
+        @SubsumingClassRefs = ();
+        SUBSUMECLASS:
+        foreach $ClassRef (@EqualityClasses) {
+            foreach $SubsumingClassRef (@EqualityClasses) {
+                if (&$Subsumes($$SubsumingClassRef[0],$$ClassRef[0])) {
+                    push(@SubsumedClassRefs,$ClassRef);
+                    next SUBSUMECLASS;
+                }
+            }
+            push(@SubsumingClassRefs,$ClassRef);
+        }
+
+#----Print the subsuming classes, and the classes they directly subsume
+        foreach $SubsumingClassRef (@SubsumingClassRefs) {
+            PrintEqualityClass($SystemsInSPCsHandle,"Class",@$SubsumingClassRef);
+            @DirectlySubsumedClasses = ();
+            SUBSUMEDCLASS:
+            foreach $ClassRef (@SubsumedClassRefs) {
+                if (!&$Subsumes($$SubsumingClassRef[0],$$ClassRef[0])) {
+                    next SUBSUMEDCLASS;
+                }
+#----Not directly subsumed if subsumed by another subsumed class
+                foreach $SubsumedClassRef (@SubsumedClassRefs) {
+                    if (&$Subsumes($$SubsumingClassRef[0],$$SubsumedClassRef[0]) &&
+&$Subsumes($$SubsumedClassRef[0],$$ClassRef[0])) {
+                        next SUBSUMEDCLASS;
+                    }
+                }
+                push(@DirectlySubsumedClasses,$$ClassRef[0]);
+            }
+            PrintEqualityClass($SystemsInSPCsHandle,"Subsumes",@DirectlySubsumedClasses);
+            printf($SystemsInSPCsHandle "\n");
+        }
+#----Start again without the subsuming classes
+        @EqualityClasses = @SubsumedClassRefs;
+
+#----The first layer is the top classes
+        if (!$TopClassesDone && @SubsumingClassRefs) {
+            @NonSubsumedRefs = @SubsumingClassRefs;
+            $TopClassesDone = 1;
+            printf($SystemsInSPCsHandle "---- Subsumed classes for unbiased problems ----\n");
+        }
+    }
+
+    close($SystemsInSPCsHandle);
+    return(@NonSubsumedRefs);
+}
+#--------------------------------------------------------------------------------------------------
+sub PrintEqualityClass {
+    my ($SystemsInSPCsHandle,$Label,@EqualityClass) = @_;
+
+    my $MemberNumber;
+    my $Member;
+
+    printf($SystemsInSPCsHandle "%-18s ",$Label);
+    $Label = "";
+    $MemberNumber = 1;
+    foreach $Member (@EqualityClass) {
+        if ($MemberNumber > 1 && $MemberNumber % 3 == 1) {
+            printf($SystemsInSPCsHandle "\n%-18s ",$Label);
+        }
+        printf($SystemsInSPCsHandle "%-18s ",$Member);
+        $MemberNumber++;
+    }
+    printf($SystemsInSPCsHandle "\n");
+}
+#--------------------------------------------------------------------------------------------------
+#----Print out numbers of problems solved by systems
+sub ReportProblemsSolvedByEachSystem {
+    my ($SystemsRatingFile,$NumberOfProblemsInSPC,$NumberAttemptedByAnySOTAContributor,
+$NumberSolvedByAnySOTAContributor,$NumberSolvedByEverySOTAContributor,$NumberOfProblemsSolvedRef,
+$NumberOfDIFProblemsSolvedRef,$InSPC,$NameIndex,$SOTAContributorsRef,$NonSubsumedSystemsRef,
+$LuckyBastardsRef) = @_;
+
+    my $SystemsInSPCsHandle;
+    my $NumberOfDifficultProblems;
+    my @SortedSystems;
+    my $InSPCWanted;
+    my $SystemName;
+
+    $NumberOfDifficultProblems = $NumberSolvedByAnySOTAContributor -
+$NumberSolvedByEverySOTAContributor;
+
+    open($SystemsInSPCsHandle,">>",$SystemsRatingFile) ||
+die("ERROR: Cannot open $SystemsRatingFile\n");
+
+    printf($SystemsInSPCsHandle "---- System scores ----\n\n");
+    printf($SystemsInSPCsHandle "%-29s %5d\n","Unbiased SPC size",$NumberOfProblemsInSPC);
+    printf($SystemsInSPCsHandle "%-20sattempted %5d = %4.2f SPC\n","SOTA contributors",
+$NumberAttemptedByAnySOTAContributor,
+Ratio($NumberAttemptedByAnySOTAContributor,$NumberOfProblemsInSPC));
+    printf($SystemsInSPCsHandle "%-20s   solved %5d = %4.2f SPC %4.2f attempted\n",
+"SOTA contributors",$NumberSolvedByAnySOTAContributor,
+Ratio($NumberSolvedByAnySOTAContributor,$NumberOfProblemsInSPC),
+Ratio($NumberSolvedByAnySOTAContributor,$NumberAttemptedByAnySOTAContributor));
+    printf($SystemsInSPCsHandle "%-20s  solved %5d = %4.2f SPC %4.2f SOTA %4d =  1.00 SSR\n",
+"SOTA contributors all",$NumberSolvedByEverySOTAContributor,
+Ratio($NumberSolvedByEverySOTAContributor,$NumberOfProblemsInSPC),
+Ratio($NumberSolvedByEverySOTAContributor,$NumberSolvedByAnySOTAContributor),
+$NumberOfDifficultProblems);
+
+#----Sort by number of difficult solved, and within that number solved
+    @SortedSystems = sort({
+($$NumberOfDIFProblemsSolvedRef{$b} <=> $$NumberOfDIFProblemsSolvedRef{$a}) ||
+($$NumberOfProblemsSolvedRef{$b} <=> $$NumberOfProblemsSolvedRef{$a})}
+keys(%$NumberOfProblemsSolvedRef));
+
+#----Systems in the SPC, then systems not in the SPC
+    foreach $InSPCWanted (1,0) {
+        if (!$InSPCWanted) {
+            printf($SystemsInSPCsHandle
+"\n---- Systems not in SPC (missing data for some problems) ----\n\n");
+        }
+        foreach $SystemName (@SortedSystems) {
+            if (($$InSPC[$$NameIndex{$SystemName}] ? 1 : 0) == $InSPCWanted) {
+                printf($SystemsInSPCsHandle
+"%-20s %1s solved %5d = %4.2f SPC %4.2f SOTA %4d = %5.2f SSR\n",
+$SystemName,SystemLabel($SystemName,$SOTAContributorsRef,$NonSubsumedSystemsRef,
+$LuckyBastardsRef),
+$$NumberOfProblemsSolvedRef{$SystemName},
+Ratio($$NumberOfProblemsSolvedRef{$SystemName},$NumberOfProblemsInSPC),
+Ratio($$NumberOfProblemsSolvedRef{$SystemName},$NumberSolvedByAnySOTAContributor),
+$$NumberOfDIFProblemsSolvedRef{$SystemName},
+Ratio($$NumberOfDIFProblemsSolvedRef{$SystemName},$NumberOfDifficultProblems));
+            }
+        }
+    }
+
+    close($SystemsInSPCsHandle);
+}
+#--------------------------------------------------------------------------------------------------
+#----C = SOTA contributor, c = in a top class, R/r = other rating contributor
+sub SystemLabel {
+    my ($SystemName,$SOTAContributorsRef,$NonSubsumedSystemsRef,$LuckyBastardsRef) = @_;
+
+    if (ListMember($SystemName,@$NonSubsumedSystemsRef)) {
+        return(ListMember($SystemName,@$SOTAContributorsRef) ? "C" :
+(ListMember($SystemName,@$LuckyBastardsRef) ? "R" : "c"));
+    } else {
+        return(ListMember($SystemName,@$LuckyBastardsRef) ? "r" : " ");
+    }
+}
+#--------------------------------------------------------------------------------------------------
+sub Ratio {
+    my ($Numerator,$Denominator) = @_;
+
+    return($Denominator == 0 ? 0 : $Numerator/$Denominator);
+}
+#--------------------------------------------------------------------------------------------------
+#----True if the name occurs in any member of the list
+sub ListMember {
+    my ($SearchElement,@List) = @_;
+
+    return(scalar(grep(index($_,$SearchElement) >= 0,@List)));
+}
+#--------------------------------------------------------------------------------------------------
