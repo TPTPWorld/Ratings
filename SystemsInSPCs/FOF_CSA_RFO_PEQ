@@ -6,7 +6,7 @@ Subsumes           Crossbow---0.1     Beagle---0.9.52
 Class              Crossbow---0.1     Mace4---2026-6A    Paradox---4.0      
 Subsumes           cvc5-SAT---1.4.2   Geo-III---2018C    DarwinFM---1.4.5   
 
-Class              Beagle---0.9.52    Bliksem---1.12     E-SAT---3.5.13     
+Class              Beagle---0.9.52    Bliksem---1.12     E-SAT---3.5.14     
                    Enigma---0.5.1     Etableau---0.67    iProver-SAT---3.9.4 
                    Metis---2.4        SPASS---3.9        
 Subsumes           ConnectPP---0.7.2  
@@ -23,9 +23,9 @@ Subsumes           ConnectPP---0.7.2
 Class              ConnectPP---0.7.2  CSE---1.7          CSI_E---1.1        
                    Darwin---1.4.5     Drodi---4.1.1      Duper---1.0        
                    ePrincess---1.0    Equinox---6.0.1a   FindProof---0.1    
-                   FMB4J---0.1        G4Plus---1.5.2     GKC---0.8          
+                   FMB4J---0.1        G4Plus---1.5.2     GKC---2.0.0        
                    hopCoP---0.1       Infinox---1.0      iProverMo---2.5-0.1 
-                   lazyCoP---0.1      leanCoP---2.2      LEO-II---2.3.1     
+                   lazyCoP---0.1      leanCoP---2.2      LEO-II---2.3.7     
                    Leo-III---1.8.0    LisaST---0.9       nanoCoP---2.0      
                    Otter---3.3        Princess---230619  Prover9---2026-6A  
                    PyRes---1.5        RPx---1.0          SATCoP---0.1       
@@ -43,8 +43,8 @@ SOTA contributors all  solved    20 = 0.87 SPC 0.95 SOTA    1 =  1.00 SSR
 Vampire-SAT---5.1.1  C solved    21 = 0.91 SPC 1.00 SOTA    1 =  1.00 SSR
 Beagle---0.9.52        solved     1 = 0.04 SPC 0.05 SOTA    1 =  1.00 SSR
 Bliksem---1.12         solved     1 = 0.04 SPC 0.05 SOTA    1 =  1.00 SSR
-E---3.5.13             solved     1 = 0.04 SPC 0.05 SOTA    1 =  1.00 SSR
-E-SAT---3.5.13         solved     1 = 0.04 SPC 0.05 SOTA    1 =  1.00 SSR
+E---3.5.14             solved     1 = 0.04 SPC 0.05 SOTA    1 =  1.00 SSR
+E-SAT---3.5.14         solved     1 = 0.04 SPC 0.05 SOTA    1 =  1.00 SSR
 Enigma---0.5.1         solved     1 = 0.04 SPC 0.05 SOTA    1 =  1.00 SSR
 Etableau---0.67        solved     1 = 0.04 SPC 0.05 SOTA    1 =  1.00 SSR
 Metis---2.4            solved     1 = 0.04 SPC 0.05 SOTA    1 =  1.00 SSR
@@ -68,9 +68,9 @@ Equinox---6.0.1a       solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FMB4J---0.1            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 G4Plus---1.5.2         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Leo-III---1.8.0        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LisaST---0.9           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Otter---3.3            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

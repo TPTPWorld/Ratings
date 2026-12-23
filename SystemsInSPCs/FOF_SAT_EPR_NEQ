@@ -18,7 +18,7 @@ Subsumes           Beagle---0.9.52
 Class              Metis---2.4        
 Subsumes           Alt-Ergo---0.95.1  
 
-Class              Beagle---0.9.52    Bliksem---1.12     E-SAT---3.5.13     
+Class              Beagle---0.9.52    Bliksem---1.12     E-SAT---3.5.14     
                    Enigma---0.5.1     Etableau---0.67    
 Subsumes           Alt-Ergo---0.95.1  
 
@@ -28,9 +28,9 @@ Class              Alt-Ergo---0.95.1  SRASS---0.1        VanHElsing---1.0
                    Fampire---1.3      ET---2.0           ConnectPP---0.7.2  
                    CSE---1.7          CSI_E---1.1        Drodi---4.1.1      
                    Duper---1.0        ePrincess---1.0    FindProof---0.1    
-                   G4Plus---1.5.2     Geo-III---2018C    GKC---0.8          
+                   G4Plus---1.5.2     Geo-III---2018C    GKC---2.0.0        
                    hopCoP---0.1       Infinox---1.0      iProverMo---2.5-0.1 
-                   lazyCoP---0.1      leanCoP---2.2      LEO-II---2.3.1     
+                   lazyCoP---0.1      leanCoP---2.2      LEO-II---2.3.7     
                    Leo-III---1.8.0    LisaST---0.9       nanoCoP---2.0      
                    Otter---3.3        Princess---230619  Prover9---2026-6A  
                    PyRes---1.5        RPx---1.0          SATCoP---0.1       
@@ -63,8 +63,8 @@ iProver-Eq---0.85      solved     5 = 0.71 SPC 0.71 SOTA    0 =  0.00 SSR
 iProver-SAT---3.9.4    solved     5 = 0.71 SPC 0.71 SOTA    0 =  0.00 SSR
 Beagle---0.9.52        solved     4 = 0.57 SPC 0.57 SOTA    0 =  0.00 SSR
 Bliksem---1.12         solved     4 = 0.57 SPC 0.57 SOTA    0 =  0.00 SSR
-E---3.5.13             solved     4 = 0.57 SPC 0.57 SOTA    0 =  0.00 SSR
-E-SAT---3.5.13         solved     4 = 0.57 SPC 0.57 SOTA    0 =  0.00 SSR
+E---3.5.14             solved     4 = 0.57 SPC 0.57 SOTA    0 =  0.00 SSR
+E-SAT---3.5.14         solved     4 = 0.57 SPC 0.57 SOTA    0 =  0.00 SSR
 Enigma---0.5.1         solved     4 = 0.57 SPC 0.57 SOTA    0 =  0.00 SSR
 Etableau---0.67        solved     4 = 0.57 SPC 0.57 SOTA    0 =  0.00 SSR
 Metis---2.4            solved     3 = 0.43 SPC 0.43 SOTA    0 =  0.00 SSR
@@ -79,12 +79,12 @@ ET---2.0               solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Fampire---1.3          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 G4Plus---1.5.2         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Geo-III---2018C        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle---2016        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle-HOT---2016    solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Leo-III---1.8.0        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LisaST---0.9           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Muscadet---4.5         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

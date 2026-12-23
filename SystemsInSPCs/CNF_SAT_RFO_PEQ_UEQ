@@ -17,9 +17,9 @@ Class              Mace4---2026-6A
 Subsumes           Equinox---6.0.1a   
 
 Class              Geo-III---2018C    
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
-Class              E-SAT---3.5.13     
+Class              E-SAT---3.5.14     
 Subsumes           Etableau---0.67    Metis---2.4        
 
 ---- Subsumed classes for unbiased problems ----
@@ -30,7 +30,7 @@ Class              Toma---0.7
 Subsumes           Z3---4.15.1        ConnectPP---0.7.2  
 
 Class              Etableau---0.67    
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
 Class              Metis---2.4        
 Subsumes           Bliksem---1.12     
@@ -45,26 +45,26 @@ Class              FMB4J---0.1
 Subsumes           Z3---4.15.1        ConnectPP---0.7.2  
 
 Class              Equinox---6.0.1a   
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
 Class              SPASS---3.9        
 Subsumes           Beagle---0.9.52    
 
 Class              Z3---4.15.1        
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
 Class              ConnectPP---0.7.2  Twee---2.7         
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
 Class              Beagle---0.9.52    
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
-Class              LEO-II---2.3.1     
+Class              LEO-II---2.3.7     
 Subsumes           CSE---1.7          
 
 Class              CSE---1.7          CSI_E---1.1        Darwin---1.4.5     
                    Drodi---4.1.1      EQP---0.9e         FindProof---0.1    
-                   GKC---0.8          hopCoP---0.1       Infinox---1.0      
+                   GKC---2.0.0        hopCoP---0.1       Infinox---1.0      
                    iProverMo---2.5-0.1 lazyCoP---0.1      Leo-III---1.8.0    
                    LisaST---0.9       Matita---1.0       Moca---0.1         
                    Otter---3.3        Prover9---2026-6A  PyRes---1.5        
@@ -88,8 +88,8 @@ cvc5---1.4.2           solved   124 = 0.50 SPC 0.56 SOTA  108 =  0.52 SSR
 Mace4---2026-6A      C solved   123 = 0.49 SPC 0.55 SOTA  107 =  0.52 SSR
 Toma---0.7             solved   106 = 0.42 SPC 0.48 SOTA   90 =  0.43 SSR
 Geo-III---2018C      C solved   100 = 0.40 SPC 0.45 SOTA   84 =  0.41 SSR
-E---3.5.13             solved    91 = 0.36 SPC 0.41 SOTA   75 =  0.36 SSR
-E-SAT---3.5.13       C solved    91 = 0.36 SPC 0.41 SOTA   75 =  0.36 SSR
+E---3.5.14             solved    91 = 0.36 SPC 0.41 SOTA   75 =  0.36 SSR
+E-SAT---3.5.14       C solved    91 = 0.36 SPC 0.41 SOTA   75 =  0.36 SSR
 Vampire---5.1.1        solved    91 = 0.36 SPC 0.41 SOTA   75 =  0.36 SSR
 Metis---2.4            solved    89 = 0.36 SPC 0.40 SOTA   74 =  0.36 SSR
 Etableau---0.67        solved    89 = 0.36 SPC 0.40 SOTA   73 =  0.35 SSR
@@ -102,14 +102,14 @@ Z3---4.15.1            solved    24 = 0.10 SPC 0.11 SOTA   17 =  0.08 SSR
 ConnectPP---0.7.2      solved    21 = 0.08 SPC 0.09 SOTA   17 =  0.08 SSR
 Twee---2.7             solved    21 = 0.08 SPC 0.09 SOTA   17 =  0.08 SSR
 Equinox---6.0.1a       solved    17 = 0.07 SPC 0.08 SOTA   10 =  0.05 SSR
-LEO-II---2.3.1         solved     3 = 0.01 SPC 0.01 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     3 = 0.01 SPC 0.01 SOTA    0 =  0.00 SSR
 CSE---1.7              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 CSI_E---1.1            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Darwin---1.4.5         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Drodi---4.1.1          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 EQP---0.9e             solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Leo-III---1.8.0        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LisaST---0.9           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

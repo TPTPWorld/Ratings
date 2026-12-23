@@ -31,7 +31,7 @@ COM241_1         D:19 ED:10 S: 0 F:10 SC: 3 SCS: 0 SCF: 3 NSC: 0 Rating: 1.00
 COM242_1         D:19 ED:10 S: 6 F: 4 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
 COM243_1         D:19 ED:10 S: 6 F: 4 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
 COM244_1         D:19 ED:10 S: 6 F: 4 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
-COM245_1         D:19 ED:10 S: 4 F: 6 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
+COM245_1         D:19 ED:10 S: 3 F: 7 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
 COM246_1         D:19 ED:10 S: 2 F: 8 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
 COM247_1         D:19 ED:10 S: 3 F: 7 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
 COM248_1         D:19 ED:10 S: 2 F: 8 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
@@ -87,7 +87,7 @@ COM297_1         D:19 ED:10 S: 6 F: 4 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
 COM298_1         D:19 ED:10 S: 3 F: 7 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
 COM299_1         D:19 ED:10 S: 6 F: 4 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
 COM300_1         D:19 ED:10 S: 0 F:10 SC: 3 SCS: 0 SCF: 3 NSC: 0 Rating: 1.00
-COM301_1         D:19 ED:10 S: 1 F: 9 SC: 3 SCS: 1 SCF: 2 NSC: 0 Rating: 0.67
+COM301_1         D:19 ED:10 S: 2 F: 8 SC: 3 SCS: 1 SCF: 2 NSC: 0 Rating: 0.67
 COM302_1         D:19 ED:10 S: 3 F: 7 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
 COM303_1         D:19 ED:10 S: 0 F:10 SC: 3 SCS: 0 SCF: 3 NSC: 0 Rating: 1.00
 COM304_1         D:19 ED:10 S: 0 F:10 SC: 3 SCS: 0 SCF: 3 NSC: 0 Rating: 1.00
@@ -241,7 +241,7 @@ ITP019_5         D:19 ED:10 S: 5 F: 5 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
 ITP020_1         D:19 ED:10 S: 2 F: 8 SC: 3 SCS: 1 SCF: 2 NSC: 0 Rating: 0.67
 ITP020_2         D:19 ED:10 S: 5 F: 5 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
 ITP020_4         D:19 ED:10 S: 0 F:10 SC: 3 SCS: 0 SCF: 3 NSC: 0 Rating: 1.00
-ITP020_5         D:19 ED:10 S: 1 F: 9 SC: 3 SCS: 1 SCF: 2 NSC: 0 Rating: 0.67
+ITP020_5         D:19 ED:10 S: 3 F: 7 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
 ITP021_1         D:19 ED:10 S: 4 F: 6 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
 ITP021_2         D:19 ED:10 S: 4 F: 6 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
 ITP021_4         D:19 ED:10 S: 1 F: 9 SC: 3 SCS: 1 SCF: 2 NSC: 0 Rating: 0.67
@@ -297,7 +297,7 @@ ITP238_1         D:19 ED:10 S: 4 F: 6 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
 ITP239_1         D:19 ED:10 S: 6 F: 4 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
 ITP240_1         D:19 ED:10 S: 0 F:10 SC: 3 SCS: 0 SCF: 3 NSC: 0 Rating: 1.00
 ITP241_1         D:19 ED:10 S: 1 F: 9 SC: 3 SCS: 1 SCF: 2 NSC: 0 Rating: 0.67
-ITP242_1         D:19 ED:10 S: 2 F: 8 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
+ITP242_1         D:19 ED:10 S: 3 F: 7 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
 ITP243_1         D:19 ED:10 S: 4 F: 6 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
 ITP244_1         D:19 ED:10 S: 0 F:10 SC: 3 SCS: 0 SCF: 3 NSC: 0 Rating: 1.00
 ITP245_1         D:19 ED:10 S: 4 F: 6 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
@@ -322,7 +322,7 @@ ITP263_1         D:19 ED:10 S: 0 F:10 SC: 3 SCS: 0 SCF: 3 NSC: 0 Rating: 1.00
 ITP264_1         D:19 ED:10 S: 0 F:10 SC: 3 SCS: 0 SCF: 3 NSC: 0 Rating: 1.00
 ITP265_1         D:19 ED:10 S: 1 F: 9 SC: 3 SCS: 1 SCF: 2 NSC: 0 Rating: 0.67
 ITP266_1         D:19 ED:10 S: 0 F:10 SC: 3 SCS: 0 SCF: 3 NSC: 0 Rating: 1.00
-ITP267_1         D:19 ED:10 S: 2 F: 8 SC: 3 SCS: 2 SCF: 1 NSC: 0 Rating: 0.33
+ITP267_1         D:19 ED:10 S: 1 F: 9 SC: 3 SCS: 1 SCF: 2 NSC: 0 Rating: 0.67
 ITP268_1         D:19 ED:10 S: 1 F: 9 SC: 3 SCS: 1 SCF: 2 NSC: 0 Rating: 0.67
 ITP269_1         D:19 ED:10 S: 6 F: 4 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00
 ITP270_1         D:19 ED:10 S: 4 F: 6 SC: 3 SCS: 3 SCF: 0 NSC: 0 Rating: 0.00

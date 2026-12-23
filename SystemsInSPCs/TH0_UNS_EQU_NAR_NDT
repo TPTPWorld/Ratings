@@ -6,19 +6,19 @@ Class              cvc5---1.4.2
 Subsumes           Lash---1.13        Satallax---3.5     
 
 Class              DLash---1.11       
-Subsumes           DT2H2X---1.9.5     LEO-II---2.3.1     
+Subsumes           DT2H2X---1.9.5     LEO-II---2.3.7     
 
 ---- Subsumed classes for unbiased problems ----
 Class              Lash---1.13        
-Subsumes           DT2H2X---1.9.5     LEO-II---2.3.1     
+Subsumes           DT2H2X---1.9.5     LEO-II---2.3.7     
 
 Class              Satallax---3.5     
-Subsumes           DT2H2X---1.9.5     LEO-II---2.3.1     
+Subsumes           DT2H2X---1.9.5     LEO-II---2.3.7     
 
-Class              DT2H2X---1.9.5     E---3.5.13         
+Class              DT2H2X---1.9.5     E---3.5.14         
 Subsumes           Zipperpin---2.1.9999 
 
-Class              LEO-II---2.3.1     Leo-III---1.8.0    
+Class              LEO-II---2.3.7     Leo-III---1.8.0    
 Subsumes           Zipperpin---2.1.9999 
 
 Class              Zipperpin---2.1.9999 
@@ -42,13 +42,13 @@ Lash---1.13            solved    65 = 0.62 SPC 0.71 SOTA   57 =  0.68 SSR
 Satallax---3.5         solved    44 = 0.42 SPC 0.48 SOTA   36 =  0.43 SSR
 DLash---1.11         C solved    14 = 0.13 SPC 0.15 SOTA    6 =  0.07 SSR
 DT2H2X---1.9.5         solved     8 = 0.08 SPC 0.09 SOTA    1 =  0.01 SSR
-E---3.5.13             solved     8 = 0.08 SPC 0.09 SOTA    1 =  0.01 SSR
-LEO-II---2.3.1         solved     8 = 0.08 SPC 0.09 SOTA    1 =  0.01 SSR
+E---3.5.14             solved     8 = 0.08 SPC 0.09 SOTA    1 =  0.01 SSR
+LEO-II---2.3.7         solved     8 = 0.08 SPC 0.09 SOTA    1 =  0.01 SSR
 Leo-III---1.8.0        solved     8 = 0.08 SPC 0.09 SOTA    1 =  0.01 SSR
 Zipperpin---2.1.9999   solved     7 = 0.07 SPC 0.08 SOTA    0 =  0.00 SSR
 Vampire-SAT---5.1.1    solved     6 = 0.06 SPC 0.07 SOTA    0 =  0.00 SSR
 Duper---1.0            solved     2 = 0.02 SPC 0.02 SOTA    0 =  0.00 SSR
-E-SAT---3.5.13         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+E-SAT---3.5.14         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 HOLyHammer---0.21      solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 agsyHOL---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 cvc5-SAT---1.4.2       solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -93,7 +93,7 @@ Faust---1.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Fiesta---2             solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 G4Plus---1.5.2         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Gandalf---c-2.6        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Geo-III---2018C        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 GrAnDe---1.1           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

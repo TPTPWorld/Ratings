@@ -6,8 +6,9 @@ Subsumes           iProver-Eq---0.85  VampireZ3---1.0    DarwinFM---1.4.5
 
 ---- Subsumed classes for unbiased problems ----
 Class              iProver-Eq---0.85  
-Subsumes           E-SAT---3.5.13     Etableau---0.67    SPASS---3.9        
-                   GrAnDe---1.1       Beagle---0.9.52    SCOTT---6.1        
+Subsumes           E-SAT---3.5.14     Etableau---0.67    SPASS---3.9        
+                   Bliksem---1.12     GrAnDe---1.1       Beagle---0.9.52    
+                   SCOTT---6.1        
 
 Class              VampireZ3---1.0    
 Subsumes           Etableau---0.67    Bliksem---1.12     GrAnDe---1.1       
@@ -34,14 +35,17 @@ Subsumes           iProver-SAT---3.9.4 Beagle---0.9.52
 Class              iProver-SAT---3.9.4 
 Subsumes           FIMO---0.3         Equinox---6.0.1a   FDP---0.9.16       
 
-Class              E-SAT---3.5.13     
-Subsumes           Metis---2.4        Bliksem---1.12     Twee---2.7         
+Class              E-SAT---3.5.14     
+Subsumes           Metis---2.4        Twee---2.7         
 
 Class              Etableau---0.67    
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
 Class              SPASS---3.9        
 Subsumes           RPx---1.0          ConnectPP---0.7.2  
+
+Class              Bliksem---1.12     
+Subsumes           ConnectPP---0.7.2  LEO-II---2.3.7     
 
 Class              Beagle---0.9.52    
 Subsumes           RPx---1.0          ConnectPP---0.7.2  
@@ -60,9 +64,6 @@ Subsumes           SPASS-SCL---0.1    Geo-III---2018C    Mace4---2026-6A
 Class              Metis---2.4        
 Subsumes           RPx---1.0          PyRes---1.5        
 
-Class              Bliksem---1.12     
-Subsumes           ConnectPP---0.7.2  
-
 Class              Nitpick---2016     
 Subsumes           cvc5-SAT---1.4.2   
 
@@ -74,34 +75,34 @@ Class              SPASS-SCL---0.1
 Subsumes           PyRes---1.5        
 
 Class              RPx---1.0          
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
 Class              cvc5-SAT---1.4.2   
 Subsumes           Geo-III---2018C    Mace4---2026-6A    GrAnDe---1.1       
                    SCOTT---6.1        
 
 Class              PyRes---1.5        
-Subsumes           ConnectPP---0.7.2  
+Subsumes           ConnectPP---0.7.2  LEO-II---2.3.7     
 
 Class              Geo-III---2018C    
-Subsumes           Twee---2.7         LEO-II---2.3.1     
+Subsumes           Twee---2.7         LEO-II---2.3.7     
 
 Class              Mace4---2026-6A    
-Subsumes           Twee---2.7         LEO-II---2.3.1     
+Subsumes           Twee---2.7         LEO-II---2.3.7     
 
 Class              GrAnDe---1.1       
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
 Class              SCOTT---6.1        
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
 Class              ConnectPP---0.7.2  
-Subsumes           LEO-II---2.3.1     
+Subsumes           Gandalf---c-2.6    
 
 Class              Twee---2.7         
 Subsumes           Gandalf---c-2.6    
 
-Class              LEO-II---2.3.1     
+Class              LEO-II---2.3.7     
 Subsumes           Gandalf---c-2.6    
 
 Class              Gandalf---c-2.6    Faust---1.0        CARINE---0.734     
@@ -109,7 +110,7 @@ Class              Gandalf---c-2.6    Faust---1.0        CARINE---0.734
                    S-SETHEO---0.0     SETHEO---3.3       Refute---2015      
                    Isabelle---2016    Isabelle-HOT---2016 CSE---1.7          
                    CSI_E---1.1        Drodi---4.1.1      FindProof---0.1    
-                   GKC---0.8          hopCoP---0.1       Infinox---1.0      
+                   GKC---2.0.0        hopCoP---0.1       Infinox---1.0      
                    iProverMo---2.5-0.1 lazyCoP---0.1      Leo-III---1.8.0    
                    LisaST---0.9       Otter---3.3        Prover9---2026-6A  
                    SATCoP---0.1       SNARK---20120808r022 ZenonModulo---0.5.0 
@@ -144,8 +145,8 @@ DCTP---1.31            solved   161 = 0.89 SPC 0.90 SOTA    2 =  0.40 SSR
 SPASS-SCL---0.1        solved   106 = 0.59 SPC 0.60 SOTA    2 =  0.40 SSR
 Geo-III---2018C        solved   104 = 0.57 SPC 0.58 SOTA    2 =  0.40 SSR
 iProver-Eq---0.85    r solved   173 = 0.96 SPC 0.97 SOTA    0 =  0.00 SSR
-E-SAT---3.5.13         solved   130 = 0.72 SPC 0.73 SOTA    0 =  0.00 SSR
-E---3.5.13             solved   129 = 0.71 SPC 0.72 SOTA    0 =  0.00 SSR
+E---3.5.14             solved   129 = 0.71 SPC 0.72 SOTA    0 =  0.00 SSR
+E-SAT---3.5.14         solved   129 = 0.71 SPC 0.72 SOTA    0 =  0.00 SSR
 Etableau---0.67        solved   106 = 0.59 SPC 0.60 SOTA    0 =  0.00 SSR
 Metis---2.4            solved   100 = 0.55 SPC 0.56 SOTA    0 =  0.00 SSR
 SPASS---3.9            solved    97 = 0.54 SPC 0.54 SOTA    0 =  0.00 SSR
@@ -157,7 +158,7 @@ Twee---2.7             solved    32 = 0.18 SPC 0.18 SOTA    0 =  0.00 SSR
 RPx---1.0              solved    23 = 0.13 SPC 0.13 SOTA    0 =  0.00 SSR
 PyRes---1.5            solved    21 = 0.12 SPC 0.12 SOTA    0 =  0.00 SSR
 ConnectPP---0.7.2      solved     5 = 0.03 SPC 0.03 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved     1 = 0.01 SPC 0.01 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     2 = 0.01 SPC 0.01 SOTA    0 =  0.00 SSR
 Alt-Ergo---0.95.1      solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Ayane---1.1            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 CARINE---0.734         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -166,7 +167,7 @@ CSI_E---1.1            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Drodi---4.1.1          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Faust---1.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Gandalf---c-2.6        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle---2016        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

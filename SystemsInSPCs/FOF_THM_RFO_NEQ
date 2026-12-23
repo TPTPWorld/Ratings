@@ -1,7 +1,7 @@
 ---- Top classes for unbiased problems ----
 Class              Enigma---0.5.1     
 Subsumes           Etableau---0.67    nanoCoP---2.0      hopCoP---0.1       
-                   lazyCoP---0.1      FindProof---0.1    LEO-II---2.3.1     
+                   lazyCoP---0.1      LEO-II---2.3.7     FindProof---0.1    
                    Metis---2.4        SPASS-SCL---0.1    Beagle---0.9.52    
                    Bliksem---1.12     Otter---3.3        PyRes---1.5        
                    RPx---1.0          Duper---1.0        
@@ -14,7 +14,13 @@ Subsumes           Zipperpin---2.1.9999 nanoCoP---2.0      iProverMo---2.5-0.1
                    ZenonModulo---0.5.0 PyRes---1.5        RPx---1.0          
                    Twee---2.7         
 
-Class              E---3.5.13         
+Class              GKC---2.0.0        
+Subsumes           SNARK---20120808r022 Prover9---2026-6A  nanoCoP---2.0      
+                   ConnectPP---0.7.2  hopCoP---0.1       lazyCoP---0.1      
+                   LEO-II---2.3.7     FindProof---0.1    Otter---3.3        
+                   PyRes---1.5        RPx---1.0          
+
+Class              E---3.5.14         
 Subsumes           hopCoP---0.1       Duper---1.0        Paradox---4.0      
                    DarwinFM---1.4.5   
 
@@ -34,10 +40,6 @@ Subsumes           Twee---2.7         Mace4---2026-6A
 Class              LisaST---0.9       
 Subsumes           Otter---3.3        Duper---1.0        
 
-Class              GKC---0.8          
-Subsumes           lazyCoP---0.1      Otter---3.3        Duper---1.0        
-                   Twee---2.7         
-
 Class              Z3---4.15.1        
 Subsumes           Mace4---2026-6A    
 
@@ -47,12 +49,6 @@ Subsumes           Otter---3.3        PyRes---1.5        RPx---1.0
 
 Class              SATCoP---0.1       
 Subsumes           Mace4---2026-6A    
-
-Class              SNARK---20120808r022 
-Subsumes           Duper---1.0        Mace4---2026-6A    
-
-Class              Prover9---2026-6A  
-Subsumes           Twee---2.7         Mace4---2026-6A    
 
 Class              leanCoP---2.2      
 Subsumes           Mace4---2026-6A    
@@ -79,6 +75,12 @@ Subsumes           Otter---3.3        Duper---1.0
 Class              Etableau---0.67    
 Subsumes           Mace4---2026-6A    
 
+Class              SNARK---20120808r022 
+Subsumes           Duper---1.0        Mace4---2026-6A    
+
+Class              Prover9---2026-6A  
+Subsumes           Twee---2.7         Mace4---2026-6A    
+
 Class              nanoCoP---2.0      
 Subsumes           G4Plus---1.5.2     
 
@@ -94,14 +96,14 @@ Subsumes           Mace4---2026-6A
 Class              lazyCoP---0.1      
 Subsumes           Mace4---2026-6A    
 
+Class              LEO-II---2.3.7     
+Subsumes           FMB4J---0.1        
+
 Class              FindProof---0.1    
 Subsumes           Mace4---2026-6A    
 
 Class              SPASS---3.9        
 Subsumes           Mace4---2026-6A    
-
-Class              LEO-II---2.3.1     
-Subsumes           FMB4J---0.1        
 
 Class              SuperZenon---0.0.1 
 Subsumes           Mace4---2026-6A    
@@ -139,9 +141,6 @@ Subsumes           Mace4---2026-6A
 Class              DarwinFM---1.4.5   
 Subsumes           Mace4---2026-6A    
 
-Class              Twee---2.7         
-Subsumes           FMB4J---0.1        
-
 Class              G4Plus---1.5.2     
 Subsumes           Mace4---2026-6A    
 
@@ -149,6 +148,9 @@ Class              Otter---3.3
 Subsumes           Mace4---2026-6A    
 
 Class              Duper---1.0        
+Subsumes           FMB4J---0.1        
+
+Class              Twee---2.7         
 Subsumes           FMB4J---0.1        
 
 Class              Mace4---2026-6A    
@@ -162,54 +164,54 @@ Subsumes
 Unbiased SPC size              1307
 SOTA contributors   attempted  1307 = 1.00 SPC
 SOTA contributors      solved  1256 = 0.96 SPC 0.96 attempted
-SOTA contributors all  solved   459 = 0.35 SPC 0.37 SOTA  797 =  1.00 SSR
-Enigma---0.5.1       C solved  1196 = 0.92 SPC 0.95 SOTA  737 =  0.92 SSR
-Vampire---5.1.1      C solved  1186 = 0.91 SPC 0.94 SOTA  727 =  0.91 SSR
-E---3.5.13           C solved  1171 = 0.90 SPC 0.93 SOTA  712 =  0.89 SSR
-E-SAT---3.5.13         solved  1169 = 0.89 SPC 0.93 SOTA  710 =  0.89 SSR
-Vampire-SAT---5.1.1    solved  1152 = 0.88 SPC 0.92 SOTA  694 =  0.87 SSR
-iProver---3.9.4      C solved  1138 = 0.87 SPC 0.91 SOTA  679 =  0.85 SSR
-CSI_E---1.1          C solved  1136 = 0.87 SPC 0.90 SOTA  677 =  0.85 SSR
-cvc5---1.4.2         C solved  1106 = 0.85 SPC 0.88 SOTA  647 =  0.81 SSR
-Darwin---1.4.5       C solved  1104 = 0.84 SPC 0.88 SOTA  645 =  0.81 SSR
-LisaST---0.9         C solved  1090 = 0.83 SPC 0.87 SOTA  631 =  0.79 SSR
-GKC---0.8            C solved  1089 = 0.83 SPC 0.87 SOTA  630 =  0.79 SSR
-Zipperpin---2.1.9999   solved  1083 = 0.83 SPC 0.86 SOTA  624 =  0.78 SSR
-Z3---4.15.1          C solved  1078 = 0.82 SPC 0.86 SOTA  619 =  0.78 SSR
-Drodi---4.1.1        C solved  1056 = 0.81 SPC 0.84 SOTA  597 =  0.75 SSR
-SATCoP---0.1         C solved  1047 = 0.80 SPC 0.83 SOTA  588 =  0.74 SSR
-Etableau---0.67        solved  1022 = 0.78 SPC 0.81 SOTA  571 =  0.72 SSR
-SNARK---20120808r022 C solved  1006 = 0.77 SPC 0.80 SOTA  547 =  0.69 SSR
-Prover9---2026-6A    C solved   968 = 0.74 SPC 0.77 SOTA  509 =  0.64 SSR
-leanCoP---2.2        C solved   955 = 0.73 SPC 0.76 SOTA  496 =  0.62 SSR
-iProverMo---2.5-0.1    solved   915 = 0.70 SPC 0.73 SOTA  493 =  0.62 SSR
-nanoCoP---2.0          solved   924 = 0.71 SPC 0.74 SOTA  465 =  0.58 SSR
-hopCoP---0.1           solved   898 = 0.69 SPC 0.71 SOTA  458 =  0.57 SSR
-ConnectPP---0.7.2      solved   913 = 0.70 SPC 0.73 SOTA  454 =  0.57 SSR
-Leo-III---1.8.0      C solved   905 = 0.69 SPC 0.72 SOTA  446 =  0.56 SSR
+SOTA contributors all  solved   460 = 0.35 SPC 0.37 SOTA  796 =  1.00 SSR
+Enigma---0.5.1       C solved  1196 = 0.92 SPC 0.95 SOTA  736 =  0.92 SSR
+Vampire---5.1.1      C solved  1186 = 0.91 SPC 0.94 SOTA  726 =  0.91 SSR
+GKC---2.0.0          C solved  1185 = 0.91 SPC 0.94 SOTA  725 =  0.91 SSR
+E-SAT---3.5.14         solved  1172 = 0.90 SPC 0.93 SOTA  712 =  0.89 SSR
+E---3.5.14           C solved  1171 = 0.90 SPC 0.93 SOTA  711 =  0.89 SSR
+Vampire-SAT---5.1.1    solved  1152 = 0.88 SPC 0.92 SOTA  693 =  0.87 SSR
+iProver---3.9.4      C solved  1138 = 0.87 SPC 0.91 SOTA  678 =  0.85 SSR
+CSI_E---1.1          C solved  1136 = 0.87 SPC 0.90 SOTA  676 =  0.85 SSR
+cvc5---1.4.2         C solved  1106 = 0.85 SPC 0.88 SOTA  646 =  0.81 SSR
+Darwin---1.4.5       C solved  1104 = 0.84 SPC 0.88 SOTA  644 =  0.81 SSR
+LisaST---0.9         C solved  1090 = 0.83 SPC 0.87 SOTA  630 =  0.79 SSR
+Zipperpin---2.1.9999   solved  1083 = 0.83 SPC 0.86 SOTA  623 =  0.78 SSR
+Z3---4.15.1          C solved  1078 = 0.82 SPC 0.86 SOTA  618 =  0.78 SSR
+Drodi---4.1.1        C solved  1056 = 0.81 SPC 0.84 SOTA  596 =  0.75 SSR
+SATCoP---0.1         C solved  1047 = 0.80 SPC 0.83 SOTA  587 =  0.74 SSR
+Etableau---0.67        solved  1022 = 0.78 SPC 0.81 SOTA  570 =  0.72 SSR
+SNARK---20120808r022   solved  1006 = 0.77 SPC 0.80 SOTA  546 =  0.69 SSR
+Prover9---2026-6A      solved   968 = 0.74 SPC 0.77 SOTA  509 =  0.64 SSR
+leanCoP---2.2        C solved   955 = 0.73 SPC 0.76 SOTA  495 =  0.62 SSR
+iProverMo---2.5-0.1    solved   915 = 0.70 SPC 0.73 SOTA  492 =  0.62 SSR
+nanoCoP---2.0          solved   924 = 0.71 SPC 0.74 SOTA  464 =  0.58 SSR
+hopCoP---0.1           solved   898 = 0.69 SPC 0.71 SOTA  457 =  0.57 SSR
+ConnectPP---0.7.2      solved   913 = 0.70 SPC 0.73 SOTA  453 =  0.57 SSR
+Leo-III---1.8.0      C solved   905 = 0.69 SPC 0.72 SOTA  445 =  0.56 SSR
 lazyCoP---0.1          solved   880 = 0.67 SPC 0.70 SOTA  437 =  0.55 SSR
-CSE---1.7            C solved   869 = 0.66 SPC 0.69 SOTA  410 =  0.51 SSR
-FindProof---0.1        solved   812 = 0.62 SPC 0.65 SOTA  361 =  0.45 SSR
-Equinox---6.0.1a     C solved   797 = 0.61 SPC 0.63 SOTA  338 =  0.42 SSR
-Metis---2.4            solved   769 = 0.59 SPC 0.61 SOTA  329 =  0.41 SSR
+CSE---1.7            C solved   869 = 0.66 SPC 0.69 SOTA  409 =  0.51 SSR
+LEO-II---2.3.7         solved   826 = 0.63 SPC 0.66 SOTA  371 =  0.47 SSR
+FindProof---0.1        solved   812 = 0.62 SPC 0.65 SOTA  360 =  0.45 SSR
+Equinox---6.0.1a     C solved   797 = 0.61 SPC 0.63 SOTA  337 =  0.42 SSR
 SPASS---3.9            solved   785 = 0.60 SPC 0.62 SOTA  328 =  0.41 SSR
-Zenon---0.7.1        C solved   784 = 0.60 SPC 0.62 SOTA  325 =  0.41 SSR
-LEO-II---2.3.1         solved   775 = 0.59 SPC 0.62 SOTA  324 =  0.41 SSR
-SuperZenon---0.0.1     solved   773 = 0.59 SPC 0.62 SOTA  319 =  0.40 SSR
+Metis---2.4            solved   769 = 0.59 SPC 0.61 SOTA  328 =  0.41 SSR
+Zenon---0.7.1        C solved   784 = 0.60 SPC 0.62 SOTA  324 =  0.41 SSR
+SuperZenon---0.0.1     solved   773 = 0.59 SPC 0.62 SOTA  318 =  0.40 SSR
 Princess---230619      solved   747 = 0.57 SPC 0.59 SOTA  296 =  0.37 SSR
-G4Plus---1.5.2         solved   722 = 0.55 SPC 0.57 SOTA  294 =  0.37 SSR
 ZenonModulo---0.5.0    solved   717 = 0.55 SPC 0.57 SOTA  294 =  0.37 SSR
-SPASS-SCL---0.1        solved   742 = 0.57 SPC 0.59 SOTA  285 =  0.36 SSR
+G4Plus---1.5.2         solved   722 = 0.55 SPC 0.57 SOTA  293 =  0.37 SSR
+SPASS-SCL---0.1        solved   742 = 0.57 SPC 0.59 SOTA  284 =  0.36 SSR
 ePrincess---1.0        solved   736 = 0.56 SPC 0.59 SOTA  283 =  0.36 SSR
-Beagle---0.9.52        solved   735 = 0.56 SPC 0.59 SOTA  280 =  0.35 SSR
-Bliksem---1.12         solved   675 = 0.52 SPC 0.54 SOTA  254 =  0.32 SSR
-Geo-III---2018C      C solved   704 = 0.54 SPC 0.56 SOTA  245 =  0.31 SSR
-PyRes---1.5            solved   625 = 0.48 SPC 0.50 SOTA  228 =  0.29 SSR
-Otter---3.3            solved   668 = 0.51 SPC 0.53 SOTA  215 =  0.27 SSR
+Beagle---0.9.52        solved   735 = 0.56 SPC 0.59 SOTA  279 =  0.35 SSR
+Bliksem---1.12         solved   675 = 0.52 SPC 0.54 SOTA  253 =  0.32 SSR
+Geo-III---2018C      C solved   704 = 0.54 SPC 0.56 SOTA  244 =  0.31 SSR
+PyRes---1.5            solved   625 = 0.48 SPC 0.50 SOTA  227 =  0.29 SSR
+Otter---3.3            solved   668 = 0.51 SPC 0.53 SOTA  214 =  0.27 SSR
 RPx---1.0              solved   517 = 0.40 SPC 0.41 SOTA  183 =  0.23 SSR
 Duper---1.0            solved   494 = 0.38 SPC 0.39 SOTA  166 =  0.21 SSR
-Paradox---4.0          solved   356 = 0.27 SPC 0.28 SOTA  152 =  0.19 SSR
-DarwinFM---1.4.5       solved   315 = 0.24 SPC 0.25 SOTA  103 =  0.13 SSR
+Paradox---4.0          solved   356 = 0.27 SPC 0.28 SOTA  151 =  0.19 SSR
+DarwinFM---1.4.5       solved   315 = 0.24 SPC 0.25 SOTA  102 =  0.13 SSR
 Twee---2.7             solved   231 = 0.18 SPC 0.18 SOTA   97 =  0.12 SSR
 Mace4---2026-6A        solved     7 = 0.01 SPC 0.01 SOTA    5 =  0.01 SSR
 FMB4J---0.1            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -219,16 +221,16 @@ iProver-SAT---3.9.4    solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 
 ---- Systems not in SPC (missing data for some problems) ----
 
-ET---2.0               solved  1129 = 0.86 SPC 0.90 SOTA  674 =  0.85 SSR
-VampireZ3---1.0        solved  1124 = 0.86 SPC 0.89 SOTA  673 =  0.84 SSR
-VanHElsing---1.0       solved  1073 = 0.82 SPC 0.85 SOTA  649 =  0.81 SSR
-iProver-Eq---0.85      solved  1037 = 0.79 SPC 0.83 SOTA  617 =  0.77 SSR
-SInE---0.4             solved  1007 = 0.77 SPC 0.80 SOTA  553 =  0.69 SSR
-Isabelle---2016        solved   897 = 0.69 SPC 0.71 SOTA  442 =  0.55 SSR
-Isabelle-HOT---2016    solved   896 = 0.69 SPC 0.71 SOTA  441 =  0.55 SSR
+ET---2.0               solved  1129 = 0.86 SPC 0.90 SOTA  673 =  0.85 SSR
+VampireZ3---1.0        solved  1124 = 0.86 SPC 0.89 SOTA  672 =  0.84 SSR
+VanHElsing---1.0       solved  1073 = 0.82 SPC 0.85 SOTA  648 =  0.81 SSR
+iProver-Eq---0.85      solved  1037 = 0.79 SPC 0.83 SOTA  616 =  0.77 SSR
+SInE---0.4             solved  1007 = 0.77 SPC 0.80 SOTA  552 =  0.69 SSR
+Isabelle---2016        solved   897 = 0.69 SPC 0.71 SOTA  441 =  0.55 SSR
+Isabelle-HOT---2016    solved   896 = 0.69 SPC 0.71 SOTA  440 =  0.55 SSR
 randoCoP---1.1         solved   826 = 0.63 SPC 0.66 SOTA  406 =  0.51 SSR
-Fampire---1.3          solved   829 = 0.63 SPC 0.66 SOTA  382 =  0.48 SSR
-SRASS---0.1            solved   794 = 0.61 SPC 0.63 SOTA  371 =  0.47 SSR
+Fampire---1.3          solved   829 = 0.63 SPC 0.66 SOTA  381 =  0.48 SSR
+SRASS---0.1            solved   794 = 0.61 SPC 0.63 SOTA  370 =  0.46 SSR
 Ayane---1.1            solved   588 = 0.45 SPC 0.47 SOTA  192 =  0.24 SSR
 GrAnDe---1.1           solved   217 = 0.17 SPC 0.17 SOTA  119 =  0.15 SSR
 SCOTT---6.1            solved   321 = 0.25 SPC 0.26 SOTA  114 =  0.14 SSR

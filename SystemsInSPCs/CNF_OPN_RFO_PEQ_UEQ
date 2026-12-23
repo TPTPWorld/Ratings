@@ -2,12 +2,12 @@
 Class              Fiesta---2         Beagle---0.9.52    Bliksem---1.12     
                    ConnectPP---0.7.2  CSE---1.7          CSI_E---1.1        
                    cvc5---1.4.2       cvc5-SAT---1.4.2   Darwin---1.4.5     
-                   DarwinFM---1.4.5   Drodi---4.1.1      E---3.5.13         
-                   E-SAT---3.5.13     Equinox---6.0.1a   EQP---0.9e         
+                   DarwinFM---1.4.5   Drodi---4.1.1      E---3.5.14         
+                   E-SAT---3.5.14     Equinox---6.0.1a   EQP---0.9e         
                    Etableau---0.67    FindProof---0.1    FMB4J---0.1        
-                   Geo-III---2018C    GKC---0.8          hopCoP---0.1       
+                   Geo-III---2018C    GKC---2.0.0        hopCoP---0.1       
                    Infinox---1.0      iProver---3.9.4    iProver-SAT---3.9.4 
-                   iProverMo---2.5-0.1 lazyCoP---0.1      LEO-II---2.3.1     
+                   iProverMo---2.5-0.1 lazyCoP---0.1      LEO-II---2.3.7     
                    Leo-III---1.8.0    LisaST---0.9       Mace4---2026-6A    
                    MaedMax---1.4      Matita---1.0       Metis---2.4        
                    Moca---0.1         Otter---3.3        Paradox---4.0      
@@ -33,18 +33,18 @@ ConnectPP---0.7.2    c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Darwin---1.4.5       c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 DarwinFM---1.4.5     c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Drodi---4.1.1        c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-E---3.5.13           c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-E-SAT---3.5.13       c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+E---3.5.14           c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+E-SAT---3.5.14       c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 EQP---0.9e           c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Equinox---6.0.1a     c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Etableau---0.67      c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FMB4J---0.1          c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Fiesta---2           C solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1      c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8            c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0          c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Geo-III---2018C      c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0        c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1       c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7       c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Leo-III---1.8.0      c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LisaST---0.9         c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Mace4---2026-6A      c solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

@@ -1,23 +1,27 @@
 ---- Top classes for unbiased problems ----
 Class              Enigma---0.5.1     
 Subsumes           CSI_E---1.1        iProver---3.9.4    Metis---2.4        
-                   Zipperpin---2.1.9999 GKC---0.8          cvc5---1.4.2       
+                   Zipperpin---2.1.9999 cvc5---1.4.2       SNARK---20120808r022 
                    Princess---230619  Z3---4.15.1        ePrincess---1.0    
 
 Class              Twee---2.7         
 Subsumes           lazyCoP---0.1      
 
-Class              Vampire---5.1.1    
-Subsumes           iProver---3.9.4    Metis---2.4        Zipperpin---2.1.9999 
-                   GKC---0.8          LEO-II---2.3.1     Princess---230619  
-                   ePrincess---1.0    
+Class              GKC---2.0.0        
+Subsumes           iProver---3.9.4    LEO-II---2.3.7     Beagle---0.9.52    
+                   SNARK---20120808r022 Princess---230619  ePrincess---1.0    
+                   Equinox---6.0.1a   
 
-Class              E---3.5.13         
-Subsumes           Leo-III---1.8.0    cvc5---1.4.2       SNARK---20120808r022 
-                   Princess---230619  Z3---4.15.1        ePrincess---1.0    
+Class              Vampire---5.1.1    
+Subsumes           iProver---3.9.4    LEO-II---2.3.7     Metis---2.4        
+                   Zipperpin---2.1.9999 SNARK---20120808r022 Princess---230619  
+                   ePrincess---1.0    Equinox---6.0.1a   
 
 Class              Bliksem---1.12     
 Subsumes           Otter---3.3        Duper---1.0        Darwin---1.4.5     
+
+Class              E---3.5.14         
+Subsumes           Leo-III---1.8.0    LEO-II---2.3.7     
 
 Class              FindProof---0.1    
 Subsumes           Duper---1.0        SATCoP---0.1       
@@ -27,7 +31,8 @@ Subsumes           Otter---3.3        Duper---1.0        Darwin---1.4.5
                    SATCoP---0.1       
 
 Class              Etableau---0.67    
-Subsumes           LEO-II---2.3.1     Otter---3.3        SATCoP---0.1       
+Subsumes           LisaST---0.9       Otter---3.3        Geo-III---2018C    
+                   Duper---1.0        SATCoP---0.1       
 
 Class              Drodi---4.1.1      
 Subsumes           SNARK---20120808r022 Otter---3.3        Duper---1.0        
@@ -35,12 +40,13 @@ Subsumes           SNARK---20120808r022 Otter---3.3        Duper---1.0
                    SATCoP---0.1       
 
 Class              SPASS---3.9        
-Subsumes           LEO-II---2.3.1     SNARK---20120808r022 Otter---3.3        
-                   Equinox---6.0.1a   SATCoP---0.1       
+Subsumes           LisaST---0.9       SNARK---20120808r022 Otter---3.3        
+                   Geo-III---2018C    Duper---1.0        Equinox---6.0.1a   
+                   SATCoP---0.1       
 
 ---- Subsumed classes for unbiased problems ----
 Class              CSI_E---1.1        
-Subsumes           Leo-III---1.8.0    
+Subsumes           Leo-III---1.8.0    LEO-II---2.3.7     
 
 Class              iProver---3.9.4    
 Subsumes           LisaST---0.9       Geo-III---2018C    Duper---1.0        
@@ -52,13 +58,12 @@ Subsumes           Darwin---1.4.5     nanoCoP---2.0
 Class              Zipperpin---2.1.9999 
 Subsumes           Beagle---0.9.52    LisaST---0.9       Geo-III---2018C    
 
-Class              GKC---0.8          
-Subsumes           LisaST---0.9       SNARK---20120808r022 Otter---3.3        
-                   Duper---1.0        Equinox---6.0.1a   
-
 Class              cvc5---1.4.2       
 Subsumes           Equinox---6.0.1a   Darwin---1.4.5     nanoCoP---2.0      
                    SATCoP---0.1       
+
+Class              SNARK---20120808r022 
+Subsumes           hopCoP---0.1       SuperZenon---0.0.1 
 
 Class              Princess---230619  
 Subsumes           nanoCoP---2.0      SATCoP---0.1       
@@ -70,34 +75,33 @@ Class              ePrincess---1.0
 Subsumes           ZenonModulo---0.5.0 
 
 Class              Leo-III---1.8.0    
-Subsumes           LEO-II---2.3.1     Otter---3.3        SATCoP---0.1       
+Subsumes           LisaST---0.9       Otter---3.3        Geo-III---2018C    
+                   Duper---1.0        SATCoP---0.1       
+
+Class              LEO-II---2.3.7     
+Subsumes           LisaST---0.9       Otter---3.3        Geo-III---2018C    
+                   Duper---1.0        
 
 Class              Beagle---0.9.52    
 Subsumes           Duper---1.0        Darwin---1.4.5     nanoCoP---2.0      
 
-Class              SNARK---20120808r022 
-Subsumes           hopCoP---0.1       SuperZenon---0.0.1 
-
 Class              Equinox---6.0.1a   
 Subsumes           hopCoP---0.1       G4Plus---1.5.2     
 
-Class              LEO-II---2.3.1     
-Subsumes           LisaST---0.9       Geo-III---2018C    Duper---1.0        
+Class              LisaST---0.9       
+Subsumes           Darwin---1.4.5     nanoCoP---2.0      
 
 Class              Otter---3.3        
 Subsumes           ConnectPP---0.7.2  
-
-Class              SATCoP---0.1       
-Subsumes           hopCoP---0.1       
-
-Class              LisaST---0.9       
-Subsumes           Darwin---1.4.5     nanoCoP---2.0      
 
 Class              Geo-III---2018C    
 Subsumes           CSE---1.7          RPx---1.0          SuperZenon---0.0.1 
 
 Class              Duper---1.0        
 Subsumes           lazyCoP---0.1      
+
+Class              SATCoP---0.1       
+Subsumes           hopCoP---0.1       
 
 Class              Darwin---1.4.5     
 Subsumes           CSE---1.7          
@@ -147,11 +151,12 @@ SOTA contributors      solved   160 = 0.92 SPC 0.92 attempted
 SOTA contributors all  solved    47 = 0.27 SPC 0.29 SOTA  113 =  1.00 SSR
 Enigma---0.5.1       C solved   136 = 0.78 SPC 0.85 SOTA   89 =  0.79 SSR
 Twee---2.7           C solved   135 = 0.78 SPC 0.84 SOTA   88 =  0.78 SSR
+GKC---2.0.0          C solved   128 = 0.74 SPC 0.80 SOTA   81 =  0.72 SSR
 Vampire---5.1.1      C solved   124 = 0.71 SPC 0.78 SOTA   77 =  0.68 SSR
-E---3.5.13           C solved   120 = 0.69 SPC 0.75 SOTA   73 =  0.65 SSR
+E-SAT---3.5.14         solved   122 = 0.70 SPC 0.76 SOTA   75 =  0.66 SSR
 Bliksem---1.12       C solved   119 = 0.68 SPC 0.74 SOTA   72 =  0.64 SSR
+E---3.5.14           C solved   119 = 0.68 SPC 0.74 SOTA   72 =  0.64 SSR
 CSI_E---1.1            solved   118 = 0.68 SPC 0.74 SOTA   71 =  0.63 SSR
-E-SAT---3.5.13         solved   118 = 0.68 SPC 0.74 SOTA   71 =  0.63 SSR
 FindProof---0.1      C solved   114 = 0.66 SPC 0.71 SOTA   67 =  0.59 SSR
 Prover9---2026-6A    C solved   105 = 0.60 SPC 0.66 SOTA   58 =  0.51 SSR
 Etableau---0.67      C solved   101 = 0.58 SPC 0.63 SOTA   54 =  0.48 SSR
@@ -162,11 +167,10 @@ SPASS---3.9          C solved    73 = 0.42 SPC 0.46 SOTA   26 =  0.23 SSR
 Vampire-SAT---5.1.1    solved    70 = 0.40 SPC 0.44 SOTA   26 =  0.23 SSR
 Metis---2.4            solved    60 = 0.34 SPC 0.38 SOTA   24 =  0.21 SSR
 cvc5---1.4.2           solved    40 = 0.23 SPC 0.25 SOTA   17 =  0.15 SSR
+LEO-II---2.3.7         solved    60 = 0.34 SPC 0.38 SOTA   16 =  0.14 SSR
 Zipperpin---2.1.9999   solved    60 = 0.34 SPC 0.38 SOTA   16 =  0.14 SSR
-GKC---0.8              solved    56 = 0.32 SPC 0.35 SOTA   16 =  0.14 SSR
 Z3---4.15.1            solved    25 = 0.14 SPC 0.16 SOTA   13 =  0.12 SSR
 Beagle---0.9.52        solved    52 = 0.30 SPC 0.33 SOTA   12 =  0.11 SSR
-LEO-II---2.3.1         solved    55 = 0.32 SPC 0.34 SOTA   11 =  0.10 SSR
 ePrincess---1.0        solved    24 = 0.14 SPC 0.15 SOTA   11 =  0.10 SSR
 Princess---230619      solved    25 = 0.14 SPC 0.16 SOTA   10 =  0.09 SSR
 LisaST---0.9           solved    40 = 0.23 SPC 0.25 SOTA    9 =  0.08 SSR

@@ -2,12 +2,15 @@
 Class              Vampire---5.1.1    
 Subsumes           Enigma---0.5.1     ZenonModulo---0.5.0 
 
+Class              GKC---2.0.0        
+Subsumes           E---3.5.14         Drodi---4.1.1      ZenonModulo---0.5.0 
+
 Class              CSI_E---1.1        
 Subsumes           FMB4J---0.1        
 
 Class              cvc5---1.4.2       
-Subsumes           Leo-III---1.8.0    Princess---230619  SNARK---20120808r022 
-                   Metis---2.4        nanoCoP---2.0      ConnectPP---0.7.2  
+Subsumes           LEO-II---2.3.7     Leo-III---1.8.0    Princess---230619  
+                   SNARK---20120808r022 nanoCoP---2.0      ConnectPP---0.7.2  
                    Paradox---4.0      
 
 Class              Z3---4.15.1        
@@ -15,13 +18,9 @@ Subsumes           Equinox---6.0.1a   Zipperpin---2.1.9999 Leo-III---1.8.0
                    Darwin---1.4.5     ConnectPP---0.7.2  
 
 Class              iProver---3.9.4    
-Subsumes           Leo-III---1.8.0    Princess---230619  SNARK---20120808r022 
-                   Metis---2.4        nanoCoP---2.0      ConnectPP---0.7.2  
+Subsumes           LEO-II---2.3.7     Leo-III---1.8.0    Princess---230619  
+                   SNARK---20120808r022 nanoCoP---2.0      ConnectPP---0.7.2  
                    Paradox---4.0      
-
-Class              Drodi---4.1.1      
-Subsumes           Zipperpin---2.1.9999 GKC---0.8          Leo-III---1.8.0    
-                   Darwin---1.4.5     DarwinFM---1.4.5   
 
 Class              FindProof---0.1    
 Subsumes           nanoCoP---2.0      PyRes---1.5        leanCoP---2.2      
@@ -31,14 +30,15 @@ Subsumes           FMB4J---0.1
 
 ---- Subsumed classes for unbiased problems ----
 Class              Enigma---0.5.1     
-Subsumes           E---3.5.13         Etableau---0.67    Leo-III---1.8.0    
+Subsumes           E---3.5.14         Etableau---0.67    Leo-III---1.8.0    
                    Darwin---1.4.5     
+
+Class              Drodi---4.1.1      
+Subsumes           Zipperpin---2.1.9999 Leo-III---1.8.0    Darwin---1.4.5     
+                   DarwinFM---1.4.5   
 
 Class              Equinox---6.0.1a   
 Subsumes           Paradox---4.0      DarwinFM---1.4.5   
-
-Class              GKC---0.8          
-Subsumes           FMB4J---0.1        
 
 Class              ConnectPP---0.7.2  
 Subsumes           RPx---1.0          DarwinFM---1.4.5   
@@ -46,12 +46,12 @@ Subsumes           RPx---1.0          DarwinFM---1.4.5
 Class              ZenonModulo---0.5.0 
 Subsumes           FMB4J---0.1        
 
-Class              E---3.5.13         
+Class              E---3.5.14         
 Subsumes           Zipperpin---2.1.9999 
 
 Class              Etableau---0.67    
-Subsumes           Princess---230619  SNARK---20120808r022 Beagle---0.9.52    
-                   Metis---2.4        nanoCoP---2.0      
+Subsumes           LEO-II---2.3.7     Princess---230619  SNARK---20120808r022 
+                   nanoCoP---2.0      
 
 Class              Leo-III---1.8.0    
 Subsumes           Beagle---0.9.52    SPASS-SCL---0.1    
@@ -67,11 +67,14 @@ Class              DarwinFM---1.4.5
 Subsumes           SPASS-SCL---0.1    
 
 Class              Zipperpin---2.1.9999 
-Subsumes           Princess---230619  SNARK---20120808r022 Beagle---0.9.52    
-                   Metis---2.4        nanoCoP---2.0      CSE---1.7          
+Subsumes           LEO-II---2.3.7     Princess---230619  SNARK---20120808r022 
+                   nanoCoP---2.0      CSE---1.7          
 
 Class              SPASS-SCL---0.1    
 Subsumes           FMB4J---0.1        
+
+Class              LEO-II---2.3.7     
+Subsumes           Beagle---0.9.52    Metis---2.4        
 
 Class              Princess---230619  
 Subsumes           ePrincess---1.0    leanCoP---2.2      
@@ -80,20 +83,23 @@ Class              SNARK---20120808r022
 Subsumes           LisaST---0.9       Bliksem---1.12     Zenon---0.7.1      
                    RPx---1.0          
 
-Class              Beagle---0.9.52    LEO-II---2.3.1     SPASS---3.9        
-Subsumes           Otter---3.3        Prover9---2026-6A  Zenon---0.7.1      
-
-Class              Metis---2.4        
-Subsumes           Prover9---2026-6A  LisaST---0.9       PyRes---1.5        
-
 Class              nanoCoP---2.0      
 Subsumes           RPx---1.0          
 
 Class              CSE---1.7          
 Subsumes           FMB4J---0.1        
 
+Class              Beagle---0.9.52    SPASS---3.9        
+Subsumes           Otter---3.3        Prover9---2026-6A  Zenon---0.7.1      
+
 Class              ePrincess---1.0    
 Subsumes           Zenon---0.7.1      RPx---1.0          
+
+Class              Metis---2.4        
+Subsumes           Prover9---2026-6A  LisaST---0.9       PyRes---1.5        
+
+Class              leanCoP---2.2      
+Subsumes           RPx---1.0          
 
 Class              Otter---3.3        
 Subsumes           Bliksem---1.12     Duper---1.0        
@@ -107,8 +113,8 @@ Subsumes           FMB4J---0.1
 Class              PyRes---1.5        
 Subsumes           Duper---1.0        
 
-Class              leanCoP---2.2      
-Subsumes           RPx---1.0          
+Class              Zenon---0.7.1      
+Subsumes           SuperZenon---0.0.1 
 
 Class              Bliksem---1.12     
 Subsumes           FMB4J---0.1        
@@ -116,14 +122,11 @@ Subsumes           FMB4J---0.1
 Class              Geo-III---2018C    
 Subsumes           Duper---1.0        
 
-Class              Zenon---0.7.1      
-Subsumes           SuperZenon---0.0.1 
+Class              SuperZenon---0.0.1 
+Subsumes           FMB4J---0.1        
 
 Class              Duper---1.0        
 Subsumes           RPx---1.0          
-
-Class              SuperZenon---0.0.1 
-Subsumes           FMB4J---0.1        
 
 Class              RPx---1.0          
 Subsumes           FMB4J---0.1        
@@ -139,28 +142,28 @@ SOTA contributors   attempted   111 = 1.00 SPC
 SOTA contributors      solved    80 = 0.72 SPC 0.72 attempted
 SOTA contributors all  solved    42 = 0.38 SPC 0.53 SOTA   38 =  1.00 SSR
 Vampire---5.1.1      C solved    73 = 0.66 SPC 0.91 SOTA   31 =  0.82 SSR
+GKC---2.0.0          C solved    69 = 0.62 SPC 0.86 SOTA   27 =  0.71 SSR
 Vampire-SAT---5.1.1    solved    69 = 0.62 SPC 0.86 SOTA   27 =  0.71 SSR
 Enigma---0.5.1         solved    67 = 0.60 SPC 0.84 SOTA   25 =  0.66 SSR
 CSI_E---1.1          C solved    66 = 0.59 SPC 0.82 SOTA   24 =  0.63 SSR
-E---3.5.13             solved    62 = 0.56 SPC 0.78 SOTA   20 =  0.53 SSR
-E-SAT---3.5.13         solved    62 = 0.56 SPC 0.78 SOTA   20 =  0.53 SSR
+E---3.5.14             solved    62 = 0.56 SPC 0.78 SOTA   20 =  0.53 SSR
+E-SAT---3.5.14         solved    62 = 0.56 SPC 0.78 SOTA   20 =  0.53 SSR
 Etableau---0.67        solved    61 = 0.55 SPC 0.76 SOTA   19 =  0.50 SSR
 Z3---4.15.1          C solved    60 = 0.54 SPC 0.75 SOTA   18 =  0.47 SSR
 cvc5---1.4.2         C solved    60 = 0.54 SPC 0.75 SOTA   18 =  0.47 SSR
 iProver---3.9.4      C solved    59 = 0.53 SPC 0.74 SOTA   17 =  0.45 SSR
 Equinox---6.0.1a       solved    58 = 0.52 SPC 0.72 SOTA   17 =  0.45 SSR
-Drodi---4.1.1        C solved    58 = 0.52 SPC 0.72 SOTA   16 =  0.42 SSR
+Drodi---4.1.1          solved    58 = 0.52 SPC 0.72 SOTA   16 =  0.42 SSR
 Darwin---1.4.5         solved    51 = 0.46 SPC 0.64 SOTA   14 =  0.37 SSR
 Zipperpin---2.1.9999   solved    55 = 0.50 SPC 0.69 SOTA   13 =  0.34 SSR
-GKC---0.8              solved    53 = 0.48 SPC 0.66 SOTA   13 =  0.34 SSR
 ConnectPP---0.7.2      solved    48 = 0.43 SPC 0.60 SOTA   13 =  0.34 SSR
+LEO-II---2.3.7         solved    53 = 0.48 SPC 0.66 SOTA   12 =  0.32 SSR
 Leo-III---1.8.0        solved    53 = 0.48 SPC 0.66 SOTA   12 =  0.32 SSR
 Princess---230619      solved    53 = 0.48 SPC 0.66 SOTA   12 =  0.32 SSR
 ePrincess---1.0        solved    52 = 0.47 SPC 0.65 SOTA   12 =  0.32 SSR
 FindProof---0.1      C solved    53 = 0.48 SPC 0.66 SOTA   11 =  0.29 SSR
 SNARK---20120808r022   solved    53 = 0.48 SPC 0.66 SOTA   11 =  0.29 SSR
 Beagle---0.9.52        solved    52 = 0.47 SPC 0.65 SOTA   11 =  0.29 SSR
-LEO-II---2.3.1         solved    52 = 0.47 SPC 0.65 SOTA   11 =  0.29 SSR
 Metis---2.4            solved    52 = 0.47 SPC 0.65 SOTA   11 =  0.29 SSR
 SPASS---3.9            solved    52 = 0.47 SPC 0.65 SOTA   11 =  0.29 SSR
 Otter---3.3            solved    51 = 0.46 SPC 0.64 SOTA   10 =  0.26 SSR

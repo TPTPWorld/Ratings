@@ -15,7 +15,7 @@ Class              Paradox---4.0
 Subsumes           DarwinFM---1.4.5   
 
 Class              iProver-SAT---3.9.4 
-Subsumes           cvc5-SAT---1.4.2   DarwinFM---1.4.5   E-SAT---3.5.13     
+Subsumes           cvc5-SAT---1.4.2   DarwinFM---1.4.5   E-SAT---3.5.14     
                    Etableau---0.67    
 
 Class              Mace4---2026-6A    
@@ -34,7 +34,7 @@ Class              DarwinFM---1.4.5
 Subsumes           Geo-III---2018C    Z3---4.15.1        Equinox---6.0.1a   
                    nanoCoP---2.0      
 
-Class              E-SAT---3.5.13     
+Class              E-SAT---3.5.14     
 Subsumes           Bliksem---1.12     Princess---230619  
 
 Class              Etableau---0.67    
@@ -73,7 +73,7 @@ Subsumes           Princess---230619
 Class              SPASS-SCL---0.1    
 Subsumes           Bliksem---1.12     
 
-Class              Bliksem---1.12     LEO-II---2.3.1     RPx---1.0          
+Class              Bliksem---1.12     LEO-II---2.3.7     RPx---1.0          
 Subsumes           CSE---1.7          
 
 Class              Princess---230619  
@@ -81,7 +81,7 @@ Subsumes           CSE---1.7
 
 Class              CSE---1.7          CSI_E---1.1        Drodi---4.1.1      
                    Duper---1.0        ePrincess---1.0    FindProof---0.1    
-                   G4Plus---1.5.2     GKC---0.8          Infinox---1.0      
+                   G4Plus---1.5.2     GKC---2.0.0        Infinox---1.0      
                    iProverMo---2.5-0.1 lazyCoP---0.1      Leo-III---1.8.0    
                    LisaST---0.9       Otter---3.3        Prover9---2026-6A  
                    SNARK---20120808r022 SuperZenon---0.0.1 Zenon---0.7.1      
@@ -109,8 +109,8 @@ Z3---4.15.1            solved    36 = 0.28 SPC 0.41 SOTA   23 =  0.31 SSR
 Equinox---6.0.1a       solved    33 = 0.25 SPC 0.38 SOTA   19 =  0.26 SSR
 nanoCoP---2.0          solved    19 = 0.15 SPC 0.22 SOTA   19 =  0.26 SSR
 Enigma---0.5.1         solved    32 = 0.25 SPC 0.36 SOTA   18 =  0.24 SSR
-E---3.5.13             solved    30 = 0.23 SPC 0.34 SOTA   16 =  0.22 SSR
-E-SAT---3.5.13         solved    30 = 0.23 SPC 0.34 SOTA   16 =  0.22 SSR
+E---3.5.14             solved    30 = 0.23 SPC 0.34 SOTA   16 =  0.22 SSR
+E-SAT---3.5.14         solved    30 = 0.23 SPC 0.34 SOTA   16 =  0.22 SSR
 Darwin---1.4.5         solved    26 = 0.20 SPC 0.30 SOTA   16 =  0.22 SSR
 Etableau---0.67        solved    28 = 0.22 SPC 0.32 SOTA   15 =  0.20 SSR
 Metis---2.4            solved    26 = 0.20 SPC 0.30 SOTA   14 =  0.19 SSR
@@ -122,7 +122,7 @@ Beagle---0.9.52      C solved    15 = 0.12 SPC 0.17 SOTA    1 =  0.01 SSR
 SPASS-SCL---0.1        solved     5 = 0.04 SPC 0.06 SOTA    1 =  0.01 SSR
 Princess---230619      solved     1 = 0.01 SPC 0.01 SOTA    1 =  0.01 SSR
 Bliksem---1.12         solved     1 = 0.01 SPC 0.01 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved     1 = 0.01 SPC 0.01 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     1 = 0.01 SPC 0.01 SOTA    0 =  0.00 SSR
 RPx---1.0              solved     1 = 0.01 SPC 0.01 SOTA    0 =  0.00 SSR
 CSE---1.7              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 CSI_E---1.1            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -130,7 +130,7 @@ Drodi---4.1.1          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Duper---1.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 G4Plus---1.5.2         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Leo-III---1.8.0        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LisaST---0.9           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

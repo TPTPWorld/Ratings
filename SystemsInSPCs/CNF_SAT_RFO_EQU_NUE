@@ -13,11 +13,11 @@ Subsumes           Mace4---2026-6A    Geo-III---2018C    FMB4J---0.1
 Class              cvc5-SAT---1.4.2   
 Subsumes           Twee---2.7         
 
+Class              E-SAT---3.5.14     
+Subsumes           Metis---2.4        
+
 Class              Etableau---0.67    
 Subsumes           Isabelle---2016    
-
-Class              E-SAT---3.5.13     
-Subsumes           Metis---2.4        
 
 Class              Equinox---6.0.1a   
 Subsumes           Bliksem---1.12     
@@ -59,12 +59,12 @@ Subsumes           ConnectPP---0.7.2  Bliksem---1.12
 Class              ConnectPP---0.7.2  
 Subsumes           Isabelle---2016    
 
-Class              Bliksem---1.12     LEO-II---2.3.1     RPx---1.0          
+Class              Bliksem---1.12     LEO-II---2.3.7     RPx---1.0          
 Subsumes           Isabelle---2016    
 
 Class              Isabelle---2016    Isabelle-HOT---2016 CSE---1.7          
                    CSI_E---1.1        Drodi---4.1.1      FindProof---0.1    
-                   GKC---0.8          hopCoP---0.1       Infinox---1.0      
+                   GKC---2.0.0        hopCoP---0.1       Infinox---1.0      
                    iProverMo---2.5-0.1 lazyCoP---0.1      Leo-III---1.8.0    
                    LisaST---0.9       Otter---3.3        Prover9---2026-6A  
                    SATCoP---0.1       SNARK---20120808r022 SPASS-SCL---0.1    
@@ -84,9 +84,9 @@ DarwinFM---1.4.5       solved   244 = 0.47 SPC 0.66 SOTA  128 =  0.51 SSR
 Vampire---5.1.1        solved   233 = 0.45 SPC 0.63 SOTA  118 =  0.47 SSR
 cvc5-SAT---1.4.2     C solved   218 = 0.42 SPC 0.59 SOTA  102 =  0.40 SSR
 cvc5---1.4.2           solved   197 = 0.38 SPC 0.53 SOTA   92 =  0.36 SSR
-E---3.5.13             solved   206 = 0.40 SPC 0.56 SOTA   90 =  0.36 SSR
+E-SAT---3.5.14       C solved   206 = 0.40 SPC 0.56 SOTA   90 =  0.36 SSR
 Etableau---0.67      C solved   206 = 0.40 SPC 0.56 SOTA   90 =  0.36 SSR
-E-SAT---3.5.13       C solved   205 = 0.40 SPC 0.56 SOTA   89 =  0.35 SSR
+E---3.5.14             solved   205 = 0.40 SPC 0.56 SOTA   89 =  0.35 SSR
 SPASS---3.9            solved   199 = 0.38 SPC 0.54 SOTA   88 =  0.35 SSR
 Beagle---0.9.52        solved   178 = 0.34 SPC 0.48 SOTA   77 =  0.30 SSR
 Mace4---2026-6A        solved   144 = 0.28 SPC 0.39 SOTA   75 =  0.30 SSR
@@ -100,13 +100,13 @@ Metis---2.4            solved   114 = 0.22 SPC 0.31 SOTA   13 =  0.05 SSR
 Darwin---1.4.5         solved    67 = 0.13 SPC 0.18 SOTA   10 =  0.04 SSR
 PyRes---1.5            solved    46 = 0.09 SPC 0.12 SOTA    3 =  0.01 SSR
 Bliksem---1.12         solved     4 = 0.01 SPC 0.01 SOTA    2 =  0.01 SSR
-LEO-II---2.3.1         solved     4 = 0.01 SPC 0.01 SOTA    2 =  0.01 SSR
+LEO-II---2.3.7         solved     4 = 0.01 SPC 0.01 SOTA    2 =  0.01 SSR
 RPx---1.0              solved     4 = 0.01 SPC 0.01 SOTA    2 =  0.01 SSR
 CSE---1.7              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 CSI_E---1.1            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Drodi---4.1.1          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle---2016        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle-HOT---2016    solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

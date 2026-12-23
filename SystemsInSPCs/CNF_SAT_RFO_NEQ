@@ -12,7 +12,7 @@ Subsumes           Geo-III---2018C    Twee---2.7         Z3---4.15.1
 
 Class              iProver-SAT---3.9.4 
 Subsumes           Mace4---2026-6A    Darwin---1.4.5     Geo-III---2018C    
-                   E-SAT---3.5.13     Equinox---6.0.1a   Twee---2.7         
+                   E-SAT---3.5.14     Equinox---6.0.1a   Twee---2.7         
                    SPASS---3.9        Z3---4.15.1        SPASS-SCL---0.1    
 
 Class              Nitpick---2016     
@@ -21,7 +21,7 @@ Subsumes           DarwinFM---1.4.5
 Class              Darwin---1.4.5     
 Subsumes           Bliksem---1.12     PyRes---1.5        
 
-Class              E-SAT---3.5.13     
+Class              E-SAT---3.5.14     
 Subsumes           Beagle---0.9.52    Etableau---0.67    Metis---2.4        
                    Bliksem---1.12     PyRes---1.5        
 
@@ -76,8 +76,8 @@ Subsumes           Isabelle---2016
 
 Class              Isabelle---2016    Isabelle-HOT---2016 CSE---1.7          
                    CSI_E---1.1        Drodi---4.1.1      FindProof---0.1    
-                   GKC---0.8          hopCoP---0.1       Infinox---1.0      
-                   iProverMo---2.5-0.1 lazyCoP---0.1      LEO-II---2.3.1     
+                   GKC---2.0.0        hopCoP---0.1       Infinox---1.0      
+                   iProverMo---2.5-0.1 lazyCoP---0.1      LEO-II---2.3.7     
                    Leo-III---1.8.0    LisaST---0.9       Otter---3.3        
                    Prover9---2026-6A  SATCoP---0.1       SNARK---20120808r022 
                    ZenonModulo---0.5.0 Zipperpin---2.1.9999 
@@ -93,8 +93,8 @@ Vampire-SAT---5.1.1  C solved   279 = 0.99 SPC 1.00 SOTA    9 =  1.00 SSR
 Vampire---5.1.1        solved   189 = 0.67 SPC 0.68 SOTA    8 =  0.89 SSR
 FMB4J---0.1            solved   251 = 0.89 SPC 0.90 SOTA    5 =  0.56 SSR
 iProver-SAT---3.9.4    solved   251 = 0.89 SPC 0.90 SOTA    3 =  0.33 SSR
-E---3.5.13             solved   182 = 0.65 SPC 0.65 SOTA    3 =  0.33 SSR
-E-SAT---3.5.13         solved   182 = 0.65 SPC 0.65 SOTA    3 =  0.33 SSR
+E-SAT---3.5.14         solved   183 = 0.65 SPC 0.66 SOTA    3 =  0.33 SSR
+E---3.5.14             solved   182 = 0.65 SPC 0.65 SOTA    3 =  0.33 SSR
 Etableau---0.67        solved   110 = 0.39 SPC 0.39 SOTA    3 =  0.33 SSR
 Darwin---1.4.5         solved   189 = 0.67 SPC 0.68 SOTA    2 =  0.22 SSR
 Beagle---0.9.52        solved   111 = 0.39 SPC 0.40 SOTA    2 =  0.22 SSR
@@ -119,11 +119,11 @@ CSE---1.7              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 CSI_E---1.1            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Drodi---4.1.1          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle---2016        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle-HOT---2016    solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Leo-III---1.8.0        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LisaST---0.9           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Otter---3.3            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

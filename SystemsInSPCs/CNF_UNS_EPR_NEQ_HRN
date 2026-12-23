@@ -1,25 +1,29 @@
 ---- Top classes for unbiased problems ----
 Class              Vampire---5.1.1    
-Subsumes           E---3.5.13         Darwin---1.4.5     GKC---0.8          
-                   GrAnDe---1.1       
+Subsumes           E---3.5.14         Etableau---0.67    Darwin---1.4.5     
+                   GKC---2.0.0        GrAnDe---1.1       
 
 Class              VampireZ3---1.0    
-Subsumes           iProver---3.9.4    SNARK---20120808r022 DCTP---1.31        
+Subsumes           GKC---2.0.0        SNARK---20120808r022 
 
 Class              Paradox---4.0      
 Subsumes           Refute---2015      
 
 ---- Subsumed classes for unbiased problems ----
-Class              E---3.5.13         
-Subsumes           Etableau---0.67    iProver---3.9.4    Zipperpin---2.1.9999 
-                   CSI_E---1.1        
+Class              E---3.5.14         
+Subsumes           Zipperpin---2.1.9999 CSI_E---1.1        CSE---1.7          
+                   RPx---1.0          
+
+Class              Etableau---0.67    
+Subsumes           Ayane---1.1        Beagle---0.9.52    LEO-II---2.3.7     
+                   RPx---1.0          
 
 Class              Darwin---1.4.5     
 Subsumes           Zipperpin---2.1.9999 iProver-Eq---0.85  DCTP---1.31        
                    DarwinFM---1.4.5   FindProof---0.1    
 
-Class              GKC---0.8          
-Subsumes           iProver---3.9.4    
+Class              GKC---2.0.0        
+Subsumes           iProver---3.9.4    DCTP---1.31        
 
 Class              SNARK---20120808r022 
 Subsumes           iProver-Eq---0.85  Drodi---4.1.1      DarwinFM---1.4.5   
@@ -27,9 +31,6 @@ Subsumes           iProver-Eq---0.85  Drodi---4.1.1      DarwinFM---1.4.5
 
 Class              GrAnDe---1.1       
 Subsumes           Refute---2015      
-
-Class              Etableau---0.67    
-Subsumes           Ayane---1.1        Beagle---0.9.52    RPx---1.0          
 
 Class              iProver---3.9.4    
 Subsumes           iProver-Eq---0.85  Drodi---4.1.1      DarwinFM---1.4.5   
@@ -43,6 +44,9 @@ Subsumes           SPASS---3.9
 
 Class              CSI_E---1.1        
 Subsumes           Moca---0.1         
+
+Class              RPx---1.0          
+Subsumes           Alt-Ergo---0.95.1  
 
 Class              iProver-Eq---0.85  Prover9---2026-6A  
 Subsumes           Isabelle-HOT---2016 Bliksem---1.12     Z3---4.15.1        
@@ -62,9 +66,6 @@ Subsumes           CARINE---0.734     ZenonModulo---0.5.0 LeanTaP---2.3
 
 Class              CSE---1.7          
 Subsumes           Refute---2015      
-
-Class              RPx---1.0          
-Subsumes           Alt-Ergo---0.95.1  
 
 Class              Isabelle---2016    
 Subsumes           Isabelle-HOT---2016 SPASS---3.9        SPASS-SCL---0.1    
@@ -103,9 +104,10 @@ Subsumes           Equinox---6.0.1a   Beagle---0.9.52    S-SETHEO---0.0
 
 Class              cvc5---1.4.2       
 Subsumes           Beagle---0.9.52    S-SETHEO---0.0     SETHEO---3.3       
+                   LEO-II---2.3.7     
 
 Class              LisaST---0.9       PyRes---1.5        
-Subsumes           Geo-III---2018C    Twee---2.7         
+Subsumes           Geo-III---2018C    Twee---2.7         LEO-II---2.3.7     
 
 Class              Otter---3.3        
 Subsumes           Geo-III---2018C    CARINE---0.734     
@@ -125,11 +127,14 @@ Subsumes           ZenonModulo---0.5.0 LeanTaP---2.3      Moca---0.1
 Class              SETHEO---3.3       hopCoP---0.1       
 Subsumes           ConnectPP---0.7.2  
 
+Class              LEO-II---2.3.7     
+Subsumes           Refute---2015      
+
 Class              PEPR---0.0ps       
 Subsumes           Refute---2015      
 
 Class              Twee---2.7         
-Subsumes           SATCoP---0.1       LEO-II---2.3.1     ZenonModulo---0.5.0 
+Subsumes           SATCoP---0.1       ZenonModulo---0.5.0 
 
 Class              CARINE---0.734     
 Subsumes           Refute---2015      
@@ -139,9 +144,6 @@ Subsumes           LeanTaP---2.3      Moca---0.1         Alt-Ergo---0.95.1
 
 Class              SATCoP---0.1       
 Subsumes           ConnectPP---0.7.2  
-
-Class              LEO-II---2.3.1     
-Subsumes           Refute---2015      
 
 Class              ZenonModulo---0.5.0 
 Subsumes           Alt-Ergo---0.95.1  
@@ -169,12 +171,12 @@ SOTA contributors   attempted   253 = 1.00 SPC
 SOTA contributors      solved   244 = 0.96 SPC 0.96 attempted
 SOTA contributors all  solved   222 = 0.88 SPC 0.91 SOTA   22 =  1.00 SSR
 Vampire---5.1.1      C solved   242 = 0.96 SPC 0.99 SOTA   20 =  0.91 SSR
-E---3.5.13             solved   238 = 0.94 SPC 0.98 SOTA   17 =  0.77 SSR
-E-SAT---3.5.13         solved   238 = 0.94 SPC 0.98 SOTA   17 =  0.77 SSR
+E---3.5.14             solved   237 = 0.94 SPC 0.97 SOTA   16 =  0.73 SSR
+E-SAT---3.5.14         solved   237 = 0.94 SPC 0.97 SOTA   16 =  0.73 SSR
 Etableau---0.67        solved   235 = 0.93 SPC 0.96 SOTA   16 =  0.73 SSR
 VampireZ3---1.0      C solved   235 = 0.93 SPC 0.96 SOTA   13 =  0.59 SSR
-GKC---0.8              solved   234 = 0.92 SPC 0.96 SOTA   13 =  0.59 SSR
 Darwin---1.4.5         solved   234 = 0.92 SPC 0.96 SOTA   12 =  0.55 SSR
+GKC---2.0.0            solved   234 = 0.92 SPC 0.96 SOTA   12 =  0.55 SSR
 SNARK---20120808r022   solved   233 = 0.92 SPC 0.95 SOTA   12 =  0.55 SSR
 iProver---3.9.4        solved   233 = 0.92 SPC 0.95 SOTA   12 =  0.55 SSR
 CSI_E---1.1            solved   230 = 0.91 SPC 0.94 SOTA   12 =  0.55 SSR
@@ -214,7 +216,7 @@ GrAnDe---1.1           solved    24 = 0.09 SPC 0.10 SOTA    8 =  0.36 SSR
 FindProof---0.1        solved   228 = 0.90 SPC 0.93 SOTA    7 =  0.32 SSR
 Ayane---1.1            solved   225 = 0.89 SPC 0.92 SOTA    7 =  0.32 SSR
 Geo-III---2018C        solved   224 = 0.89 SPC 0.92 SOTA    7 =  0.32 SSR
-LEO-II---2.3.1         solved   218 = 0.86 SPC 0.89 SOTA    7 =  0.32 SSR
+LEO-II---2.3.7         solved   219 = 0.87 SPC 0.90 SOTA    7 =  0.32 SSR
 CARINE---0.734         solved   220 = 0.87 SPC 0.90 SOTA    6 =  0.27 SSR
 ZenonModulo---0.5.0    solved   162 = 0.64 SPC 0.66 SOTA    6 =  0.27 SSR
 LeanTaP---2.3          solved    19 = 0.08 SPC 0.08 SOTA    6 =  0.27 SSR

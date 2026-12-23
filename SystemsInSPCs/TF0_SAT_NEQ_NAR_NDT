@@ -1,10 +1,10 @@
 ---- Top classes for unbiased problems ----
 Class              cvc5-SAT---1.4.2   iProver-SAT---3.9.4 Vampire-SAT---5.1.1 
                    Z3---4.15.1        
-Subsumes           E-SAT---3.5.13     
+Subsumes           E-SAT---3.5.14     
 
 ---- Subsumed classes for unbiased problems ----
-Class              E-SAT---3.5.13     
+Class              E-SAT---3.5.14     
 Subsumes           Beagle---0.9.52    FEST---2.0.1       
 
 Class              Beagle---0.9.52    
@@ -30,8 +30,8 @@ Z3---4.15.1          c solved     9 = 0.90 SPC 1.00 SOTA    0 =  0.00 SSR
 cvc5---1.4.2           solved     9 = 0.90 SPC 1.00 SOTA    0 =  0.00 SSR
 cvc5-SAT---1.4.2     C solved     9 = 0.90 SPC 1.00 SOTA    0 =  0.00 SSR
 iProver-SAT---3.9.4  R solved     9 = 0.90 SPC 1.00 SOTA    0 =  0.00 SSR
-E---3.5.13             solved     8 = 0.80 SPC 0.89 SOTA    0 =  0.00 SSR
-E-SAT---3.5.13         solved     8 = 0.80 SPC 0.89 SOTA    0 =  0.00 SSR
+E---3.5.14             solved     8 = 0.80 SPC 0.89 SOTA    0 =  0.00 SSR
+E-SAT---3.5.14         solved     8 = 0.80 SPC 0.89 SOTA    0 =  0.00 SSR
 Beagle---0.9.52        solved     6 = 0.60 SPC 0.67 SOTA    0 =  0.00 SSR
 FEST---2.0.1           solved     6 = 0.60 SPC 0.67 SOTA    0 =  0.00 SSR
 Duper---1.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -80,7 +80,7 @@ Faust---1.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Fiesta---2             solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 G4Plus---1.5.2         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Gandalf---c-2.6        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Geo-III---2018C        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 GrAnDe---1.1           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -91,7 +91,7 @@ Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle---2016        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle-HOT---2016    solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 KSP---0.1.7            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LINUS---1.0.1          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Lash---1.13            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LeanTaP---2.3          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

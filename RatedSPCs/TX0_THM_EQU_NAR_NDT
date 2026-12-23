@@ -51,7 +51,7 @@ ITP255_3         D: 6 ED: 5 S: 0 F: 5 SC: 2 SCS: 0 SCF: 2 NSC: 1 Rating: 1.00
 ITP256_3         D: 6 ED: 5 S: 5 F: 0 SC: 2 SCS: 2 SCF: 0 NSC: 1 Rating: 0.00
 ITP257_3         D: 6 ED: 5 S: 3 F: 2 SC: 2 SCS: 2 SCF: 0 NSC: 1 Rating: 0.33
 ITP258_3         D: 6 ED: 5 S: 0 F: 5 SC: 2 SCS: 0 SCF: 2 NSC: 1 Rating: 1.00
-ITP259_3         D: 6 ED: 5 S: 2 F: 3 SC: 2 SCS: 1 SCF: 1 NSC: 1 Rating: 0.67
+ITP259_3         D: 6 ED: 5 S: 1 F: 4 SC: 2 SCS: 1 SCF: 1 NSC: 1 Rating: 0.67
 ITP260_3         D: 6 ED: 5 S: 0 F: 5 SC: 2 SCS: 0 SCF: 2 NSC: 1 Rating: 1.00
 ITP261_3         D: 6 ED: 5 S: 0 F: 5 SC: 2 SCS: 0 SCF: 2 NSC: 1 Rating: 1.00
 ITP262_3         D: 6 ED: 5 S: 4 F: 1 SC: 2 SCS: 2 SCF: 0 NSC: 1 Rating: 0.33
@@ -68,7 +68,7 @@ ITP272_3         D: 6 ED: 5 S: 3 F: 2 SC: 2 SCS: 2 SCF: 0 NSC: 1 Rating: 0.33
 ITP273_3         D: 6 ED: 5 S: 0 F: 5 SC: 2 SCS: 0 SCF: 2 NSC: 1 Rating: 1.00
 ITP274_3         D: 6 ED: 5 S: 0 F: 5 SC: 2 SCS: 0 SCF: 2 NSC: 1 Rating: 1.00
 ITP275_3         D: 6 ED: 5 S: 0 F: 5 SC: 2 SCS: 0 SCF: 2 NSC: 1 Rating: 1.00
-ITP276_3         D: 6 ED: 5 S: 2 F: 3 SC: 2 SCS: 1 SCF: 1 NSC: 1 Rating: 0.67
+ITP276_3         D: 6 ED: 5 S: 3 F: 2 SC: 2 SCS: 1 SCF: 1 NSC: 1 Rating: 0.67
 ITP277_3         D: 6 ED: 5 S: 1 F: 4 SC: 2 SCS: 1 SCF: 1 NSC: 1 Rating: 0.67
 ITP278_3         D: 6 ED: 5 S: 4 F: 1 SC: 2 SCS: 2 SCF: 0 NSC: 1 Rating: 0.33
 ITP279_3         D: 6 ED: 5 S: 0 F: 5 SC: 2 SCS: 0 SCF: 2 NSC: 1 Rating: 1.00

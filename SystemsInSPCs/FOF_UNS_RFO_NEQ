@@ -5,16 +5,16 @@ Subsumes           Beagle---0.9.52
 ---- Subsumed classes for unbiased problems ----
 Class              Beagle---0.9.52    Bliksem---1.12     ConnectPP---0.7.2  
                    CSI_E---1.1        Darwin---1.4.5     Drodi---4.1.1      
-                   Duper---1.0        E---3.5.13         Enigma---0.5.1     
-                   ePrincess---1.0    FindProof---0.1    iProver---3.9.4    
-                   LEO-II---2.3.1     Leo-III---1.8.0    LisaST---0.9       
-                   Metis---2.4        nanoCoP---2.0      Otter---3.3        
-                   Princess---230619  Prover9---2026-6A  PyRes---1.5        
-                   SNARK---20120808r022 SPASS---3.9        SPASS-SCL---0.1    
-                   Vampire---5.1.1    Zipperpin---2.1.9999 
+                   Duper---1.0        E---3.5.14         Enigma---0.5.1     
+                   ePrincess---1.0    FindProof---0.1    GKC---2.0.0        
+                   iProver---3.9.4    LEO-II---2.3.7     Leo-III---1.8.0    
+                   LisaST---0.9       Metis---2.4        nanoCoP---2.0      
+                   Otter---3.3        Princess---230619  Prover9---2026-6A  
+                   PyRes---1.5        SNARK---20120808r022 SPASS---3.9        
+                   SPASS-SCL---0.1    Vampire---5.1.1    Zipperpin---2.1.9999 
 Subsumes           CSE---1.7          Equinox---6.0.1a   hopCoP---0.1       
                    lazyCoP---0.1      leanCoP---2.2      RPx---1.0          
-                   SuperZenon---0.0.1 Etableau---0.67    GKC---0.8          
+                   SuperZenon---0.0.1 Etableau---0.67    
 
 Class              CSE---1.7          
 Subsumes           Twee---2.7         
@@ -39,9 +39,6 @@ Subsumes           G4Plus---1.5.2
 
 Class              Etableau---0.67    
 Subsumes           ZenonModulo---0.5.0 DarwinFM---1.4.5   
-
-Class              GKC---0.8          
-Subsumes           DarwinFM---1.4.5   
 
 Class              G4Plus---1.5.2     
 Subsumes           iProverMo---2.5-0.1 Twee---2.7         
@@ -77,11 +74,12 @@ ConnectPP---0.7.2      solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
 Darwin---1.4.5         solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
 Drodi---4.1.1          solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
 Duper---1.0            solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
-E---3.5.13             solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
-E-SAT---3.5.13         solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
+E---3.5.14             solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
+E-SAT---3.5.14         solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
 Enigma---0.5.1         solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
 Leo-III---1.8.0        solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
 LisaST---0.9           solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
 Metis---2.4            solved    25 = 0.93 SPC 0.96 SOTA    0 =  0.00 SSR
@@ -109,7 +107,6 @@ lazyCoP---0.1          solved    24 = 0.89 SPC 0.92 SOTA    0 =  0.00 SSR
 leanCoP---2.2          solved    24 = 0.89 SPC 0.92 SOTA    0 =  0.00 SSR
 Etableau---0.67        solved    23 = 0.85 SPC 0.88 SOTA    0 =  0.00 SSR
 G4Plus---1.5.2         solved    23 = 0.85 SPC 0.88 SOTA    0 =  0.00 SSR
-GKC---0.8              solved    22 = 0.81 SPC 0.85 SOTA    0 =  0.00 SSR
 ZenonModulo---0.5.0    solved    14 = 0.52 SPC 0.54 SOTA    0 =  0.00 SSR
 DarwinFM---1.4.5       solved    12 = 0.44 SPC 0.46 SOTA    0 =  0.00 SSR
 Paradox---4.0          solved    12 = 0.44 SPC 0.46 SOTA    0 =  0.00 SSR

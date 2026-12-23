@@ -3,19 +3,18 @@ Class              SCOTT---6.1        Alt-Ergo---0.95.1  DCTP---1.31
                    iProver-Eq---0.85  VampireZ3---1.0    Isabelle---2016    
                    Isabelle-HOT---2016 Beagle---0.9.52    ConnectPP---0.7.2  
                    CSI_E---1.1        cvc5---1.4.2       Darwin---1.4.5     
-                   DarwinFM---1.4.5   Drodi---4.1.1      E---3.5.13         
-                   Equinox---6.0.1a   GrAnDe---1.1       iProver---3.9.4    
-                   iProverMo---2.5-0.1 LisaST---0.9       Paradox---4.0      
-                   SATCoP---0.1       SNARK---20120808r022 SPASS---3.9        
-                   SPASS-SCL---0.1    Vampire---5.1.1    Z3---4.15.1        
-                   ZenonModulo---0.5.0 Zipperpin---2.1.9999 
+                   DarwinFM---1.4.5   Drodi---4.1.1      E---3.5.14         
+                   Equinox---6.0.1a   GKC---2.0.0        GrAnDe---1.1       
+                   iProver---3.9.4    iProverMo---2.5-0.1 LisaST---0.9       
+                   Paradox---4.0      SATCoP---0.1       SNARK---20120808r022 
+                   SPASS---3.9        SPASS-SCL---0.1    Vampire---5.1.1    
+                   Z3---4.15.1        ZenonModulo---0.5.0 Zipperpin---2.1.9999 
 Subsumes           Gandalf---c-2.6    
 
 ---- Subsumed classes for unbiased problems ----
 Class              Gandalf---c-2.6    FDP---0.9.16       Bliksem---1.12     
                    Etableau---0.67    FindProof---0.1    Geo-III---2018C    
-                   GKC---0.8          Leo-III---1.8.0    Otter---3.3        
-                   Prover9---2026-6A  
+                   Leo-III---1.8.0    Otter---3.3        Prover9---2026-6A  
 Subsumes           SETHEO---3.3       
 
 Class              SETHEO---3.3       Metis---2.4        PyRes---1.5        
@@ -26,10 +25,10 @@ Class              Ayane---1.1
 Subsumes           S-SETHEO---0.0     
 
 Class              Faust---1.0        
-Subsumes           LEO-II---2.3.1     
+Subsumes           LEO-II---2.3.7     
 
 Class              S-SETHEO---0.0     
-Subsumes           hopCoP---0.1       CSE---1.7          LEO-II---2.3.1     
+Subsumes           hopCoP---0.1       CSE---1.7          LEO-II---2.3.7     
 
 Class              hopCoP---0.1       
 Subsumes           LeanTaP---2.3      
@@ -37,7 +36,7 @@ Subsumes           LeanTaP---2.3
 Class              CSE---1.7          
 Subsumes           Twee---2.7         
 
-Class              LEO-II---2.3.1     
+Class              LEO-II---2.3.7     
 Subsumes           Refute---2015      
 
 Class              LeanTaP---2.3      lazyCoP---0.1      
@@ -67,9 +66,10 @@ DCTP---1.31          R solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 Darwin---1.4.5       c solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 DarwinFM---1.4.5     c solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 Drodi---4.1.1        c solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
-E---3.5.13           c solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
-E-SAT---3.5.13         solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
+E---3.5.14           c solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
+E-SAT---3.5.14         solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 Equinox---6.0.1a     c solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0          c solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 GrAnDe---1.1         c solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 Isabelle---2016      c solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 Isabelle-HOT---2016  c solved    24 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
@@ -94,7 +94,6 @@ Bliksem---1.12         solved    23 = 0.96 SPC 0.96 SOTA    0 =  0.00 SSR
 Etableau---0.67        solved    23 = 0.96 SPC 0.96 SOTA    0 =  0.00 SSR
 FDP---0.9.16           solved    23 = 0.96 SPC 0.96 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved    23 = 0.96 SPC 0.96 SOTA    0 =  0.00 SSR
-GKC---0.8              solved    23 = 0.96 SPC 0.96 SOTA    0 =  0.00 SSR
 Gandalf---c-2.6        solved    23 = 0.96 SPC 0.96 SOTA    0 =  0.00 SSR
 Geo-III---2018C        solved    23 = 0.96 SPC 0.96 SOTA    0 =  0.00 SSR
 Leo-III---1.8.0        solved    23 = 0.96 SPC 0.96 SOTA    0 =  0.00 SSR
@@ -112,7 +111,7 @@ LeanTaP---2.3          solved    18 = 0.75 SPC 0.75 SOTA    0 =  0.00 SSR
 lazyCoP---0.1          solved    18 = 0.75 SPC 0.75 SOTA    0 =  0.00 SSR
 CARINE---0.734         solved    17 = 0.71 SPC 0.71 SOTA    0 =  0.00 SSR
 CSE---1.7              solved    15 = 0.62 SPC 0.62 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved    11 = 0.46 SPC 0.46 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved    11 = 0.46 SPC 0.46 SOTA    0 =  0.00 SSR
 Twee---2.7             solved     3 = 0.12 SPC 0.12 SOTA    0 =  0.00 SSR
 FMB4J---0.1            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

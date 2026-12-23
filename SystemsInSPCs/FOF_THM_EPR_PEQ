@@ -3,21 +3,21 @@ Class              VampireZ3---1.0    cvc5---1.4.2       ePrincess---1.0
                    iProver---3.9.4    Princess---230619  Vampire---5.1.1    
                    Z3---4.15.1        
 Subsumes           iProver-Eq---0.85  Isabelle---2016    Isabelle-HOT---2016 
-                   E---3.5.13         
+                   Enigma---0.5.1     
 
 ---- Subsumed classes for unbiased problems ----
 Class              iProver-Eq---0.85  Equinox---6.0.1a   
 Subsumes           SPASS---3.9        Drodi---4.1.1      SRASS---0.1        
                    SInE---0.4         
 
-Class              Isabelle---2016    
+Class              Isabelle---2016    GKC---2.0.0        
 Subsumes           SPASS---3.9        Drodi---4.1.1      
 
 Class              Isabelle-HOT---2016 
 Subsumes           SPASS---3.9        
 
-Class              E---3.5.13         Enigma---0.5.1     
-Subsumes           CSI_E---1.1        VanHElsing---1.0   
+Class              Enigma---0.5.1     
+Subsumes           E---3.5.14         CSI_E---1.1        VanHElsing---1.0   
 
 Class              SPASS---3.9        
 Subsumes           Etableau---0.67    LisaST---0.9       Metis---2.4        
@@ -28,6 +28,9 @@ Class              Drodi---4.1.1
 Subsumes           Etableau---0.67    LisaST---0.9       Metis---2.4        
                    Alt-Ergo---0.95.1  Zenon---0.7.1      
 
+Class              E---3.5.14         
+Subsumes           Etableau---0.67    LisaST---0.9       Metis---2.4        
+
 Class              CSI_E---1.1        
 Subsumes           ET---2.0           SRASS---0.1        Etableau---0.67    
                    SInE---0.4         Metis---2.4        Alt-Ergo---0.95.1  
@@ -37,29 +40,33 @@ Subsumes           SRASS---0.1        SInE---0.4         LisaST---0.9
                    Alt-Ergo---0.95.1  Bliksem---1.12     
 
 Class              ET---2.0           
-Subsumes           Prover9---2026-6A  GKC---0.8          FindProof---0.1    
-                   Muscadet---4.5     
+Subsumes           Prover9---2026-6A  FindProof---0.1    Muscadet---4.5     
+                   LEO-II---2.3.7     iProverMo---2.5-0.1 
 
 Class              SRASS---0.1        
-Subsumes           Fampire---1.3      SNARK---20120808r022 
+Subsumes           Fampire---1.3      SNARK---20120808r022 LEO-II---2.3.7     
 
 Class              Etableau---0.67    
-Subsumes           Prover9---2026-6A  GKC---0.8          Bliksem---1.12     
-                   SNARK---20120808r022 FindProof---0.1    Muscadet---4.5     
+Subsumes           Prover9---2026-6A  Bliksem---1.12     SNARK---20120808r022 
+                   FindProof---0.1    Muscadet---4.5     LEO-II---2.3.7     
+                   iProverMo---2.5-0.1 
 
 Class              SInE---0.4         
-Subsumes           GKC---0.8          FindProof---0.1    Leo-III---1.8.0    
-                   Muscadet---4.5     LEO-II---2.3.1     
+Subsumes           FindProof---0.1    Leo-III---1.8.0    Muscadet---4.5     
+                   LEO-II---2.3.7     Darwin---1.4.5     leanCoP---2.2      
+                   Duper---1.0        iProverMo---2.5-0.1 
 
 Class              LisaST---0.9       
-Subsumes           Prover9---2026-6A  Fampire---1.3      GKC---0.8          
-                   FindProof---0.1    Muscadet---4.5     
+Subsumes           Prover9---2026-6A  Fampire---1.3      FindProof---0.1    
+                   Muscadet---4.5     iProverMo---2.5-0.1 
 
 Class              Metis---2.4        
-Subsumes           GKC---0.8          
+Subsumes           Darwin---1.4.5     Otter---3.3        leanCoP---2.2      
+                   Duper---1.0        iProverMo---2.5-0.1 SCOTT---6.1        
+                   DarwinFM---1.4.5   Geo-III---2018C    Twee---2.7         
 
 Class              Zipperpin---2.1.9999 
-Subsumes           Beagle---0.9.52    LEO-II---2.3.1     
+Subsumes           Beagle---0.9.52    
 
 Class              Alt-Ergo---0.95.1  
 Subsumes           Muscadet---4.5     leanCoP---2.2      iProverMo---2.5-0.1 
@@ -76,17 +83,12 @@ Class              SATCoP---0.1
 Subsumes           hopCoP---0.1       Geo-III---2018C    PyRes---1.5        
 
 Class              Prover9---2026-6A  
-Subsumes           Leo-III---1.8.0    LEO-II---2.3.1     Darwin---1.4.5     
-                   leanCoP---2.2      Duper---1.0        Geo-III---2018C    
+Subsumes           Leo-III---1.8.0    Darwin---1.4.5     leanCoP---2.2      
+                   Duper---1.0        Geo-III---2018C    
 
 Class              Fampire---1.3      
-Subsumes           Leo-III---1.8.0    LEO-II---2.3.1     Darwin---1.4.5     
-                   leanCoP---2.2      Duper---1.0        Geo-III---2018C    
-
-Class              GKC---0.8          
-Subsumes           Darwin---1.4.5     Otter---3.3        leanCoP---2.2      
-                   Duper---1.0        iProverMo---2.5-0.1 SCOTT---6.1        
-                   DarwinFM---1.4.5   Geo-III---2018C    Twee---2.7         
+Subsumes           Leo-III---1.8.0    Darwin---1.4.5     leanCoP---2.2      
+                   Duper---1.0        Geo-III---2018C    
 
 Class              Bliksem---1.12     
 Subsumes           Otter---3.3        Geo-III---2018C    Twee---2.7         
@@ -110,12 +112,15 @@ Subsumes           Otter---3.3        Duper---1.0        SCOTT---6.1
 Class              ZenonModulo---0.5.0 
 Subsumes           LeanTaP---2.3      Twee---2.7         
 
+Class              LEO-II---2.3.7     
+Subsumes           LeanTaP---2.3      Faust---1.0        
+
+Class              iProverMo---2.5-0.1 
+Subsumes           LeanTaP---2.3      
+
 Class              Leo-III---1.8.0    
 Subsumes           Otter---3.3        SCOTT---6.1        DarwinFM---1.4.5   
                    ConnectPP---0.7.2  PyRes---1.5        
-
-Class              LEO-II---2.3.1     
-Subsumes           Faust---1.0        
 
 Class              Darwin---1.4.5     
 Subsumes           RPx---1.0          ConnectPP---0.7.2  PyRes---1.5        
@@ -125,9 +130,6 @@ Subsumes           nanoCoP---2.0      hopCoP---0.1       RPx---1.0
 
 Class              Duper---1.0        
 Subsumes           Paradox---4.0      PyRes---1.5        
-
-Class              iProverMo---2.5-0.1 
-Subsumes           LeanTaP---2.3      
 
 Class              Geo-III---2018C    
 Subsumes           SPASS-SCL---0.1    
@@ -207,14 +209,15 @@ cvc5---1.4.2         R solved   126 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 ePrincess---1.0      R solved   126 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 iProver---3.9.4      c solved   126 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 Equinox---6.0.1a       solved   125 = 0.99 SPC 0.99 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved   125 = 0.99 SPC 0.99 SOTA    0 =  0.00 SSR
 Isabelle---2016        solved   125 = 0.99 SPC 0.99 SOTA    0 =  0.00 SSR
 Isabelle-HOT---2016    solved   125 = 0.99 SPC 0.99 SOTA    0 =  0.00 SSR
 iProver-Eq---0.85      solved   125 = 0.99 SPC 0.99 SOTA    0 =  0.00 SSR
 SPASS---3.9            solved   123 = 0.98 SPC 0.98 SOTA    0 =  0.00 SSR
 Drodi---4.1.1          solved   122 = 0.97 SPC 0.97 SOTA    0 =  0.00 SSR
-E---3.5.13             solved   122 = 0.97 SPC 0.97 SOTA    0 =  0.00 SSR
-E-SAT---3.5.13         solved   122 = 0.97 SPC 0.97 SOTA    0 =  0.00 SSR
+E-SAT---3.5.14         solved   122 = 0.97 SPC 0.97 SOTA    0 =  0.00 SSR
 Enigma---0.5.1         solved   122 = 0.97 SPC 0.97 SOTA    0 =  0.00 SSR
+E---3.5.14             solved   121 = 0.96 SPC 0.96 SOTA    0 =  0.00 SSR
 CSI_E---1.1            solved   120 = 0.95 SPC 0.95 SOTA    0 =  0.00 SSR
 VanHElsing---1.0       solved   119 = 0.94 SPC 0.94 SOTA    0 =  0.00 SSR
 ET---2.0               solved   111 = 0.88 SPC 0.88 SOTA    0 =  0.00 SSR
@@ -227,7 +230,6 @@ Zipperpin---2.1.9999   solved   100 = 0.79 SPC 0.79 SOTA    0 =  0.00 SSR
 Prover9---2026-6A      solved    95 = 0.75 SPC 0.75 SOTA    0 =  0.00 SSR
 Fampire---1.3          solved    91 = 0.72 SPC 0.72 SOTA    0 =  0.00 SSR
 Alt-Ergo---0.95.1      solved    87 = 0.69 SPC 0.69 SOTA    0 =  0.00 SSR
-GKC---0.8              solved    87 = 0.69 SPC 0.69 SOTA    0 =  0.00 SSR
 Bliksem---1.12         solved    81 = 0.64 SPC 0.64 SOTA    0 =  0.00 SSR
 SuperZenon---0.0.1     solved    72 = 0.57 SPC 0.57 SOTA    0 =  0.00 SSR
 Zenon---0.7.1          solved    67 = 0.53 SPC 0.53 SOTA    0 =  0.00 SSR
@@ -237,8 +239,8 @@ Leo-III---1.8.0        solved    60 = 0.48 SPC 0.48 SOTA    0 =  0.00 SSR
 Beagle---0.9.52        solved    56 = 0.44 SPC 0.44 SOTA    0 =  0.00 SSR
 Muscadet---4.5         solved    56 = 0.44 SPC 0.44 SOTA    0 =  0.00 SSR
 ZenonModulo---0.5.0    solved    55 = 0.44 SPC 0.44 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved    52 = 0.41 SPC 0.41 SOTA    0 =  0.00 SSR
 SATCoP---0.1           solved    47 = 0.37 SPC 0.37 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved    37 = 0.29 SPC 0.29 SOTA    0 =  0.00 SSR
 Darwin---1.4.5         solved    35 = 0.28 SPC 0.28 SOTA    0 =  0.00 SSR
 Otter---3.3            solved    34 = 0.27 SPC 0.27 SOTA    0 =  0.00 SSR
 leanCoP---2.2          solved    26 = 0.21 SPC 0.21 SOTA    0 =  0.00 SSR

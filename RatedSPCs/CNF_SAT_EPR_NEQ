@@ -7,7 +7,7 @@ GRP123-7.005     D:64 ED:64 S:21 F:43 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 GRP123-8.004     D:64 ED:64 S:27 F:37 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 GRP123-9.004     D:64 ED:64 S:28 F:36 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 GRP124-1.005     D:64 ED:64 S:23 F:41 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
-GRP124-2.005     D:64 ED:64 S:24 F:40 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
+GRP124-2.005     D:64 ED:64 S:23 F:41 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 GRP124-3.005     D:64 ED:64 S:22 F:42 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 GRP124-4.005     D:64 ED:64 S:23 F:41 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 GRP124-6.005     D:64 ED:64 S:23 F:41 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
@@ -65,7 +65,7 @@ PUZ028-3         D:70 ED:64 S:30 F:34 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 PUZ028-4         D:70 ED:64 S:30 F:34 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 PUZ052-1         D:65 ED:64 S: 0 F:64 SC: 1 SCS: 0 SCF: 1 NSC: 2 Rating: 1.00
 PUZ053-1         D:65 ED:64 S: 0 F:64 SC: 1 SCS: 0 SCF: 1 NSC: 2 Rating: 1.00
-SYN056-1         D:70 ED:64 S:33 F:31 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
+SYN056-1         D:70 ED:64 S:34 F:30 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN059-1         D:70 ED:64 S:33 F:31 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN307-1         D:65 ED:64 S:24 F:40 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN317-1         D:65 ED:64 S:33 F:31 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
@@ -92,7 +92,7 @@ SYN437-1         D:64 ED:64 S:21 F:43 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN438-1         D:64 ED:64 S:21 F:43 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN441-1         D:64 ED:64 S:17 F:47 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN446-1         D:64 ED:64 S:22 F:42 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
-SYN449-1         D:64 ED:64 S:18 F:46 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
+SYN449-1         D:64 ED:64 S:19 F:45 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN453-1         D:64 ED:64 S:18 F:46 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN456-1         D:64 ED:64 S:20 F:44 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN463-1         D:64 ED:64 S:22 F:42 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
@@ -148,7 +148,7 @@ SYN815-1         D:64 ED:64 S:16 F:48 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN816-1         D:64 ED:64 S:16 F:48 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN817-1         D:64 ED:64 S:17 F:47 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN818-1         D:64 ED:64 S:12 F:52 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
-SYN821-1         D:64 ED:64 S:13 F:51 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
+SYN821-1         D:64 ED:64 S:12 F:52 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN822-1         D:64 ED:64 S: 9 F:55 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN823-1         D:64 ED:64 S:21 F:43 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00
 SYN824-1         D:64 ED:64 S:18 F:46 SC: 1 SCS: 1 SCF: 0 NSC: 2 Rating: 0.00

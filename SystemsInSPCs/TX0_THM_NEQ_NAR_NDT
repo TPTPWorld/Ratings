@@ -1,5 +1,5 @@
 ---- Top classes for unbiased problems ----
-Class              E---3.5.13         Leo-III---1.8.0    Vampire---5.1.1    
+Class              E---3.5.14         Leo-III---1.8.0    Vampire---5.1.1    
 Subsumes           
 
 ---- Subsumed classes for unbiased problems ----
@@ -9,8 +9,8 @@ Unbiased SPC size                44
 SOTA contributors   attempted    44 = 1.00 SPC
 SOTA contributors      solved    44 = 1.00 SPC 1.00 attempted
 SOTA contributors all  solved    44 = 1.00 SPC 1.00 SOTA    0 =  1.00 SSR
-E---3.5.13           C solved    44 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
-E-SAT---3.5.13         solved    44 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
+E---3.5.14           C solved    44 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
+E-SAT---3.5.14         solved    44 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 Leo-III---1.8.0      R solved    44 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 Vampire---5.1.1      R solved    44 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
 Vampire-SAT---5.1.1    solved    44 = 1.00 SPC 1.00 SOTA    0 =  0.00 SSR
@@ -54,7 +54,7 @@ Faust---1.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Fiesta---2             solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 G4Plus---1.5.2         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Gandalf---c-2.6        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Geo-III---2018C        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 GrAnDe---1.1           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -65,7 +65,7 @@ Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle---2016        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle-HOT---2016    solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 KSP---0.1.7            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LINUS---1.0.1          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Lash---1.13            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LeanTaP---2.3          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

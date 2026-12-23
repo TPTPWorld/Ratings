@@ -10,7 +10,7 @@ Class              Paradox---4.0
 Subsumes           FMB4J---0.1        
 
 Class              Beagle---0.9.52    
-Subsumes           E-SAT---3.5.13     
+Subsumes           E-SAT---3.5.14     
 
 ---- Subsumed classes for unbiased problems ----
 Class              FMB4J---0.1        
@@ -23,10 +23,10 @@ Class              Z3---4.15.1
 Subsumes           Darwin---1.4.5     
 
 Class              VampireZ3---1.0    
-Subsumes           DCTP---1.31        E-SAT---3.5.13     
+Subsumes           DCTP---1.31        E-SAT---3.5.14     
 
 Class              SPASS---3.9        
-Subsumes           E-SAT---3.5.13     
+Subsumes           E-SAT---3.5.14     
 
 Class              RPx---1.0          
 Subsumes           Alt-Ergo---0.95.1  
@@ -34,7 +34,7 @@ Subsumes           Alt-Ergo---0.95.1
 Class              Darwin---1.4.5     DarwinFM---1.4.5   
 Subsumes           DCTP---1.31        
 
-Class              E-SAT---3.5.13     
+Class              E-SAT---3.5.14     
 Subsumes           Metis---2.4        
 
 Class              DCTP---1.31        iProver-Eq---0.85  PEPR---0.0ps       
@@ -58,8 +58,8 @@ Class              Alt-Ergo---0.95.1  S-SETHEO---0.0     SETHEO---3.3
                    Refute---2015      Isabelle---2016    Isabelle-HOT---2016 
                    Bliksem---1.12     ConnectPP---0.7.2  CSE---1.7          
                    CSI_E---1.1        Drodi---4.1.1      FindProof---0.1    
-                   GKC---0.8          hopCoP---0.1       Infinox---1.0      
-                   iProverMo---2.5-0.1 lazyCoP---0.1      LEO-II---2.3.1     
+                   GKC---2.0.0        hopCoP---0.1       Infinox---1.0      
+                   iProverMo---2.5-0.1 lazyCoP---0.1      LEO-II---2.3.7     
                    Leo-III---1.8.0    LisaST---0.9       Otter---3.3        
                    Prover9---2026-6A  SATCoP---0.1       SNARK---20120808r022 
                    ZenonModulo---0.5.0 Zipperpin---2.1.9999 
@@ -86,8 +86,8 @@ Darwin---1.4.5         solved    15 = 0.22 SPC 0.26 SOTA    4 =  0.09 SSR
 DarwinFM---1.4.5       solved    15 = 0.22 SPC 0.26 SOTA    4 =  0.09 SSR
 SPASS---3.9            solved    15 = 0.22 SPC 0.26 SOTA    4 =  0.09 SSR
 DCTP---1.31            solved    14 = 0.21 SPC 0.24 SOTA    3 =  0.06 SSR
-E---3.5.13             solved    14 = 0.21 SPC 0.24 SOTA    3 =  0.06 SSR
-E-SAT---3.5.13         solved    14 = 0.21 SPC 0.24 SOTA    3 =  0.06 SSR
+E---3.5.14             solved    14 = 0.21 SPC 0.24 SOTA    3 =  0.06 SSR
+E-SAT---3.5.14         solved    14 = 0.21 SPC 0.24 SOTA    3 =  0.06 SSR
 Equinox---6.0.1a       solved    14 = 0.21 SPC 0.24 SOTA    3 =  0.06 SSR
 Etableau---0.67        solved    14 = 0.21 SPC 0.24 SOTA    3 =  0.06 SSR
 Mace4---2026-6A        solved    14 = 0.21 SPC 0.24 SOTA    3 =  0.06 SSR
@@ -107,11 +107,11 @@ CSI_E---1.1            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 ConnectPP---0.7.2      solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Drodi---4.1.1          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle---2016        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle-HOT---2016    solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Leo-III---1.8.0        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LisaST---0.9           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Otter---3.3            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

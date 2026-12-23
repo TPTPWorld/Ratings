@@ -10,7 +10,7 @@ CSR127^1         D:24 ED:23 S:19 F: 4 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 CSR128^1         D:24 ED:23 S:19 F: 4 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 CSR129^1         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 CSR130^1         D:24 ED:23 S:15 F: 8 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
-CSR131^1         D:24 ED:23 S:13 F:10 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
+CSR131^1         D:24 ED:23 S:14 F: 9 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
 CSR134^1         D:24 ED:23 S:15 F: 8 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
 CSR135^1         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 CSR135^2         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
@@ -100,7 +100,7 @@ NUM694^1         D:24 ED:23 S:20 F: 3 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 NUM698^1         D:24 ED:23 S:19 F: 4 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 NUM700^1         D:24 ED:23 S:20 F: 3 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 NUM702^1         D:24 ED:23 S:19 F: 4 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
-NUM721^1         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
+NUM721^1         D:24 ED:23 S:18 F: 5 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 NUM728^1         D:24 ED:23 S:20 F: 3 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 NUM729^1         D:24 ED:23 S:20 F: 3 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 NUM736^1         D:24 ED:23 S:20 F: 3 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
@@ -278,7 +278,7 @@ SEV185^5         D:24 ED:23 S:19 F: 4 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 SEV186^5         D:24 ED:23 S:19 F: 4 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 SEV187^5         D:24 ED:23 S:20 F: 3 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 SEV188^5         D:24 ED:23 S:20 F: 3 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
-SEV189^5         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
+SEV189^5         D:24 ED:23 S:18 F: 5 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SEV218^5         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
 SEV228^5         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SEV230^5         D:24 ED:23 S:20 F: 3 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
@@ -286,14 +286,14 @@ SEV233^5         D:24 ED:23 S:19 F: 4 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SEV235^5         D:24 ED:23 S:19 F: 4 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SEV236^5         D:24 ED:23 S:18 F: 5 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 SEV237^5         D:24 ED:23 S: 0 F:23 SC: 7 SCS: 0 SCF: 7 NSC: 0 Rating: 1.00
-SEV238^5         D:24 ED:23 S:16 F: 7 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
+SEV238^5         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SEV240^5         D:24 ED:23 S:20 F: 3 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
-SEV243^5         D:24 ED:23 S:11 F:12 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
-SEV244^6         D:24 ED:23 S:11 F:12 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
+SEV243^5         D:24 ED:23 S:12 F:11 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
+SEV244^6         D:24 ED:23 S:12 F:11 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
 SEV245^5         D:24 ED:23 S:16 F: 7 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SEV245^6         D:24 ED:23 S:16 F: 7 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
-SEV246^5         D:24 ED:23 S:11 F:12 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
-SEV246^6         D:24 ED:23 S:11 F:12 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
+SEV246^5         D:24 ED:23 S:12 F:11 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
+SEV246^6         D:24 ED:23 S:12 F:11 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
 SEV252^5         D:24 ED:23 S:12 F:11 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
 SEV253^5         D:24 ED:23 S: 0 F:23 SC: 7 SCS: 0 SCF: 7 NSC: 0 Rating: 1.00
 SEV254^5         D:24 ED:23 S:14 F: 9 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
@@ -500,7 +500,7 @@ SYO293^5         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SYO296^5         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SYO298^5         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SYO299^5         D:24 ED:23 S:18 F: 5 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
-SYO300^5         D:24 ED:23 S:16 F: 7 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
+SYO300^5         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SYO301^5         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SYO303^5         D:24 ED:23 S:18 F: 5 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
 SYO305^5         D:24 ED:23 S:20 F: 3 SC: 7 SCS: 7 SCF: 0 NSC: 0 Rating: 0.00
@@ -520,7 +520,7 @@ SYO326^5         D:24 ED:23 S: 1 F:22 SC: 7 SCS: 1 SCF: 6 NSC: 0 Rating: 0.86
 SYO327^5         D:24 ED:23 S:11 F:12 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
 SYO329^5         D:24 ED:23 S: 3 F:20 SC: 7 SCS: 2 SCF: 5 NSC: 0 Rating: 0.71
 SYO330^5         D:25 ED:23 S: 4 F:19 SC: 7 SCS: 1 SCF: 6 NSC: 0 Rating: 0.86
-SYO331^5         D:24 ED:23 S:17 F: 6 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
+SYO331^5         D:24 ED:23 S:18 F: 5 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
 SYO332^5         D:24 ED:23 S: 3 F:20 SC: 7 SCS: 1 SCF: 6 NSC: 0 Rating: 0.86
 SYO334^5         D:24 ED:23 S: 9 F:14 SC: 7 SCS: 3 SCF: 4 NSC: 0 Rating: 0.57
 SYO335^5         D:24 ED:23 S: 2 F:21 SC: 7 SCS: 1 SCF: 6 NSC: 0 Rating: 0.86
@@ -567,5 +567,5 @@ SYO527^1         D:24 ED:23 S:14 F: 9 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
 SYO533^1         D:24 ED:23 S: 2 F:21 SC: 7 SCS: 1 SCF: 6 NSC: 0 Rating: 0.86
 SYO548^1         D:24 ED:23 S: 9 F:14 SC: 7 SCS: 4 SCF: 3 NSC: 0 Rating: 0.43
 SYO549^1         D:23 ED:23 S:15 F: 8 SC: 7 SCS: 6 SCF: 1 NSC: 0 Rating: 0.14
-SYO559^1         D:24 ED:23 S:14 F: 9 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
-SYO560^1         D:24 ED:23 S:12 F:11 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
+SYO559^1         D:24 ED:23 S:15 F: 8 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29
+SYO560^1         D:24 ED:23 S:13 F:10 SC: 7 SCS: 5 SCF: 2 NSC: 0 Rating: 0.29

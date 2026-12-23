@@ -5,7 +5,7 @@ Subsumes           iProver---3.9.4    Leo-III---1.8.0
 Class              cvc5---1.4.2       
 Subsumes           FEST---2.0.1       
 
-Class              E---3.5.13         
+Class              E---3.5.14         
 Subsumes           FEST---2.0.1       
 
 ---- Subsumed classes for unbiased problems ----
@@ -23,12 +23,12 @@ Subsumes
 Unbiased SPC size               435
 SOTA contributors   attempted   435 = 1.00 SPC
 SOTA contributors      solved   289 = 0.66 SPC 0.66 attempted
-SOTA contributors all  solved   164 = 0.38 SPC 0.57 SOTA  125 =  1.00 SSR
-Vampire---5.1.1      C solved   276 = 0.63 SPC 0.96 SOTA  112 =  0.90 SSR
-Vampire-SAT---5.1.1    solved   189 = 0.43 SPC 0.65 SOTA   45 =  0.36 SSR
-cvc5---1.4.2         C solved   197 = 0.45 SPC 0.68 SOTA   33 =  0.26 SSR
-E---3.5.13           C solved   193 = 0.44 SPC 0.67 SOTA   29 =  0.23 SSR
-E-SAT---3.5.13         solved   189 = 0.43 SPC 0.65 SOTA   27 =  0.22 SSR
+SOTA contributors all  solved   163 = 0.37 SPC 0.56 SOTA  126 =  1.00 SSR
+Vampire---5.1.1      C solved   276 = 0.63 SPC 0.96 SOTA  113 =  0.90 SSR
+Vampire-SAT---5.1.1    solved   189 = 0.43 SPC 0.65 SOTA   46 =  0.37 SSR
+cvc5---1.4.2         C solved   197 = 0.45 SPC 0.68 SOTA   34 =  0.27 SSR
+E-SAT---3.5.14         solved   192 = 0.44 SPC 0.66 SOTA   30 =  0.24 SSR
+E---3.5.14           C solved   192 = 0.44 SPC 0.66 SOTA   29 =  0.23 SSR
 iProver---3.9.4        solved   167 = 0.38 SPC 0.58 SOTA   26 =  0.21 SSR
 Leo-III---1.8.0        solved    67 = 0.15 SPC 0.23 SOTA    4 =  0.03 SSR
 FEST---2.0.1           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -37,12 +37,12 @@ iProver-SAT---3.9.4    solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 
 ---- Systems not in SPC (missing data for some problems) ----
 
-Z3---4.15.1            solved   173 = 0.40 SPC 0.60 SOTA   47 =  0.38 SSR
+Z3---4.15.1            solved   173 = 0.40 SPC 0.60 SOTA   48 =  0.38 SSR
 Zipperpin---2.1.9999   solved   174 = 0.40 SPC 0.60 SOTA   29 =  0.23 SSR
 VampireZ3---1.0        solved    63 = 0.14 SPC 0.22 SOTA   29 =  0.23 SSR
 Isabelle---2016        solved    58 = 0.13 SPC 0.20 SOTA   24 =  0.19 SSR
 Isabelle-HOT---2016    solved    57 = 0.13 SPC 0.20 SOTA   24 =  0.19 SSR
-Princess---230619      solved   134 = 0.31 SPC 0.46 SOTA   20 =  0.16 SSR
+Princess---230619      solved   134 = 0.31 SPC 0.46 SOTA   21 =  0.17 SSR
 SNARK---20120808r022   solved    60 = 0.14 SPC 0.21 SOTA    3 =  0.02 SSR
 SPASS+T---2.2.22       solved    43 = 0.10 SPC 0.15 SOTA    2 =  0.02 SSR
 ZenonModulo---0.5.0    solved    32 = 0.07 SPC 0.11 SOTA    2 =  0.02 SSR
@@ -84,7 +84,7 @@ Faust---1.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Fiesta---2             solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 G4Plus---1.5.2         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Gandalf---c-2.6        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Geo-III---2018C        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 GrAnDe---1.1           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -93,7 +93,7 @@ HOLyHammer---0.21      solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 HolyHammer---0.0       solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 KSP---0.1.7            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LINUS---1.0.1          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Lash---1.13            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LeanTaP---2.3          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR

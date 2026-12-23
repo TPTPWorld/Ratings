@@ -10,9 +10,9 @@ Class              cvc5-SAT---1.4.2
 Subsumes           Leo-III---1.8.0    
 
 Class              iProver-SAT---3.9.4 
-Subsumes           E-SAT---3.5.13     
+Subsumes           E-SAT---3.5.14     
 
-Class              E-SAT---3.5.13     
+Class              E-SAT---3.5.14     
 Subsumes           Leo-III---1.8.0    
 
 Class              Leo-III---1.8.0    
@@ -29,8 +29,8 @@ Vampire---5.1.1        solved    47 = 0.42 SPC 0.68 SOTA   45 =  0.70 SSR
 cvc5-SAT---1.4.2     r solved    26 = 0.23 SPC 0.38 SOTA   21 =  0.33 SSR
 iProver-SAT---3.9.4    solved    26 = 0.23 SPC 0.38 SOTA   21 =  0.33 SSR
 cvc5---1.4.2           solved    16 = 0.14 SPC 0.23 SOTA   11 =  0.17 SSR
-E---3.5.13             solved     4 = 0.04 SPC 0.06 SOTA    2 =  0.03 SSR
-E-SAT---3.5.13         solved     4 = 0.04 SPC 0.06 SOTA    2 =  0.03 SSR
+E---3.5.14             solved     4 = 0.04 SPC 0.06 SOTA    2 =  0.03 SSR
+E-SAT---3.5.14         solved     4 = 0.04 SPC 0.06 SOTA    2 =  0.03 SSR
 FEST---2.0.1         C solved     6 = 0.05 SPC 0.09 SOTA    1 =  0.02 SSR
 Leo-III---1.8.0        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 iProver---3.9.4        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -75,7 +75,7 @@ Faust---1.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Fiesta---2             solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 FindProof---0.1        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 G4Plus---1.5.2         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-GKC---0.8              solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+GKC---2.0.0            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Gandalf---c-2.6        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Geo-III---2018C        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 GrAnDe---1.1           solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
@@ -86,7 +86,7 @@ Infinox---1.0          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle---2016        solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Isabelle-HOT---2016    solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 KSP---0.1.7            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
-LEO-II---2.3.1         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
+LEO-II---2.3.7         solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LINUS---1.0.1          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 Lash---1.13            solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
 LeanTaP---2.3          solved     0 = 0.00 SPC 0.00 SOTA    0 =  0.00 SSR
